@@ -79,14 +79,15 @@ const ratingClasses = computed(() => [
     @mouseleave="handleMouseLeave"
     @keydown="handleKeydown"
   >
-    <button
+    <!-- Pointer targets only: the slider is the single keyboard and screen-reader control
+         (interactive children inside role="slider" would be nested interactive content). -->
+    <span
       v-for="index in props.max"
       :key="index"
-      type="button"
-      tabindex="-1"
       class="ms-rating__item"
       :class="{ 'ms-rating__item--filled': index <= activeValue }"
-      :aria-label="t.rating.star(index, props.max)"
+      :title="t.rating.star(index, props.max)"
+      aria-hidden="true"
       @click="setRating(index)"
       @mouseenter="handleMouseEnter(index)"
     >
@@ -103,6 +104,6 @@ const ratingClasses = computed(() => [
           points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
         />
       </svg>
-    </button>
+    </span>
   </div>
 </template>

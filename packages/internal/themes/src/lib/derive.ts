@@ -258,8 +258,10 @@ export function exprToCss(expr: Expr): string {
     if (expr.chroma === undefined) {
       return `color-mix(in oklab, var(--ms-${a}) ${pct}, var(--ms-${b}))`;
     }
-    const target = `oklch(from var(--ms-${b}) l 0 h)`;
-    return `oklch(from color-mix(in oklab, var(--ms-${a}) ${pct}, ${target}) l calc(c * ${expr.chroma}) h)`;
+    // Scaled in oklab (a and b together = chroma, same hue), like scaleChroma() in
+    // color.ts. The oklch form loses the hue in some browsers ("none", drawn as 0°/pink).
+    const target = `oklab(from var(--ms-${b}) l 0 0)`;
+    return `oklab(from color-mix(in oklab, var(--ms-${a}) ${pct}, ${target}) l calc(a * ${expr.chroma}) calc(b * ${expr.chroma}))`;
   }
   return expr.css;
 }

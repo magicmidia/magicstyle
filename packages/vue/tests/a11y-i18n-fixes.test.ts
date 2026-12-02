@@ -72,7 +72,10 @@ describe("MsRating", () => {
   it("localizes the star labels", () => {
     const en = track(mount(MsRating, { props: { modelValue: 2, max: 3 } }));
     const stars = en.findAll(".ms-rating__item");
-    expect(stars[0]!.attributes("aria-label")).toBe("1 of 3 stars");
+    expect(stars[0]!.attributes("title")).toBe("1 of 3 stars");
+    // Stars are pointer targets only: no nested interactive content in the slider.
+    expect(stars[0]!.element.tagName).toBe("SPAN");
+    expect(stars[0]!.attributes("aria-hidden")).toBe("true");
     expect(en.find("[role='slider']").attributes("aria-valuetext")).toBe("2 of 3 stars");
 
     const pt = track(
@@ -81,7 +84,7 @@ describe("MsRating", () => {
         slots: { default: () => h(MsRating, { max: 5 }) },
       }),
     );
-    expect(pt.findAll(".ms-rating__item")[4]!.attributes("aria-label")).toBe("5 de 5 estrelas");
+    expect(pt.findAll(".ms-rating__item")[4]!.attributes("title")).toBe("5 de 5 estrelas");
   });
 
   it("wires into MsField (id, label, description, error)", () => {
