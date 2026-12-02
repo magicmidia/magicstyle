@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 480px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsDropzone accept=".csv,.xlsx" :multiple="false">
       <template #title>{{ t.importTitle }}</template>
       <template #subtitle>{{ t.importHint }}</template>

@@ -43,7 +43,7 @@ const columns = computed<MsFooterColumn[]>(() => [
       container
     >
       <template #brand>
-        <div style="display: grid; gap: 4px">
+        <div class="ms-u-grid ms-u-gap-1">
           <strong>{{ t.brand }}</strong>
           <span class="ms-u-text-muted">{{ t.tagline }}</span>
         </div>

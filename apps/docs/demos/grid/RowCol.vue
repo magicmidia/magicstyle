@@ -18,7 +18,7 @@ const metrics = computed(() => [
     <MsRow :gutter="[0, 0]">
       <MsCol v-for="metric in metrics" :key="metric.label" :span="6" :md="3">
         <div class="ms-u-p-4">
-          <div class="ms-u-text-muted" style="font-size: var(--ms-typography-size-sm)">
+          <div class="ms-u-text-muted ms-u-text-sm">
             {{ metric.label }}
           </div>
           <div

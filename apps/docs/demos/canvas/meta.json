@@ -4,10 +4,36 @@
     "en-US": "`MsCanvas` is a decorative surface with a background pattern (dots, grid, lines…) for visual editors, diagram builders and empty states. The pattern is purely visual and `aria-hidden=\"true\"`.",
     "es-ES": "`MsCanvas` es una superficie decorativa con un patrón de fondo (puntos, cuadrícula, líneas…) para editores visuales, constructores de diagramas y estados vacíos. El patrón es solo visual y tiene `aria-hidden=\"true\"`."
   },
+  "features": [
+    {
+      "pt-BR": "Onze padrões de fundo, de pontos e grade a colmeia e blueprint",
+      "en-US": "Eleven background patterns, from dots and grid to honeycomb and blueprint",
+      "es-ES": "Once patrones de fondo, de puntos y cuadrícula a panal y blueprint"
+    },
+    {
+      "pt-BR": "Tamanho da célula do padrão em pixels com size",
+      "en-US": "Pattern cell size in pixels with size",
+      "es-ES": "Tamaño de la celda del patrón en píxeles con size"
+    },
+    {
+      "pt-BR": "Camada do padrão separada, atrás do conteúdo e com aria-hidden",
+      "en-US": "Pattern drawn on a separate aria-hidden layer behind the content",
+      "es-ES": "Patrón dibujado en una capa aparte con aria-hidden, detrás del contenido"
+    },
+    {
+      "pt-BR": "interactive aplica os cursores grab e grabbing",
+      "en-US": "interactive applies grab and grabbing cursors",
+      "es-ES": "interactive aplica los cursores grab y grabbing"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "O conteúdo do slot fica centralizado sobre o padrão `dots`, o padrão.",
         "en-US": "Slot content is centered over the default `dots` pattern.",
@@ -16,7 +42,11 @@
     },
     {
       "file": "Patterns",
-      "title": { "pt-BR": "Padrões", "en-US": "Patterns", "es-ES": "Patrones" },
+      "title": {
+        "pt-BR": "Padrões",
+        "en-US": "Patterns",
+        "es-ES": "Patrones"
+      },
       "description": {
         "pt-BR": "Os 11 valores de `pattern`. A altura mínima padrão é 280px; aqui ela foi reduzida com `style`.",
         "en-US": "The 11 `pattern` values. The default minimum height is 280px; here it is reduced with `style`.",
@@ -49,5 +79,11 @@
         "es-ES": "Las tarjetas sobre el canvas forman un flujo; `interactive` solo cambia el cursor a `grab`, el arrastre depende de tu aplicación."
       }
     }
-  ]
+  ],
+  "a11y": {
+    "pt-BR": "- O padrão é desenhado em uma camada própria com `aria-hidden=\"true\"`: só o conteúdo do slot chega aos leitores de tela.\n- A raiz é um `<div>` sem papel; se a área for uma seção importante, adicione um heading ou uma região rotulada no conteúdo.\n- `interactive` só muda o cursor para `grab`/`grabbing`: o componente não implementa arrastar nem mover o conteúdo e não adiciona suporte a teclado. Se o conteúdo puder ser movido, ofereça controles próprios acessíveis pelo teclado.\n- Confira o contraste do texto sobre padrões mais densos, como `checkerboard` ou `blueprint`.",
+    "en-US": "- The pattern is drawn on its own layer with `aria-hidden=\"true\"`: only the slot content reaches screen readers.\n- The root is a `<div>` with no role; if the area is an important section, add a heading or a labelled region in the content.\n- `interactive` only changes the cursor to `grab`/`grabbing`: the component doesn't implement dragging or panning and adds no keyboard support. If the content can be moved, provide your own keyboard-accessible controls.\n- Check text contrast over denser patterns such as `checkerboard` or `blueprint`.",
+    "es-ES": "- El patrón se dibuja en una capa propia con `aria-hidden=\"true\"`: solo el contenido del slot llega a los lectores de pantalla.\n- La raíz es un `<div>` sin rol; si el área es una sección importante, añade un encabezado o una región etiquetada en el contenido.\n- `interactive` solo cambia el cursor a `grab`/`grabbing`: el componente no implementa arrastrar ni desplazar el contenido y no añade soporte de teclado. Si el contenido se puede mover, ofrece controles propios accesibles con teclado.\n- Comprueba el contraste del texto sobre patrones más densos, como `checkerboard` o `blueprint`."
+  },
+  "related": ["card", "grid", "container"]
 }

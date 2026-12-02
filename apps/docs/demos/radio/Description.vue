@@ -8,7 +8,7 @@ const visibility = ref("team");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 400px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsRadioGroup v-model="visibility" orientation="vertical" :aria-label="t.visibility">
       <MsRadio value="private" :label="t.private" :description="t.privateHint" />
       <MsRadio value="team" :label="t.team" :description="t.teamHint" />

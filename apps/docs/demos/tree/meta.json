@@ -4,6 +4,34 @@
     "en-US": "Displays hierarchical data that can be expanded and selected, such as files, folders and categories.",
     "es-ES": "Muestra datos jerárquicos que se pueden expandir y seleccionar, como archivos, carpetas y categorías."
   },
+  "features": [
+    {
+      "pt-BR": "Árvore hierárquica a partir de items, com filhos aninhados",
+      "en-US": "Hierarchical tree from items, with nested children",
+      "es-ES": "Árbol jerárquico a partir de items, con hijos anidados"
+    },
+    {
+      "pt-BR": "Seleção com v-model:selectedKey e expansão com v-model:expandedKeys",
+      "en-US": "Selection with v-model:selectedKey and expansion with v-model:expandedKeys",
+      "es-ES": "Selección con v-model:selectedKey y expansión con v-model:expandedKeys"
+    },
+    {
+      "pt-BR": "Slots para ícone e rótulo de cada nó",
+      "en-US": "Slots for each node's icon and label",
+      "es-ES": "Slots para el icono y la etiqueta de cada nodo"
+    },
+    {
+      "pt-BR": "Nós desabilitados com aria-disabled",
+      "en-US": "Disabled nodes with aria-disabled",
+      "es-ES": "Nodos deshabilitados con aria-disabled"
+    },
+    {
+      "pt-BR": "Teclado do padrão de árvore do APG com tabindex móvel",
+      "en-US": "APG tree view keyboard model with a roving tabindex",
+      "es-ES": "Teclado del patrón de árbol del APG con tabindex móvil"
+    }
+  ],
+  "anatomy": "<MsTree :items=\"items\" v-model:selected-key=\"key\">\n  <template #icon=\"{ node }\" />\n  <template #default=\"{ node }\" />\n</MsTree>",
   "demos": [
     {
       "file": "FileExplorer",
@@ -45,9 +73,52 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["↓", "↑"],
+      "action": {
+        "pt-BR": "Move o foco para o próximo ou o anterior item visível",
+        "en-US": "Moves focus to the next or previous visible item",
+        "es-ES": "Mueve el foco al elemento visible siguiente o anterior"
+      }
+    },
+    {
+      "keys": ["→"],
+      "action": {
+        "pt-BR": "Expande o nó fechado; se já estiver aberto, vai para o primeiro filho",
+        "en-US": "Expands a closed node; if it's already open, moves to its first child",
+        "es-ES": "Expande un nodo cerrado; si ya está abierto, va a su primer hijo"
+      }
+    },
+    {
+      "keys": ["←"],
+      "action": {
+        "pt-BR": "Recolhe o nó aberto; caso contrário, vai para o pai",
+        "en-US": "Collapses an open node; otherwise, moves to its parent",
+        "es-ES": "Pliega un nodo abierto; si no, va a su padre"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Move o foco para o primeiro ou o último item visível",
+        "en-US": "Moves focus to the first or last visible item",
+        "es-ES": "Mueve el foco al primer o al último elemento visible"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Seleciona o item focado",
+        "en-US": "Selects the focused item",
+        "es-ES": "Selecciona el elemento enfocado"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "Segue o padrão de árvore do WAI-ARIA APG: `role=\"tree\"`, `treeitem` com `aria-expanded`, `aria-selected` e `aria-disabled`, e `group` para os filhos. Apenas um item fica na ordem de `Tab` (tabindex móvel).\n\n- `↓` / `↑`: próximo / anterior item visível.\n- `→`: expande o nó fechado; se já estiver aberto, vai para o primeiro filho.\n- `←`: recolhe o nó aberto; caso contrário, vai para o pai.\n- `Home` / `End`: primeiro / último item visível.\n- `Enter` / `Espaço`: seleciona o item focado.",
-    "en-US": "Follows the WAI-ARIA APG tree view pattern: `role=\"tree\"`, `treeitem` with `aria-expanded`, `aria-selected` and `aria-disabled`, and `group` for children. Only one item is in the `Tab` order (roving tabindex).\n\n- `↓` / `↑`: next / previous visible item.\n- `→`: expands a closed node; if it's already open, moves to its first child.\n- `←`: collapses an open node; otherwise, moves to its parent.\n- `Home` / `End`: first / last visible item.\n- `Enter` / `Space`: selects the focused item.",
-    "es-ES": "Sigue el patrón de árbol del WAI-ARIA APG: `role=\"tree\"`, `treeitem` con `aria-expanded`, `aria-selected` y `aria-disabled`, y `group` para los hijos. Solo un elemento está en el orden de `Tab` (tabindex móvil).\n\n- `↓` / `↑`: elemento visible siguiente / anterior.\n- `→`: expande un nodo cerrado; si ya está abierto, va a su primer hijo.\n- `←`: pliega un nodo abierto; si no, va a su padre.\n- `Home` / `End`: primer / último elemento visible.\n- `Enter` / `Espacio`: selecciona el elemento enfocado."
-  }
+    "pt-BR": "- Segue o padrão de árvore do WAI-ARIA APG: `role=\"tree\"`, `treeitem` com `aria-expanded`, `aria-selected` e `aria-disabled`, e `group` para os filhos.\n- Apenas um item fica na ordem de `Tab` (tabindex móvel): o último focado, senão o selecionado, senão o primeiro.\n- Nós desabilitados recebem foco, mas não são selecionados nem expandidos.\n- A árvore não tem nome próprio: passe `aria-label` ou `aria-labelledby` ao `MsTree`.\n- Os ícones de pasta e arquivo e a seta de expansão são decorativos (`aria-hidden`).",
+    "en-US": "- Follows the WAI-ARIA APG tree view pattern: `role=\"tree\"`, `treeitem` with `aria-expanded`, `aria-selected` and `aria-disabled`, and `group` for children.\n- Only one item is in the `Tab` order (roving tabindex): the last focused one, else the selected one, else the first.\n- Disabled nodes can receive focus but can't be selected or expanded.\n- The tree has no name of its own: pass `aria-label` or `aria-labelledby` to `MsTree`.\n- The folder and file icons and the expand chevron are decorative (`aria-hidden`).",
+    "es-ES": "- Sigue el patrón de árbol del WAI-ARIA APG: `role=\"tree\"`, `treeitem` con `aria-expanded`, `aria-selected` y `aria-disabled`, y `group` para los hijos.\n- Solo un elemento está en el orden de `Tab` (tabindex móvil): el último enfocado, si no el seleccionado, si no el primero.\n- Los nodos deshabilitados reciben el foco, pero no se pueden seleccionar ni expandir.\n- El árbol no tiene nombre propio: pasa `aria-label` o `aria-labelledby` a `MsTree`.\n- Los iconos de carpeta y archivo y la flecha de expansión son decorativos (`aria-hidden`)."
+  },
+  "related": ["list", "accordion", "sidebar-menu"]
 }

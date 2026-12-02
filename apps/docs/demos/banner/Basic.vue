@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%">
+  <div class="ms-u-w-full">
     <MsBanner :title="t.releaseTitle" :action-label="t.seeWhatsNew">
       {{ t.releaseBody }}
     </MsBanner>

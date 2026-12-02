@@ -4,10 +4,41 @@
     "en-US": "Search field with an icon, clear button, loading indicator and shortcut hint. Use it to filter lists or trigger searches.",
     "es-ES": "Campo de búsqueda con icono, botón de borrar, indicador de carga y pista de atajo. Úsalo para filtrar listas o iniciar búsquedas."
   },
+  "features": [
+    {
+      "pt-BR": "Evento search ao pressionar Enter",
+      "en-US": "search event when Enter is pressed",
+      "es-ES": "Evento search al pulsar Enter"
+    },
+    {
+      "pt-BR": "Botão de limpar e limpeza com Esc",
+      "en-US": "Clear button and clearing with Esc",
+      "es-ES": "Botón de borrar y borrado con Esc"
+    },
+    {
+      "pt-BR": "Spinner de carregamento para buscas remotas",
+      "en-US": "Loading spinner for remote searches",
+      "es-ES": "Spinner de carga para búsquedas remotas"
+    },
+    {
+      "pt-BR": "Dica visual de atalho enquanto o campo está vazio",
+      "en-US": "Visual shortcut hint while the field is empty",
+      "es-ES": "Pista visual de atajo mientras el campo está vacío"
+    },
+    {
+      "pt-BR": "Variantes outline, filled e flushed em três tamanhos",
+      "en-US": "Outline, filled and flushed variants in three sizes",
+      "es-ES": "Variantes outline, filled y flushed en tres tamaños"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`@search` dispara ao pressionar `Enter`; o botão de limpar aparece quando há texto e emite `@clear`.",
         "en-US": "`@search` fires on `Enter`; the clear button appears when there is text and emits `@clear`.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Shortcut",
-      "title": { "pt-BR": "Dica de atalho", "en-US": "Shortcut hint", "es-ES": "Pista de atajo" },
+      "title": {
+        "pt-BR": "Dica de atalho",
+        "en-US": "Shortcut hint",
+        "es-ES": "Pista de atajo"
+      },
       "description": {
         "pt-BR": "`shortcut` mostra a tecla de atalho enquanto o campo está vazio; o atalho em si deve ser registrado pela sua aplicação.",
         "en-US": "`shortcut` shows the key hint while the field is empty; your app must register the shortcut itself.",
@@ -38,7 +73,11 @@
     },
     {
       "file": "Loading",
-      "title": { "pt-BR": "Carregando", "en-US": "Loading", "es-ES": "Cargando" },
+      "title": {
+        "pt-BR": "Carregando",
+        "en-US": "Loading",
+        "es-ES": "Cargando"
+      },
       "description": {
         "pt-BR": "`loading` mostra um spinner enquanto a busca remota está em andamento.",
         "en-US": "`loading` shows a spinner while a remote search is in progress.",
@@ -59,9 +98,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o campo",
+        "en-US": "Moves focus to the field",
+        "es-ES": "Mueve el foco al campo"
+      }
+    },
+    {
+      "keys": ["Enter"],
+      "action": {
+        "pt-BR": "Emite search com o texto atual",
+        "en-US": "Emits search with the current text",
+        "es-ES": "Emite search con el texto actual"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Limpa o texto, quando houver",
+        "en-US": "Clears the text, if any",
+        "es-ES": "Borra el texto, si lo hay"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza um `input type=\"search\"` com `role=\"searchbox\"`. Fora de `MsField`, recebe um `aria-label` localizado automaticamente.\n- `Tab`: move o foco para o campo. O botão de limpar fica fora da ordem de tabulação (`tabindex=\"-1\"`).\n- `Enter`: emite `search` com o texto atual.\n- `Esc`: limpa o texto, quando houver.",
-    "en-US": "- Renders an `input type=\"search\"` with `role=\"searchbox\"`. Outside `MsField`, it gets a localized `aria-label` automatically.\n- `Tab`: moves focus to the field. The clear button is left out of the tab order (`tabindex=\"-1\"`).\n- `Enter`: emits `search` with the current text.\n- `Esc`: clears the text, if any.",
-    "es-ES": "- Renderiza un `input type=\"search\"` con `role=\"searchbox\"`. Fuera de `MsField`, recibe automáticamente un `aria-label` localizado.\n- `Tab`: mueve el foco al campo. El botón de borrar queda fuera del orden de tabulación (`tabindex=\"-1\"`).\n- `Enter`: emite `search` con el texto actual.\n- `Esc`: borra el texto, si lo hay."
-  }
+    "pt-BR": "- Renderiza um `input type=\"search\"` com `role=\"searchbox\"`. Fora de `MsField`, recebe um `aria-label` localizado automaticamente; dentro, usa o rótulo, `aria-describedby` e `aria-invalid` do campo.\n- O botão de limpar tem `aria-label` localizado, mas fica fora da ordem de tabulação (`tabindex=\"-1\"`): pelo teclado, use `Esc`. Limpar devolve o foco ao campo.\n- O ícone de lupa é decorativo (`aria-hidden`).\n- `shortcut` é só uma dica visual: registre o atalho na sua aplicação.",
+    "en-US": "- Renders an `input type=\"search\"` with `role=\"searchbox\"`. Outside `MsField`, it gets a localized `aria-label` automatically; inside, it uses the field label, `aria-describedby` and `aria-invalid`.\n- The clear button has a localized `aria-label` but is left out of the tab order (`tabindex=\"-1\"`): from the keyboard, use `Esc`. Clearing returns focus to the field.\n- The magnifier icon is decorative (`aria-hidden`).\n- `shortcut` is only a visual hint: register the shortcut in your app.",
+    "es-ES": "- Renderiza un `input type=\"search\"` con `role=\"searchbox\"`. Fuera de `MsField`, recibe automáticamente un `aria-label` localizado; dentro, usa la etiqueta, `aria-describedby` y `aria-invalid` del campo.\n- El botón de borrar tiene `aria-label` localizado, pero queda fuera del orden de tabulación (`tabindex=\"-1\"`): con el teclado, usa `Esc`. Borrar devuelve el foco al campo.\n- El icono de lupa es decorativo (`aria-hidden`).\n- `shortcut` es solo una pista visual: registra el atajo en tu aplicación."
+  },
+  "related": ["input", "command-palette", "kbd", "select"]
 }

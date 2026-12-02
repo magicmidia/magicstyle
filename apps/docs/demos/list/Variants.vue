@@ -7,12 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 24px;
-      width: 100%;
-    "
+    class="ms-u-grid ms-u-gap-6 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))"
   >
     <MsList variant="default" size="sm">
       <MsListItem :title="t.inbox" />

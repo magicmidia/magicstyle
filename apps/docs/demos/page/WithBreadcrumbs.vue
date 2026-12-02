@@ -26,12 +26,12 @@ const trail = computed<BreadcrumbItemData[]>(() => [
       </template>
       <template #title>
         <div class="ms-u-flex ms-u-items-center ms-u-gap-3">
-          <h2 style="margin: 0">{{ t.orderNumber }}</h2>
+          <h2 class="ms-u-m-0">{{ t.orderNumber }}</h2>
           <MsTag tone="warning" dot>{{ t.awaitingShipment }}</MsTag>
         </div>
       </template>
       <template #description>
-        <p class="ms-u-text-muted" style="margin: 0">{{ t.orderMeta }}</p>
+        <p class="ms-u-text-muted ms-u-m-0">{{ t.orderMeta }}</p>
       </template>
       <template #actions>
         <MsButton variant="ghost" tone="neutral">{{ t.refund }}</MsButton>

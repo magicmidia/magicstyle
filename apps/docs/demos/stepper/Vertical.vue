@@ -14,7 +14,7 @@ const tracking = computed(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsStepper :model-value="2" direction="vertical">
       <MsStep
         v-for="(item, index) in tracking"

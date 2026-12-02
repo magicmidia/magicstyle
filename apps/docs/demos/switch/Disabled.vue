@@ -9,7 +9,7 @@ const beta = ref(false);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 380px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm">
     <MsSwitch v-model="sso" disabled :label="t.sso" :description="t.ssoHint" />
     <MsSwitch v-model="beta" disabled :label="t.beta" :description="t.betaHint" />
   </div>

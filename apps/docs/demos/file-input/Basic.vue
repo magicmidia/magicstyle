@@ -8,7 +8,7 @@ const file = ref<File | File[] | null>(null);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 440px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsFileInput v-model="file" :max-size="10 * 1024 * 1024" :hint="t.basicHint" />
   </div>
 </template>

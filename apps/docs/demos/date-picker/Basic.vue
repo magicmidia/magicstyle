@@ -9,9 +9,9 @@ const birthday = ref<MsDatePickerModelValue>("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 8px; width: 100%; max-width: 280px">
+  <div class="ms-u-grid ms-u-gap-2 ms-u-w-full ms-u-max-w-xs">
     <MsDatePicker v-model="birthday" :placeholder="t.birthday" />
-    <p style="margin: 0">
+    <p class="ms-u-m-0">
       {{ t.value }} <code>{{ birthday || "—" }}</code>
     </p>
   </div>

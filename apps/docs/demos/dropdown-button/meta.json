@@ -4,10 +4,41 @@
     "en-US": "Use it when several related actions don't fit on screen as separate buttons. The menu follows the APG *menu button* pattern.",
     "es-ES": "Úsalo cuando varias acciones relacionadas no caben en pantalla como botones separados. El menú sigue el patrón *menu button* de la APG."
   },
+  "features": [
+    {
+      "pt-BR": "Segue o padrão menu button da APG",
+      "en-US": "Follows the APG menu button pattern",
+      "es-ES": "Sigue el patrón menu button de la APG"
+    },
+    {
+      "pt-BR": "Itens com prefixo, atalho, divisor, tom de perigo e estado desabilitado",
+      "en-US": "Items with a prefix, shortcut, divider, danger tone and disabled state",
+      "es-ES": "Ítems con prefijo, atajo, divisor, tono de peligro y estado deshabilitado"
+    },
+    {
+      "pt-BR": "Busca por letra inicial dentro do menu",
+      "en-US": "Type-ahead search by first letter inside the menu",
+      "es-ES": "Búsqueda por letra inicial dentro del menú"
+    },
+    {
+      "pt-BR": "Gatilho com as mesmas variantes, tons e tamanhos do botão",
+      "en-US": "Trigger with the same variants, tones and sizes as the button",
+      "es-ES": "Disparador con las mismas variantes, tonos y tamaños que el botón"
+    },
+    {
+      "pt-BR": "Menu alinhado à esquerda ou à direita do gatilho",
+      "en-US": "Menu aligned to the left or right edge of the trigger",
+      "es-ES": "Menú alineado al borde izquierdo o derecho del disparador"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Passe as ações em `items`; `divider` separa o item destrutivo e `tone: \"danger\"` o destaca.",
         "en-US": "Pass the actions in `items`; `divider` separates the destructive item and `tone: \"danger\"` highlights it.",
@@ -54,9 +85,76 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "No gatilho, abre ou fecha o menu",
+        "en-US": "On the trigger, opens or closes the menu",
+        "es-ES": "En el disparador, abre o cierra el menú"
+      }
+    },
+    {
+      "keys": ["↓"],
+      "action": {
+        "pt-BR": "No gatilho, abre o menu e foca o primeiro item; no menu, move o foco para o próximo item",
+        "en-US": "On the trigger, opens the menu and focuses the first item; in the menu, moves focus to the next item",
+        "es-ES": "En el disparador, abre el menú y enfoca el primer ítem; en el menú, mueve el foco al siguiente ítem"
+      }
+    },
+    {
+      "keys": ["↑"],
+      "action": {
+        "pt-BR": "No gatilho, abre o menu e foca o último item; no menu, move o foco para o item anterior",
+        "en-US": "On the trigger, opens the menu and focuses the last item; in the menu, moves focus to the previous item",
+        "es-ES": "En el disparador, abre el menú y enfoca el último ítem; en el menú, mueve el foco al ítem anterior"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Move o foco para o primeiro ou o último item",
+        "en-US": "Moves focus to the first or last item",
+        "es-ES": "Mueve el foco al primer o al último ítem"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "No menu, escolhe o item focado e fecha o menu",
+        "en-US": "In the menu, chooses the focused item and closes the menu",
+        "es-ES": "En el menú, elige el ítem enfocado y cierra el menú"
+      }
+    },
+    {
+      "keys": ["A–Z"],
+      "action": {
+        "pt-BR": "Move o foco para o próximo item que começa com a letra digitada",
+        "en-US": "Moves focus to the next item starting with the typed letter",
+        "es-ES": "Mueve el foco al siguiente ítem que empieza por la letra escrita"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o menu e devolve o foco ao gatilho",
+        "en-US": "Closes the menu and returns focus to the trigger",
+        "es-ES": "Cierra el menú y devuelve el foco al disparador"
+      }
+    },
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Fecha o menu e segue para o próximo elemento focável",
+        "en-US": "Closes the menu and moves on to the next focusable element",
+        "es-ES": "Cierra el menú y pasa al siguiente elemento enfocable"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O gatilho tem `aria-haspopup=\"menu\"`, `aria-expanded` e `aria-controls` apontando para o menu aberto.\n- `Enter` e `Espaço` no gatilho abrem o menu; `↓` abre e foca o primeiro item, `↑` abre e foca o último.\n- No menu (`role=\"menu\"`, itens `role=\"menuitem\"`): `↓`/`↑` movem o foco, `Home`/`End` vão ao primeiro/último item e digitar uma letra busca pelo rótulo.\n- `Enter` ou `Espaço` escolhem o item; `Esc` fecha e devolve o foco ao gatilho; `Tab` fecha o menu.",
-    "en-US": "- The trigger has `aria-haspopup=\"menu\"`, `aria-expanded` and `aria-controls` pointing to the open menu.\n- `Enter` and `Space` on the trigger open the menu; `↓` opens it and focuses the first item, `↑` opens it and focuses the last.\n- In the menu (`role=\"menu\"`, items `role=\"menuitem\"`): `↓`/`↑` move focus, `Home`/`End` go to the first/last item and typing a letter searches by label.\n- `Enter` or `Space` choose the item; `Esc` closes and returns focus to the trigger; `Tab` closes the menu.",
-    "es-ES": "- El disparador tiene `aria-haspopup=\"menu\"`, `aria-expanded` y `aria-controls` apuntando al menú abierto.\n- `Enter` y `Espacio` en el disparador abren el menú; `↓` lo abre y enfoca el primer ítem, `↑` lo abre y enfoca el último.\n- En el menú (`role=\"menu\"`, ítems `role=\"menuitem\"`): `↓`/`↑` mueven el foco, `Home`/`End` van al primer/último ítem y escribir una letra busca por etiqueta.\n- `Enter` o `Espacio` eligen el ítem; `Esc` cierra y devuelve el foco al disparador; `Tab` cierra el menú."
-  }
+    "pt-BR": "- O gatilho é um `<button>` com `aria-haspopup=\"menu\"`, `aria-expanded` e `aria-controls` apontando para o menu aberto.\n- O menu tem `role=\"menu\"` e itens `role=\"menuitem\"` com tabindex móvel; ao abrir, o foco vai para o item indicado pela tecla usada.\n- Itens com `disabled` recebem `aria-disabled` e são pulados pela navegação; o divisor tem `role=\"separator\"`.\n- `prefix` e `suffix` são decorativos (`aria-hidden`): o atalho não é anunciado, então não coloque informação essencial neles.\n- Escolher um item ou fechar com `Esc` devolve o foco ao gatilho; clicar fora fecha o menu sem mover o foco.",
+    "en-US": "- The trigger is a `<button>` with `aria-haspopup=\"menu\"`, `aria-expanded` and `aria-controls` pointing to the open menu.\n- The menu has `role=\"menu\"` and `role=\"menuitem\"` items with a roving tabindex; on open, focus goes to the item chosen by the key used.\n- Items with `disabled` get `aria-disabled` and are skipped by navigation; the divider has `role=\"separator\"`.\n- `prefix` and `suffix` are decorative (`aria-hidden`): the shortcut is not announced, so do not put essential information in them.\n- Choosing an item or closing with `Esc` returns focus to the trigger; clicking outside closes the menu without moving focus.",
+    "es-ES": "- El disparador es un `<button>` con `aria-haspopup=\"menu\"`, `aria-expanded` y `aria-controls` apuntando al menú abierto.\n- El menú tiene `role=\"menu\"` e ítems `role=\"menuitem\"` con tabindex móvil; al abrir, el foco va al ítem indicado por la tecla usada.\n- Los ítems con `disabled` reciben `aria-disabled` y la navegación los salta; el divisor tiene `role=\"separator\"`.\n- `prefix` y `suffix` son decorativos (`aria-hidden`): el atajo no se anuncia, así que no pongas información esencial en ellos.\n- Elegir un ítem o cerrar con `Esc` devuelve el foco al disparador; hacer clic fuera cierra el menú sin mover el foco."
+  },
+  "related": ["menu", "button", "context-menu", "popover"]
 }

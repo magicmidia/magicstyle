@@ -8,7 +8,7 @@ const message = ref("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 8px; width: 100%; max-width: 420px">
+  <div class="ms-u-grid ms-u-gap-2 ms-u-w-full ms-u-max-w-md">
     <MsTextarea
       v-model="message"
       auto-grow
@@ -17,7 +17,7 @@ const message = ref("");
       :placeholder="t.messagePlaceholder"
       :aria-label="t.message"
     />
-    <div style="display: flex; justify-content: flex-end">
+    <div class="ms-u-flex ms-u-justify-end">
       <MsButton size="sm" :disabled="!message.trim()">{{ t.send }}</MsButton>
     </div>
   </div>

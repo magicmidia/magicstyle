@@ -17,6 +17,7 @@ export interface ApiDoc {
     default?: string;
     description: string;
     deprecated?: string;
+    since?: string;
   }[];
   events: { name: string; signature: string; description: string }[];
   slots: { name: string; type: string; description: string }[];
@@ -96,6 +97,7 @@ export function apiSection(component: string, locale: Locale): string {
           const flags = [
             prop.required ? badge(ui.required) : "",
             prop.deprecated !== undefined ? badge(ui.deprecated, "warning") : "",
+            prop.since ? badge(prop.since, "info", ui.since.replace("{version}", prop.since)) : "",
           ].join("");
           const note =
             prop.deprecated !== undefined && prop.deprecated

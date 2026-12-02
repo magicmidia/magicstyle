@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; align-items: center; gap: 12px">
+  <div class="ms-u-flex ms-u-items-center ms-u-gap-3">
     <MsEmojiPicker model-value="🔒" disabled />
     <span>{{ t.locked }}</span>
   </div>

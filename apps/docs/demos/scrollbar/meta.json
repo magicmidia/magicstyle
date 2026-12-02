@@ -4,6 +4,33 @@
     "en-US": "`MsScrollbar` is a container with native scrolling and theme-styled scrollbars. Use `max-height` or `max-width` to bound the area and `orientation` to pick the axes.",
     "es-ES": "`MsScrollbar` es un contenedor con desplazamiento nativo y barras con el estilo del tema. Usa `max-height` o `max-width` para limitar el área y `orientation` para elegir los ejes."
   },
+  "features": [
+    {
+      "pt-BR": "Rolagem vertical, horizontal ou nos dois eixos",
+      "en-US": "Vertical, horizontal or two-axis scrolling",
+      "es-ES": "Desplazamiento vertical, horizontal o en ambos ejes"
+    },
+    {
+      "pt-BR": "Visibilidade auto (aparece ao rolar e some 1 s depois), always ou none",
+      "en-US": "auto (shown while scrolling, hidden 1 s later), always or none visibility",
+      "es-ES": "Visibilidad auto (aparece al desplazar y se oculta 1 s después), always o none"
+    },
+    {
+      "pt-BR": "Espessuras thin, normal e thick e oito tons semânticos para o polegar",
+      "en-US": "thin, normal and thick sizes and eight semantic thumb tones",
+      "es-ES": "Grosores thin, normal y thick y ocho tonos semánticos para el pulgar"
+    },
+    {
+      "pt-BR": "Cores de trilho e polegar, raio e estilo de setas personalizáveis",
+      "en-US": "Custom track and thumb colors, radius and arrow-button styling",
+      "es-ES": "Colores de carril y pulgar, radio y estilo de flechas personalizables"
+    },
+    {
+      "pt-BR": "maxHeight e maxWidth em pixels ou qualquer medida CSS",
+      "en-US": "maxHeight and maxWidth in pixels or any CSS length",
+      "es-ES": "maxHeight y maxWidth en píxeles o cualquier medida CSS"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
@@ -62,5 +89,6 @@
     "pt-BR": "- A rolagem é nativa: roda do mouse, toque e barra funcionam como em qualquer elemento com `overflow`.\n- O componente não adiciona `tabindex`; para rolar pelo teclado, dê `tabindex=\"0\"`, `role=\"region\"` e um `aria-label` ao contêiner (como nos exemplos). Com foco, `Seta para cima`/`Seta para baixo`, `Page Up`/`Page Down`, `Home` e `End` rolam o conteúdo.\n- Evite `visibility=\"none\"` quando o conteúdo escondido não for óbvio.",
     "en-US": "- Scrolling is native: wheel, touch and the bar work like any element with `overflow`.\n- The component adds no `tabindex`; to scroll with the keyboard, give the container `tabindex=\"0\"`, `role=\"region\"` and an `aria-label` (as in the examples). When focused, `ArrowUp`/`ArrowDown`, `Page Up`/`Page Down`, `Home` and `End` scroll the content.\n- Avoid `visibility=\"none\"` when the hidden content isn't obvious.",
     "es-ES": "- El desplazamiento es nativo: rueda, táctil y barra funcionan como en cualquier elemento con `overflow`.\n- El componente no añade `tabindex`; para desplazarte con el teclado, da `tabindex=\"0\"`, `role=\"region\"` y un `aria-label` al contenedor (como en los ejemplos). Con foco, `Flecha arriba`/`Flecha abajo`, `Re Pág`/`Av Pág`, `Inicio` y `Fin` desplazan el contenido.\n- Evita `visibility=\"none\"` cuando el contenido oculto no sea evidente."
-  }
+  },
+  "related": ["split-pane", "container"]
 }

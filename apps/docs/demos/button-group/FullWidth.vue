@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 420px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsButtonGroup full-width :aria-label="t.exportAs">
       <MsButton variant="outline" tone="neutral">PDF</MsButton>
       <MsButton variant="outline" tone="neutral">CSV</MsButton>

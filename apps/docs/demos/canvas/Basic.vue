@@ -6,10 +6,10 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <MsCanvas style="max-width: 640px">
-    <div style="display: grid; gap: 12px; justify-items: center; text-align: center">
-      <h3 style="margin: 0">{{ t.emptyTitle }}</h3>
-      <p class="ms-u-text-muted" style="margin: 0; max-width: 360px">{{ t.emptyBody }}</p>
+  <MsCanvas class="ms-u-max-w-2xl">
+    <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-center ms-u-text-center">
+      <h3 class="ms-u-m-0">{{ t.emptyTitle }}</h3>
+      <p class="ms-u-text-muted ms-u-m-0 ms-u-max-w-sm">{{ t.emptyBody }}</p>
       <MsButton>{{ t.addNode }}</MsButton>
     </div>
   </MsCanvas>

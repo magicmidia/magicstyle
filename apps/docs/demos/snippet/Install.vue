@@ -13,7 +13,7 @@ const tabs: MsSnippetItem[] = [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 520px">
+  <div class="ms-u-w-full ms-u-max-w-lg">
     <MsSnippet v-model:active-tab="manager" :tabs="tabs" />
   </div>
 </template>

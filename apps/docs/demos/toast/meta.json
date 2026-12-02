@@ -4,10 +4,42 @@
     "en-US": "Brief, non-blocking notifications triggered by `useToast()`. Mount a single `MsToastContainer` at the app root (for SSR, also install `app.use(createMsToast())` so every request gets its own state). On this page the container lives in the first example and serves all of them.",
     "es-ES": "Notificaciones breves y no bloqueantes disparadas con `useToast()`. Monta un único `MsToastContainer` en la raíz de la app (en SSR, instala también `app.use(createMsToast())` para que cada petición tenga su propio estado). En esta página, el contenedor está en el primer ejemplo y atiende a todos."
   },
+  "features": [
+    {
+      "pt-BR": "API useToast() com atalhos por tom, como success e danger",
+      "en-US": "useToast() API with per-tone shortcuts such as success and danger",
+      "es-ES": "API useToast() con atajos por tono, como success y danger"
+    },
+    {
+      "pt-BR": "Seis posições na tela, agrupadas pelo MsToastContainer",
+      "en-US": "Six screen placements, grouped by MsToastContainer",
+      "es-ES": "Seis posiciones en pantalla, agrupadas por MsToastContainer"
+    },
+    {
+      "pt-BR": "Duração de 4 s por padrão ou persistente com 0",
+      "en-US": "4 s duration by default, or persistent with 0",
+      "es-ES": "Duración de 4 s por defecto, o persistente con 0"
+    },
+    {
+      "pt-BR": "O temporizador pausa ao passar o mouse ou focar",
+      "en-US": "Timer pauses on hover or focus",
+      "es-ES": "El temporizador se pausa al pasar el ratón o al enfocar"
+    },
+    {
+      "pt-BR": "Oito tons com ícone, título opcional e botão de fechar",
+      "en-US": "Eight tones with an icon, optional title and close button",
+      "es-ES": "Ocho tonos con icono, título opcional y botón de cerrar"
+    }
+  ],
+  "anatomy": "<!-- once, at the app root -->\n<MsToastContainer />\n\n<!-- or render one yourself -->\n<MsToast :toast=\"toast\" @dismiss=\"remove\" />",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`toast.success(mensagem, opções)` adiciona uma notificação; `MsToastContainer` a exibe e some depois de 4 segundos.",
         "en-US": "`toast.success(message, options)` adds a notification; `MsToastContainer` shows it and it disappears after 4 seconds.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "Há um atalho por tom: `info`, `success`, `warning`, `danger`, além de `primary`, `neutral` e outros.",
         "en-US": "There is a shortcut per tone: `info`, `success`, `warning`, `danger`, plus `primary`, `neutral` and more.",
@@ -25,7 +61,11 @@
     },
     {
       "file": "Placement",
-      "title": { "pt-BR": "Posição", "en-US": "Placement", "es-ES": "Posición" },
+      "title": {
+        "pt-BR": "Posição",
+        "en-US": "Placement",
+        "es-ES": "Posición"
+      },
       "description": {
         "pt-BR": "A opção `placement` escolhe um dos seis cantos e centros da tela; o padrão é `top-right`.",
         "en-US": "The `placement` option picks one of six corners and centers of the screen; the default is `top-right`.",
@@ -60,8 +100,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- `MsToastContainer` mantém duas regiões vivas sempre no DOM: `role=\"status\"` (polida) e `role=\"alert\"` (assertiva, usada pelo tom `danger`); cada novo toast é anunciado como título e mensagem.\n- Passar o mouse ou focar um toast pausa o tempo de fechamento; ao sair, a contagem continua.\n- O botão de fechar tem rótulo acessível traduzido e é acionado com `Enter` / `Espaço`.\n- Toasts não recebem foco automaticamente: não coloque neles ações que só existam ali.",
-    "en-US": "- `MsToastContainer` keeps two live regions in the DOM at all times: `role=\"status\"` (polite) and `role=\"alert\"` (assertive, used by the `danger` tone); each new toast is announced as title and message.\n- Hovering or focusing a toast pauses its dismiss timer; it resumes on leave.\n- The close button has a translated accessible label and is activated with `Enter` / `Space`.\n- Toasts never take focus automatically: do not put actions in them that exist nowhere else.",
-    "es-ES": "- `MsToastContainer` mantiene dos regiones vivas siempre en el DOM: `role=\"status\"` (educada) y `role=\"alert\"` (asertiva, usada por el tono `danger`); cada toast nuevo se anuncia como título y mensaje.\n- Pasar el ratón o enfocar un toast pausa su temporizador de cierre; se reanuda al salir.\n- El botón de cerrar tiene una etiqueta accesible traducida y se activa con `Enter` / `Espacio`.\n- Los toasts nunca reciben el foco automáticamente: no pongas en ellos acciones que no existan en otro lugar."
-  }
+    "pt-BR": "- `MsToastContainer` mantém duas regiões vivas sempre no DOM: `role=\"status\"` (polite) e `role=\"alert\"` (assertive, usada pelo tom `danger`); cada novo toast é anunciado como título e mensagem.\n- Um `MsToast` avulso é a própria região viva (`status` ou `alert`); dentro do contêiner, `announce` fica desligado para não anunciar duas vezes.\n- Passar o mouse ou focar um toast pausa o temporizador; ele retoma ao sair. O botão de fechar é um `<button>` nativo com rótulo acessível traduzido.\n- Toasts nunca recebem foco automaticamente: não coloque neles ações que não existam em outro lugar e prefira `duration: 0` para mensagens que precisam de tempo de leitura.",
+    "en-US": "- `MsToastContainer` keeps two live regions in the DOM at all times: `role=\"status\"` (polite) and `role=\"alert\"` (assertive, used by the `danger` tone); each new toast is announced as title and message.\n- A standalone `MsToast` is its own live region (`status` or `alert`); inside the container, `announce` is off so nothing is announced twice.\n- Hovering or focusing a toast pauses its timer; it resumes on leave. The close button is a native `<button>` with a translated accessible label.\n- Toasts never take focus automatically: do not put actions in them that exist nowhere else, and prefer `duration: 0` for messages that need reading time.",
+    "es-ES": "- `MsToastContainer` mantiene dos regiones vivas siempre en el DOM: `role=\"status\"` (polite) y `role=\"alert\"` (assertive, usada por el tono `danger`); cada nuevo toast se anuncia como título y mensaje.\n- Un `MsToast` independiente es su propia región viva (`status` o `alert`); dentro del contenedor, `announce` está desactivado para no anunciar dos veces.\n- Pasar el ratón o enfocar un toast pausa su temporizador; se reanuda al salir. El botón de cerrar es un `<button>` nativo con una etiqueta accesible traducida.\n- Los toasts nunca reciben el foco automáticamente: no pongas en ellos acciones que no existan en otro lugar y prefiere `duration: 0` para mensajes que necesiten tiempo de lectura."
+  },
+  "related": ["alert", "banner", "spinner"]
 }

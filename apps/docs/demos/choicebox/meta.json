@@ -4,6 +4,34 @@
     "en-US": "Use a choicebox when each option needs more context than a label, such as plans, add-ons or shipping methods.",
     "es-ES": "Usa la caja de elección cuando cada opción necesita más contexto que una etiqueta, como planes, complementos o métodos de envío."
   },
+  "features": [
+    {
+      "pt-BR": "Seleção única ou múltipla com tipo radio ou checkbox",
+      "en-US": "Single or multiple selection with radio or checkbox type",
+      "es-ES": "Selección única o múltiple con tipo radio o checkbox"
+    },
+    {
+      "pt-BR": "Cartões com título, descrição, ícone, selo e preço",
+      "en-US": "Cards with title, description, icon, badge and price",
+      "es-ES": "Tarjetas con título, descripción, icono, insignia y precio"
+    },
+    {
+      "pt-BR": "Layout vertical, horizontal ou em grade de 1 a 4 colunas",
+      "en-US": "Vertical, horizontal or grid layout with 1 to 4 columns",
+      "es-ES": "Disposición vertical, horizontal o en cuadrícula de 1 a 4 columnas"
+    },
+    {
+      "pt-BR": "Sete tons, três tamanhos e indicador à esquerda ou à direita",
+      "en-US": "Seven tones, three sizes and a left or right indicator",
+      "es-ES": "Siete tonos, tres tamaños e indicador a la izquierda o a la derecha"
+    },
+    {
+      "pt-BR": "Inputs ocultos enviam a seleção com o formulário quando há name",
+      "en-US": "Hidden inputs submit the selection with a form when name is set",
+      "es-ES": "Inputs ocultos envían la selección con el formulario cuando hay name"
+    }
+  ],
+  "anatomy": "<MsChoicebox v-model=\"plan\">\n  <MsChoiceboxItem value=\"pro\">\n    <template #icon />\n    <template #title />\n    <template #badge />\n    <template #price />\n    <template #description />\n    <template #extra />\n  </MsChoiceboxItem>\n</MsChoicebox>",
   "demos": [
     {
       "file": "Basic",
@@ -33,7 +61,11 @@
     },
     {
       "file": "Grid",
-      "title": { "pt-BR": "Grade", "en-US": "Grid", "es-ES": "Cuadrícula" },
+      "title": {
+        "pt-BR": "Grade",
+        "en-US": "Grid",
+        "es-ES": "Cuadrícula"
+      },
       "description": {
         "pt-BR": "`layout=\"grid\"` com `columns` organiza os cartões em colunas; `disabled` bloqueia uma opção.",
         "en-US": "`layout=\"grid\"` with `columns` arranges the cards in columns; `disabled` locks an option.",
@@ -54,9 +86,52 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "No modo radio, entra no grupo pelo cartão marcado (ou o primeiro habilitado); no modo checkbox, passa por cada cartão habilitado",
+        "en-US": "In radio mode, enters the group on the checked card (or the first enabled one); in checkbox mode, moves through each enabled card",
+        "es-ES": "En modo radio, entra en el grupo por la tarjeta marcada (o la primera habilitada); en modo checkbox, recorre cada tarjeta habilitada"
+      }
+    },
+    {
+      "keys": ["Space", "Enter"],
+      "action": {
+        "pt-BR": "Seleciona ou alterna o cartão focado",
+        "en-US": "Selects or toggles the focused card",
+        "es-ES": "Selecciona o alterna la tarjeta enfocada"
+      }
+    },
+    {
+      "keys": ["↓", "→"],
+      "action": {
+        "pt-BR": "No modo radio, move o foco e a seleção para o próximo cartão habilitado, voltando ao início",
+        "en-US": "In radio mode, moves focus and selection to the next enabled card, wrapping around",
+        "es-ES": "En modo radio, mueve el foco y la selección a la siguiente tarjeta habilitada, volviendo al inicio"
+      }
+    },
+    {
+      "keys": ["↑", "←"],
+      "action": {
+        "pt-BR": "No modo radio, move o foco e a seleção para o cartão habilitado anterior, voltando ao fim",
+        "en-US": "In radio mode, moves focus and selection to the previous enabled card, wrapping around",
+        "es-ES": "En modo radio, mueve el foco y la selección a la tarjeta habilitada anterior, volviendo al final"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "No modo radio, seleciona o primeiro ou o último cartão habilitado",
+        "en-US": "In radio mode, selects the first or last enabled card",
+        "es-ES": "En modo radio, selecciona la primera o la última tarjeta habilitada"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O contêiner tem `role=\"radiogroup\"` (ou `role=\"group\"` com `type=\"checkbox\"`); dê nome a ele com `aria-label`.\n- Cada cartão tem `role=\"radio\"` ou `role=\"checkbox\"` com `aria-checked` e `tabindex=\"0\"`.\n- `Tab` passa por todos os cartões habilitados; `Espaço` ou `Enter` seleciona ou alterna o cartão focado. Não há navegação por setas.\n- Cartões desabilitados recebem `aria-disabled=\"true\"` e saem da ordem de tabulação.",
-    "en-US": "- The container has `role=\"radiogroup\"` (or `role=\"group\"` with `type=\"checkbox\"`); name it with `aria-label`.\n- Each card has `role=\"radio\"` or `role=\"checkbox\"` with `aria-checked` and `tabindex=\"0\"`.\n- `Tab` goes through every enabled card; `Space` or `Enter` selects or toggles the focused card. There is no arrow-key navigation.\n- Disabled cards get `aria-disabled=\"true\"` and leave the tab order.",
-    "es-ES": "- El contenedor tiene `role=\"radiogroup\"` (o `role=\"group\"` con `type=\"checkbox\"`); nómbralo con `aria-label`.\n- Cada tarjeta tiene `role=\"radio\"` o `role=\"checkbox\"` con `aria-checked` y `tabindex=\"0\"`.\n- `Tab` recorre todas las tarjetas habilitadas; `Espacio` o `Enter` selecciona o alterna la tarjeta enfocada. No hay navegación con flechas.\n- Las tarjetas deshabilitadas reciben `aria-disabled=\"true\"` y salen del orden de tabulación."
-  }
+    "pt-BR": "- O contêiner tem `role=\"radiogroup\"` (ou `role=\"group\"` com `type=\"checkbox\"`); dê nome a ele com `aria-label`.\n- Cada cartão tem `role=\"radio\"` ou `role=\"checkbox\"` com `aria-checked`; o indicador visual fica com `aria-hidden`.\n- No modo radio, o grupo é uma única parada de tabulação (tabindex móvel) e as setas respeitam a direção RTL; no modo checkbox, cada cartão é focável.\n- Cartões desabilitados recebem `aria-disabled=\"true\"`, saem da ordem de tabulação e são pulados pelas setas.",
+    "en-US": "- The container has `role=\"radiogroup\"` (or `role=\"group\"` with `type=\"checkbox\"`); name it with `aria-label`.\n- Each card has `role=\"radio\"` or `role=\"checkbox\"` with `aria-checked`; the visual indicator is `aria-hidden`.\n- In radio mode the group is a single tab stop (roving tabindex) and the arrow keys follow RTL direction; in checkbox mode every card is focusable.\n- Disabled cards get `aria-disabled=\"true\"`, leave the tab order and are skipped by the arrow keys.",
+    "es-ES": "- El contenedor tiene `role=\"radiogroup\"` (o `role=\"group\"` con `type=\"checkbox\"`); nómbralo con `aria-label`.\n- Cada tarjeta tiene `role=\"radio\"` o `role=\"checkbox\"` con `aria-checked`; el indicador visual tiene `aria-hidden`.\n- En modo radio el grupo es una única parada de tabulación (tabindex móvil) y las flechas respetan la dirección RTL; en modo checkbox cada tarjeta es enfocable.\n- Las tarjetas deshabilitadas reciben `aria-disabled=\"true\"`, salen del orden de tabulación y las flechas las omiten."
+  },
+  "related": ["radio-group", "checkbox", "segmented-control", "card"]
 }

@@ -24,19 +24,11 @@ function onDismiss(reason: string) {
 
 <template>
   <div
-    style="
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      width: 100%;
-      max-width: 420px;
-      padding: 12px;
-      border: 1px solid var(--ms-color-border-default);
-      border-radius: 8px;
-    "
+    class="ms-u-flex ms-u-items-center ms-u-gap-3 ms-u-w-full ms-u-max-w-md"
+    style="padding: 12px; border: 1px solid var(--ms-color-border-default); border-radius: 8px"
   >
     <MsAvatar name="Lucas Almeida" size="sm" />
-    <div style="flex: 1; font-size: 14px">
+    <div class="ms-u-flex-1" style="font-size: 14px">
       <strong>Lucas Almeida</strong>
       <div style="color: var(--ms-color-text-muted)">lucas@acme.com.br</div>
     </div>

@@ -4,6 +4,34 @@
     "en-US": "`MsAppShell` builds an application frame: slots for top bar, navigation rail, sidebar, content, aside, footer and status bar. It fills `100vh` by default; in these examples `:full-height=\"false\"` and a fixed height keep it inside the frame.",
     "es-ES": "`MsAppShell` arma el marco de una aplicación: slots para barra superior, riel de navegación, barra lateral, contenido, panel lateral, pie y barra de estado. Por defecto ocupa `100vh`; en estos ejemplos `:full-height=\"false\"` y una altura fija lo mantienen dentro del marco."
   },
+  "features": [
+    {
+      "pt-BR": "Slots para barra superior, trilho de navegação, barra lateral, conteúdo, painel lateral, rodapé e barra de status",
+      "en-US": "Slots for top bar, navigation rail, sidebar, content, aside, footer and status bar",
+      "es-ES": "Slots para barra superior, riel de navegación, barra lateral, contenido, panel lateral, pie y barra de estado"
+    },
+    {
+      "pt-BR": "Cada região gera um elemento de landmark nativo: header, nav, aside, main e footer",
+      "en-US": "Each region renders a native landmark element: header, nav, aside, main and footer",
+      "es-ES": "Cada región genera un elemento landmark nativo: header, nav, aside, main y footer"
+    },
+    {
+      "pt-BR": "Estado recolhido da barra lateral compartilhado via v-model:sidebarCollapsed",
+      "en-US": "Sidebar collapsed state shared through v-model:sidebarCollapsed",
+      "es-ES": "Estado contraído de la barra lateral compartido mediante v-model:sidebarCollapsed"
+    },
+    {
+      "pt-BR": "Larguras ajustáveis para barra lateral (aberta e recolhida), trilho e painel lateral",
+      "en-US": "Adjustable widths for the sidebar (expanded and collapsed), rail and aside",
+      "es-ES": "Anchos ajustables para la barra lateral (abierta y contraída), el riel y el panel lateral"
+    },
+    {
+      "pt-BR": "Barra superior fixa e barra de status com tons info, success, warning e danger",
+      "en-US": "Fixed top bar and a status bar with info, success, warning and danger tones",
+      "es-ES": "Barra superior fija y barra de estado con tonos info, success, warning y danger"
+    }
+  ],
+  "anatomy": "<MsAppShell>\n  <template #topbar><MsTopbar /></template>\n  <template #rail><MsNavigationRail /></template>\n  <template #sidebar><MsAppShellSidebar /></template>\n  <MsContent />\n  <template #aside><MsAside /></template>\n  <template #footer><MsAppShellFooter /></template>\n  <template #statusbar><MsStatusBar /></template>\n</MsAppShell>",
   "demos": [
     {
       "file": "Dashboard",
@@ -49,5 +77,6 @@
     "pt-BR": "- As partes geram landmarks: `MsTopbar` é `<header>`, `MsAppShellSidebar` e `MsAside` são `<aside>`, `MsContent` é `<main>` e `MsAppShellFooter` é `<footer>`.\n- `MsNavigationRail` é um `<nav>` com `aria-label` vindo das mensagens da biblioteca.\n- `MsStatusBar` tem `role=\"status\"`: mudanças no texto são anunciadas por leitores de tela, então evite atualizá-lo a todo momento.\n- Use apenas um `MsContent` (`<main>`) por página.",
     "en-US": "- The parts create landmarks: `MsTopbar` is a `<header>`, `MsAppShellSidebar` and `MsAside` are `<aside>`, `MsContent` is `<main>` and `MsAppShellFooter` is `<footer>`.\n- `MsNavigationRail` is a `<nav>` with an `aria-label` from the library messages.\n- `MsStatusBar` has `role=\"status\"`: text changes are announced by screen readers, so avoid updating it constantly.\n- Use a single `MsContent` (`<main>`) per page.",
     "es-ES": "- Las partes crean landmarks: `MsTopbar` es un `<header>`, `MsAppShellSidebar` y `MsAside` son `<aside>`, `MsContent` es `<main>` y `MsAppShellFooter` es `<footer>`.\n- `MsNavigationRail` es un `<nav>` con un `aria-label` de los mensajes de la biblioteca.\n- `MsStatusBar` tiene `role=\"status\"`: los cambios de texto se anuncian en lectores de pantalla, así que evita actualizarlo constantemente.\n- Usa un solo `MsContent` (`<main>`) por página."
-  }
+  },
+  "related": ["sidebar", "navbar", "sidebar-menu", "page"]
 }

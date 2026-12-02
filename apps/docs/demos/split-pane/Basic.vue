@@ -7,8 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    class="ms-u-border ms-u-rounded-lg"
-    style="width: 100%; max-width: 720px; height: 280px; overflow: hidden"
+    class="ms-u-border ms-u-rounded-lg ms-u-w-full"
+    style="max-width: 720px; height: 280px; overflow: hidden"
   >
     <MsSplitPane>
       <template #first>
@@ -20,8 +20,8 @@ const t = useDemoStrings(strings);
       <template #second>
         <div class="ms-u-p-4">
           <div class="ms-u-font-semibold ms-u-mb-2">{{ t.preview }}</div>
-          <h3 style="margin: 0 0 8px">{{ t.heading }}</h3>
-          <p style="margin: 0">{{ t.paragraph }}</p>
+          <h3 class="ms-u-m-0 ms-u-mb-2">{{ t.heading }}</h3>
+          <p class="ms-u-m-0">{{ t.paragraph }}</p>
         </div>
       </template>
     </MsSplitPane>

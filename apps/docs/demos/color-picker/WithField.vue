@@ -9,7 +9,7 @@ const accent = ref("#8b5cf6");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.accentLabel" :description="t.accentHelp">
       <MsColorPicker v-model="accent" />
     </MsField>

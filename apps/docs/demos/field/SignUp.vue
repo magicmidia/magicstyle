@@ -32,7 +32,7 @@ function onSubmit(): void {
 <template>
   <form
     novalidate
-    style="display: grid; gap: 16px; width: 100%; max-width: 380px"
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm"
     @submit.prevent="onSubmit"
   >
     <MsField :label="t.fullName" :error="errors.name" required>

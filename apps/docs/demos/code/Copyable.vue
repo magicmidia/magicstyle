@@ -8,14 +8,14 @@ const lastCopied = ref("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; max-width: 560px">
-    <div style="display: grid; gap: 4px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-max-w-xl">
+    <div class="ms-u-grid ms-u-gap-1">
       <small>{{ t.apiKeyLabel }}</small>
       <MsCode copyable variant="outline" @copy="lastCopied = $event"
         >sk_live_51Nx8QaT2v9Lm4Rz</MsCode
       >
     </div>
-    <div style="display: grid; gap: 4px">
+    <div class="ms-u-grid ms-u-gap-1">
       <small>{{ t.webhookLabel }}</small>
       <MsCode copyable variant="outline" @copy="lastCopied = $event">
         https://api.acme.dev/webhooks/orders

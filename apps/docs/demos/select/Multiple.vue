@@ -19,7 +19,7 @@ const technologies: MsSelectOption[] = [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.stack" :description="t.stackHelp">
       <MsSelect
         v-model="stack"

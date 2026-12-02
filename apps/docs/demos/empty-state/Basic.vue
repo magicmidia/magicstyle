@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 480px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsEmptyState :title="t.noProjectsTitle" :description="t.noProjectsDescription">
       <MsButton>{{ t.createProject }}</MsButton>
       <MsButton variant="outline" tone="neutral">{{ t.importProject }}</MsButton>

@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; width: 100%; max-width: 760px">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-w-full" style="max-width: 760px">
     <MsNavbar tone="primary">
       <template #brand>{{ t.brand }}</template>
       <MsLink href="#" variant="subtle" underline="hover">{{ t.dashboard }}</MsLink>

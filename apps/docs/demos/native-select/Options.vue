@@ -15,7 +15,7 @@ const plans = computed<MsNativeSelectOption[]>(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 320px">
+  <div class="ms-u-w-full ms-u-max-w-xs">
     <MsField :label="t.plan" :description="t.planHint">
       <MsNativeSelect v-model="plan" :options="plans" />
     </MsField>

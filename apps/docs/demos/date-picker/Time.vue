@@ -11,7 +11,8 @@ const closes = ref<MsDatePickerModelValue>("18:30");
 
 <template>
   <div
-    style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; max-width: 360px"
+    class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm"
+    style="grid-template-columns: 1fr 1fr"
   >
     <MsDatePicker v-model="opens" mode="time" :minute-step="30" :placeholder="t.opensAt" />
     <MsDatePicker

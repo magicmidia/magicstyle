@@ -35,7 +35,7 @@ function beforeChange(from: number, to: number): boolean {
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 560px">
+  <div class="ms-u-w-full ms-u-max-w-xl">
     <MsFormWizard
       v-model="step"
       :steps="steps"
@@ -44,7 +44,7 @@ function beforeChange(from: number, to: number): boolean {
       @finish="submitted = true"
     >
       <template #contact>
-        <div style="display: grid; gap: 12px">
+        <div class="ms-u-grid ms-u-gap-3">
           <MsField :label="t.email" :error="errors.email" required>
             <MsInput v-model="form.email" type="email" :placeholder="t.emailPlaceholder" />
           </MsField>

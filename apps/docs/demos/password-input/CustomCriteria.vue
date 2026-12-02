@@ -16,7 +16,7 @@ const criteria = computed<MsPasswordCriterion[]>(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.adminPassword" :description="t.adminHint">
       <MsPasswordInput
         v-model="password"

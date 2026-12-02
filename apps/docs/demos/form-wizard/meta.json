@@ -4,10 +4,42 @@
     "en-US": "Use the wizard to split a long form into short steps, with visible progress and validation before moving on.",
     "es-ES": "Usa el asistente para dividir un formulario largo en pasos cortos, con progreso visible y validación antes de avanzar."
   },
+  "features": [
+    {
+      "pt-BR": "Cabeçalho de progresso com título, descrição e ícone por etapa",
+      "en-US": "Progress header with a title, description and icon per step",
+      "es-ES": "Encabezado de progreso con título, descripción e icono por paso"
+    },
+    {
+      "pt-BR": "Um slot por etapa, nomeado pelo id da etapa",
+      "en-US": "One slot per step, named after the step id",
+      "es-ES": "Un slot por paso, con el nombre del id del paso"
+    },
+    {
+      "pt-BR": "Guarda before-change síncrona ou assíncrona para bloquear o avanço",
+      "en-US": "Sync or async before-change guard to block moving on",
+      "es-ES": "Guarda before-change síncrona o asíncrona para bloquear el avance"
+    },
+    {
+      "pt-BR": "Modo linear que impede pular etapas",
+      "en-US": "Linear mode that prevents skipping steps",
+      "es-ES": "Modo lineal que impide saltar pasos"
+    },
+    {
+      "pt-BR": "Slot footer com prev, next, isFirst e isLast para botões próprios",
+      "en-US": "footer slot with prev, next, isFirst and isLast for custom buttons",
+      "es-ES": "Slot footer con prev, next, isFirst e isLast para botones propios"
+    }
+  ],
+  "anatomy": "<MsFormWizard v-model=\"step\" :steps=\"steps\">\n  <template #account>…</template>\n  <template #profile>…</template>\n  <template #footer=\"{ prev, next, isFirst, isLast }\">\n    …\n  </template>\n</MsFormWizard>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Cada etapa do array `steps` renderiza o slot com o mesmo `id`; o índice ativo fica em `v-model`.",
         "en-US": "Each entry in `steps` renders the slot with the same `id`; the active index lives in `v-model`.",
@@ -41,9 +73,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Move o foco entre os campos da etapa e os botões Anterior/Próximo",
+        "en-US": "Moves focus through the step fields and the Previous/Next buttons",
+        "es-ES": "Mueve el foco entre los campos del paso y los botones Anterior/Siguiente"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Aciona o botão focado para voltar, avançar ou concluir",
+        "en-US": "Activates the focused button to go back, go forward or finish",
+        "es-ES": "Activa el botón enfocado para volver, avanzar o terminar"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O cabeçalho é um `nav` com `aria-label` e marca a etapa atual com `aria-current=\"step\"`.\n- `Tab`: move o foco entre os campos da etapa e os botões Anterior/Próximo (elementos `button` nativos).\n- `Enter`/`Espaço`: acionam o botão focado. Os indicadores de etapa não são interativos.",
-    "en-US": "- The header is a `nav` with an `aria-label` and marks the current step with `aria-current=\"step\"`.\n- `Tab`: moves focus through the step fields and the Previous/Next buttons (native `button` elements).\n- `Enter`/`Space`: activate the focused button. The step indicators are not interactive.",
-    "es-ES": "- El encabezado es un `nav` con `aria-label` y marca el paso actual con `aria-current=\"step\"`.\n- `Tab`: mueve el foco entre los campos del paso y los botones Anterior/Siguiente (elementos `button` nativos).\n- `Enter`/`Espacio`: activan el botón enfocado. Los indicadores de paso no son interactivos."
-  }
+    "pt-BR": "- O cabeçalho é um `nav` com `aria-label` localizado e marca a etapa atual com `aria-current=\"step\"`.\n- Os indicadores de etapa não são interativos; os botões Anterior/Próximo são `button` nativos, e Anterior fica desabilitado na primeira etapa.\n- Trocar de etapa não move o foco nem anuncia a nova etapa: se precisar, leve o foco ao título da etapa ao tratar `step-change`.\n- Mostre os erros que bloqueiam o avanço (por exemplo com `MsField`), já que `before-change` só cancela a navegação.",
+    "en-US": "- The header is a `nav` with a localized `aria-label` and marks the current step with `aria-current=\"step\"`.\n- The step indicators are not interactive; the Previous/Next buttons are native `button` elements, and Previous is disabled on the first step.\n- Changing steps does not move focus or announce the new step: if needed, move focus to the step heading when handling `step-change`.\n- Show the errors that block moving on (for example with `MsField`), since `before-change` only cancels the navigation.",
+    "es-ES": "- El encabezado es un `nav` con `aria-label` localizado y marca el paso actual con `aria-current=\"step\"`.\n- Los indicadores de paso no son interactivos; los botones Anterior/Siguiente son `button` nativos, y Anterior queda deshabilitado en el primer paso.\n- Cambiar de paso no mueve el foco ni anuncia el nuevo paso: si hace falta, lleva el foco al título del paso al gestionar `step-change`.\n- Muestra los errores que bloquean el avance (por ejemplo con `MsField`), ya que `before-change` solo cancela la navegación."
+  },
+  "related": ["stepper", "field", "progress", "tabs"]
 }

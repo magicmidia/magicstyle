@@ -28,7 +28,7 @@ const options = computed<MsSelectOptionOrGroup[]>(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.framework">
       <MsSelect v-model="framework" :options="options" />
     </MsField>

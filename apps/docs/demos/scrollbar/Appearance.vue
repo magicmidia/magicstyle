@@ -12,7 +12,7 @@ const variants = [
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-4 ms-u-justify-center">
     <MsScrollbar
       v-for="v in variants"
       :key="v.size"
@@ -28,7 +28,7 @@ const variants = [
     >
       <div class="ms-u-p-3">
         <code>{{ `size="${v.size}"` }}</code>
-        <p style="margin: 8px 0 0; line-height: 1.6">{{ t.termsBody }}</p>
+        <p class="ms-u-m-0 ms-u-mt-2" style="line-height: 1.6">{{ t.termsBody }}</p>
       </div>
     </MsScrollbar>
   </div>

@@ -26,7 +26,7 @@ function onDismiss(reason: string) {
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-center">
     <div ref="wrapper" class="ms-dropdown">
       <MsButton caret :open="open" aria-haspopup="menu" @click="open = !open">{{
         t.sortBy
@@ -40,7 +40,7 @@ function onDismiss(reason: string) {
         @dismiss="onDismiss"
       />
     </div>
-    <p style="margin: 0; font-size: 14px">
+    <p class="ms-u-m-0" style="font-size: 14px">
       {{ t.currentSort }} <strong>{{ sortLabel }}</strong>
     </p>
   </div>

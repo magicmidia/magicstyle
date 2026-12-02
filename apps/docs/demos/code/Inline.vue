@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <p style="max-width: 560px; line-height: 1.7">
+  <p class="ms-u-max-w-xl" style="line-height: 1.7">
     {{ t.inlineBefore }} <MsCode>pnpm dev</MsCode> {{ t.inlineMiddle }}
     <MsCode>http://localhost:5173</MsCode>{{ t.inlineAfter }} <MsCode>.env.local</MsCode>.
   </p>

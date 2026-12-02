@@ -10,7 +10,7 @@ const email = ref(t.emailInvalidValue);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.company" required>
       <MsInput v-model="company" :placeholder="t.companyPlaceholder" />
     </MsField>

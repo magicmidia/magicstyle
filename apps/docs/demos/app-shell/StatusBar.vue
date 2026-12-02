@@ -7,8 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
+    class="ms-u-w-full"
     style="
-      width: 100%;
       max-width: 720px;
       height: 260px;
       overflow: hidden;

@@ -18,27 +18,23 @@ const artworks = computed(() => [
 <template>
   <MsScrollbar
     orientation="horizontal"
-    class="ms-u-border ms-u-rounded-md"
-    style="width: 100%; max-width: 480px"
+    class="ms-u-border ms-u-rounded-md ms-u-w-full ms-u-max-w-md"
     tabindex="0"
     role="region"
     :aria-label="t.gallery"
   >
     <div class="ms-u-flex ms-u-gap-4 ms-u-p-4" style="width: max-content">
-      <figure v-for="art in artworks" :key="art.id" style="margin: 0">
+      <figure v-for="art in artworks" :key="art.id" class="ms-u-m-0">
         <img
           :src="`/demo/photo-${art.id}-300x400.svg`"
           :alt="art.artist"
           width="150"
           height="200"
           loading="lazy"
-          class="ms-u-rounded-md"
-          style="display: block; object-fit: cover"
+          class="ms-u-rounded-md ms-u-block"
+          style="object-fit: cover"
         />
-        <figcaption
-          class="ms-u-text-muted"
-          style="font-size: var(--ms-typography-size-sm); padding-top: 6px"
-        >
+        <figcaption class="ms-u-text-muted ms-u-text-sm" style="padding-top: 6px">
           {{ art.artist }}
         </figcaption>
       </figure>

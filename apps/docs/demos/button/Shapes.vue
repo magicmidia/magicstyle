@@ -6,8 +6,8 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
-    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
       <MsButton pill>{{ t.subscribe }}</MsButton>
       <MsButton shape="square" variant="outline" tone="neutral">{{ t.filters }}</MsButton>
       <MsButton wide>{{ t.getStarted }}</MsButton>

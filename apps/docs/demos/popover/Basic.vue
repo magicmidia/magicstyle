@@ -10,6 +10,6 @@ const t = useDemoStrings(strings);
     <template #trigger>
       <MsButton variant="outline" tone="neutral">{{ t.shippingTrigger }}</MsButton>
     </template>
-    <p style="margin: 0">{{ t.shippingBody }}</p>
+    <p class="ms-u-m-0">{{ t.shippingBody }}</p>
   </MsPopover>
 </template>

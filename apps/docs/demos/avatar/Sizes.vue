@@ -14,7 +14,7 @@ const sizes: NonNullable<MsAvatarProps["size"]>[] = [
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-4">
     <MsAvatar
       v-for="size in sizes"
       :key="size"

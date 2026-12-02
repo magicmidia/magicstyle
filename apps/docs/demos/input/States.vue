@@ -10,7 +10,7 @@ const checking = ref(t.checkingValue);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsInput disabled :placeholder="t.disabled" :aria-label="t.disabled" />
     <MsInput v-model="apiKey" readonly :aria-label="t.readonly" />
     <MsInput v-model="invalid" invalid :aria-label="t.invalid" />

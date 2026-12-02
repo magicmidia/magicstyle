@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <p style="max-width: 460px; margin: 0; line-height: 1.6">
+  <p class="ms-u-max-w-md ms-u-m-0" style="line-height: 1.6">
     {{ t.termsBefore }}
     <MsLink href="#">{{ t.terms }}</MsLink>
     {{ t.and }}

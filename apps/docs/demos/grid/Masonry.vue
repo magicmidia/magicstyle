@@ -23,10 +23,10 @@ const pins = computed<Pin[]>(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 720px">
+  <div class="ms-u-w-full" style="max-width: 720px">
     <MsMasonryGrid :items="pins" :cols="3" gap="sm">
       <template #default="{ item }">
-        <figure style="margin: 0" class="ms-u-rounded-lg ms-u-border ms-u-bg-raised">
+        <figure class="ms-u-rounded-lg ms-u-border ms-u-bg-raised ms-u-m-0">
           <img
             :src="(item as Pin).src"
             :alt="(item as Pin).title"
@@ -39,7 +39,7 @@ const pins = computed<Pin[]>(() => [
               borderRadius: '12px 12px 0 0',
             }"
           />
-          <figcaption class="ms-u-p-2" style="font-size: var(--ms-typography-size-sm)">
+          <figcaption class="ms-u-p-2 ms-u-text-sm">
             {{ (item as Pin).title }}
           </figcaption>
         </figure>

@@ -15,13 +15,13 @@ const items = computed<MsContextMenuItem[]>(() => [
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-justify-items-center">
     <MsSwitch v-model="locked" :label="t.lockMenu" />
     <MsContextMenu :items="items" :disabled="locked">
       <div
         tabindex="0"
+        class="ms-u-grid"
         style="
-          display: grid;
           place-items: center;
           width: 320px;
           max-width: 100%;

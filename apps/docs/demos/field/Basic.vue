@@ -8,7 +8,7 @@ const username = ref("");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.username" :description="t.usernameHint">
       <MsInput v-model="username" :placeholder="t.usernamePlaceholder" />
     </MsField>

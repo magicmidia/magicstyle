@@ -12,7 +12,7 @@ function addVisitors() {
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: start">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-start">
     <span style="font-size: 0.875rem; opacity: 0.7">{{ t.visitorsLabel }}</span>
     <MsAnimatedNumber :value="visitors" style="font-size: 2.5rem; font-weight: 700" />
     <MsButton variant="outline" tone="neutral" size="sm" @click="addVisitors">

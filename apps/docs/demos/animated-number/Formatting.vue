@@ -24,17 +24,17 @@ function update() {
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; justify-items: start">
-    <div style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 1.5rem; font-weight: 600">
-      <div style="display: grid; gap: 4px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-justify-items-start">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-8" style="font-size: 1.5rem; font-weight: 600">
+      <div class="ms-u-grid ms-u-gap-1">
         <span style="font-size: 0.8125rem; font-weight: 400; opacity: 0.7">{{ t.revenue }}</span>
         <MsAnimatedNumber :value="revenue" :format="formatCurrency" />
       </div>
-      <div style="display: grid; gap: 4px">
+      <div class="ms-u-grid ms-u-gap-1">
         <span style="font-size: 0.8125rem; font-weight: 400; opacity: 0.7">{{ t.conversion }}</span>
         <MsAnimatedNumber :value="conversion" :decimals="1" suffix="%" />
       </div>
-      <div style="display: grid; gap: 4px">
+      <div class="ms-u-grid ms-u-gap-1">
         <span style="font-size: 0.8125rem; font-weight: 400; opacity: 0.7">{{ t.shipment }}</span>
         <MsAnimatedNumber :value="weight" :decimals="1" suffix=" kg" :duration="1600" />
       </div>

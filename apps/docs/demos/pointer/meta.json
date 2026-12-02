@@ -4,10 +4,36 @@
     "en-US": "A decorative mouse cursor follower, teleported to `body`, that reacts to links and buttons. Use it on landing pages and marketing experiences, never as a cursor replacement.",
     "es-ES": "Un seguidor decorativo del cursor del mouse, teletransportado al `body`, que reacciona a enlaces y botones. Úsalo en landing pages y experiencias de marketing, nunca como sustituto del cursor."
   },
+  "features": [
+    {
+      "pt-BR": "Três estilos de seguidor do cursor: dot, ring e spotlight",
+      "en-US": "Three cursor follower styles: dot, ring and spotlight",
+      "es-ES": "Tres estilos de seguidor del cursor: dot, ring y spotlight"
+    },
+    {
+      "pt-BR": "Destaque ao passar sobre links, botões e campos",
+      "en-US": "Highlight while over links, buttons and inputs",
+      "es-ES": "Resaltado al pasar sobre enlaces, botones y campos"
+    },
+    {
+      "pt-BR": "Teleportado para o body, com aria-hidden e pointer-events: none",
+      "en-US": "Teleported to the body, with aria-hidden and pointer-events: none",
+      "es-ES": "Teletransportado al body, con aria-hidden y pointer-events: none"
+    },
+    {
+      "pt-BR": "Desativado com disabled ou com movimento reduzido, removendo o listener global",
+      "en-US": "Turned off with disabled or reduced motion, removing the global listener",
+      "es-ES": "Se desactiva con disabled o con movimiento reducido, quitando el listener global"
+    }
+  ],
   "demos": [
     {
       "file": "Dot",
-      "title": { "pt-BR": "Ponto", "en-US": "Dot", "es-ES": "Punto" },
+      "title": {
+        "pt-BR": "Ponto",
+        "en-US": "Dot",
+        "es-ES": "Punto"
+      },
       "description": {
         "pt-BR": "`variant=\"dot\"` (padrão) é um ponto discreto que acompanha o mouse. Nas demos, o componente só é montado quando o switch está ligado.",
         "en-US": "`variant=\"dot\"` (default) is a subtle dot that follows the mouse. In these demos, the component is only mounted while the switch is on.",
@@ -16,7 +42,11 @@
     },
     {
       "file": "Ring",
-      "title": { "pt-BR": "Anel", "en-US": "Ring", "es-ES": "Anillo" },
+      "title": {
+        "pt-BR": "Anel",
+        "en-US": "Ring",
+        "es-ES": "Anillo"
+      },
       "description": {
         "pt-BR": "`variant=\"ring\"` desenha um anel que muda de estado sobre links e botões.",
         "en-US": "`variant=\"ring\"` draws a ring that changes state over links and buttons.",
@@ -25,7 +55,11 @@
     },
     {
       "file": "Spotlight",
-      "title": { "pt-BR": "Holofote", "en-US": "Spotlight", "es-ES": "Foco" },
+      "title": {
+        "pt-BR": "Holofote",
+        "en-US": "Spotlight",
+        "es-ES": "Foco"
+      },
       "description": {
         "pt-BR": "`variant=\"spotlight\"` projeta um brilho suave ao redor do cursor; use `disabled` para pausar o rastreamento sem desmontar.",
         "en-US": "`variant=\"spotlight\"` casts a soft glow around the cursor; use `disabled` to stop tracking without unmounting.",
@@ -34,8 +68,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- O elemento é `aria-hidden=\"true\"` e usa `pointer-events: none`, então não interfere em cliques nem em leitores de tela.\n- Ele não substitui nem esconde o cursor nativo, e não segue o foco do teclado.\n- O movimento não respeita `prefers-reduced-motion` por conta própria: não monte o componente (ou use `disabled`) quando o usuário preferir menos movimento.",
-    "en-US": "- The element is `aria-hidden=\"true\"` and uses `pointer-events: none`, so it doesn't interfere with clicks or screen readers.\n- It doesn't replace or hide the native cursor, and it doesn't follow keyboard focus.\n- The motion doesn't honor `prefers-reduced-motion` by itself: don't mount the component (or use `disabled`) when the user prefers less motion.",
-    "es-ES": "- El elemento es `aria-hidden=\"true\"` y usa `pointer-events: none`, así que no interfiere con los clics ni con los lectores de pantalla.\n- No reemplaza ni oculta el cursor nativo, y no sigue el foco del teclado.\n- El movimiento no respeta `prefers-reduced-motion` por sí solo: no montes el componente (o usa `disabled`) cuando el usuario prefiera menos movimiento."
-  }
+    "pt-BR": "- O elemento é `aria-hidden=\"true\"` e usa `pointer-events: none`, então não interfere em cliques nem em leitores de tela.\n- Ele não substitui nem esconde o cursor nativo, e não segue o foco do teclado.\n- Com `prefers-reduced-motion: reduce`, o seguidor não é renderizado e o listener de `mousemove` é removido; `disabled` faz o mesmo em qualquer caso.",
+    "en-US": "- The element is `aria-hidden=\"true\"` and uses `pointer-events: none`, so it doesn't interfere with clicks or screen readers.\n- It doesn't replace or hide the native cursor, and it doesn't follow keyboard focus.\n- With `prefers-reduced-motion: reduce`, the follower isn't rendered and the `mousemove` listener is removed; `disabled` does the same in any case.",
+    "es-ES": "- El elemento es `aria-hidden=\"true\"` y usa `pointer-events: none`, así que no interfiere con los clics ni con los lectores de pantalla.\n- No reemplaza ni oculta el cursor nativo, y no sigue el foco del teclado.\n- Con `prefers-reduced-motion: reduce`, el seguidor no se renderiza y se quita el listener de `mousemove`; `disabled` hace lo mismo en cualquier caso."
+  },
+  "related": ["parallax", "canvas"]
 }

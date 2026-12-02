@@ -36,8 +36,8 @@ const sizeOptions = [
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 560px">
-    <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-xl">
+    <ul class="ms-u-m-0 ms-u-grid ms-u-gap-2" style="list-style: none; padding: 0">
       <li
         v-for="row in rows"
         :key="row.id"

@@ -14,7 +14,7 @@ const size = reactive({ width: "1280", height: "720" });
     <template #trigger>
       <MsButton variant="outline" tone="neutral">{{ t.resize }}</MsButton>
     </template>
-    <div style="display: grid; gap: 12px">
+    <div class="ms-u-grid ms-u-gap-3">
       <MsField :label="t.width" orientation="horizontal" size="sm">
         <MsInput v-model="size.width" size="sm" type="number" />
       </MsField>

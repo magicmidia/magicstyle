@@ -8,7 +8,7 @@ const sizes = ["sm", "md", "lg"] as const;
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-justify-items-center">
     <MsTabs v-for="size in sizes" :key="size" default-value="code" :size="size">
       <MsTabList :aria-label="t.view">
         <MsTab value="preview">{{ t.preview }}</MsTab>

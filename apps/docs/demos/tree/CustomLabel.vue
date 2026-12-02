@@ -22,10 +22,10 @@ const expanded = ref<MsTreeKey[]>(["inbox"]);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsTree v-model:expanded-keys="expanded" :items="folders" :aria-label="t.foldersLabel">
       <template #default="{ node }">
-        <span style="display: inline-flex; align-items: center; gap: 8px">
+        <span class="ms-u-inline-flex ms-u-items-center ms-u-gap-2">
           {{ node.label }}
           <MsBadge v-if="counts[node.key]" variant="soft" size="xs" pill>
             {{ counts[node.key] }}

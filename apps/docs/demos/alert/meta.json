@@ -4,10 +4,42 @@
     "en-US": "Highlighted message within the page flow for notices, confirmations and errors. The default tone is `neutral`; pick another tone according to severity.",
     "es-ES": "Mensaje destacado dentro del flujo de la página para avisos, confirmaciones y errores. El tono predeterminado es `neutral`; elige otro tono según la gravedad."
   },
+  "features": [
+    {
+      "pt-BR": "Três variantes (soft, solid e outline) e oito tons semânticos",
+      "en-US": "Three variants (soft, solid and outline) and eight semantic tones",
+      "es-ES": "Tres variantes (soft, solid y outline) y ocho tonos semánticos"
+    },
+    {
+      "pt-BR": "Ícone padrão por tom, simples ou em destaque",
+      "en-US": "Default icon per tone, plain or featured",
+      "es-ES": "Icono por defecto según el tono, simple o destacado"
+    },
+    {
+      "pt-BR": "Título, descrição e slot de ações",
+      "en-US": "Title, description and an actions slot",
+      "es-ES": "Título, descripción y slot de acciones"
+    },
+    {
+      "pt-BR": "Botão de fechar opcional com rótulo traduzido",
+      "en-US": "Optional close button with a translated label",
+      "es-ES": "Botón de cerrar opcional con etiqueta traducida"
+    },
+    {
+      "pt-BR": "Três tamanhos e alinhamento central ou no topo",
+      "en-US": "Three sizes and center or start alignment",
+      "es-ES": "Tres tamaños y alineación central o al inicio"
+    }
+  ],
+  "anatomy": "<MsAlert tone=\"warning\" dismissible>\n  <template #icon />\n  <template #title />\n  <!-- default slot: description -->\n  <template #actions />\n  <template #close />\n</MsAlert>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Sem `tone`, o alerta usa o tom neutro, com `title` e `description`.",
         "en-US": "Without `tone`, the alert uses the neutral tone, with `title` and `description`.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "Use `info`, `success`, `warning` e `danger` para comunicar o tipo da mensagem; o ícone acompanha o tom.",
         "en-US": "Use `info`, `success`, `warning` and `danger` to convey the kind of message; the icon follows the tone.",
@@ -25,7 +61,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`variant` alterna entre `soft` (padrão), `outline` e `solid`.",
         "en-US": "`variant` switches between `soft` (default), `outline` and `solid`.",
@@ -60,8 +100,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- Renderiza `role=\"alert\"`: leitores de tela anunciam o conteúdo assim que o alerta entra na página. Para mensagens estáticas que já estão na página ao carregar, o anúncio pode ser redundante.\n- O botão de fechar (`dismissible`) é um `<button>` com rótulo acessível traduzido, alcançável com `Tab` e acionado com `Enter` / `Espaço`.\n- O ícone é decorativo; a gravidade precisa estar clara no texto, não só na cor.",
-    "en-US": "- Renders `role=\"alert\"`: screen readers announce the content as soon as the alert enters the page. For static messages that are already on the page at load, the announcement can be redundant.\n- The close button (`dismissible`) is a `<button>` with a translated accessible label, reachable with `Tab` and activated with `Enter` / `Space`.\n- The icon is decorative; severity must be clear from the text, not just the color.",
-    "es-ES": "- Renderiza `role=\"alert\"`: los lectores de pantalla anuncian el contenido en cuanto la alerta aparece en la página. Para mensajes estáticos presentes desde la carga, el anuncio puede ser redundante.\n- El botón de cerrar (`dismissible`) es un `<button>` con etiqueta accesible traducida, accesible con `Tab` y activable con `Enter` / `Espacio`.\n- El icono es decorativo; la gravedad debe quedar clara en el texto, no solo en el color."
-  }
+    "pt-BR": "- Renderiza `role=\"alert\"`: leitores de tela anunciam o conteúdo assim que o alerta entra na página. Para mensagens estáticas já presentes no carregamento, o anúncio pode ser redundante.\n- O botão de fechar (`dismissible`) é um `<button>` nativo com rótulo acessível traduzido. Ao fechar, o alerta sai do DOM e o foco não é movido: considere levá-lo a um elemento próximo.\n- O ícone é decorativo (`aria-hidden`); a gravidade deve ficar clara pelo texto, não só pela cor.",
+    "en-US": "- Renders `role=\"alert\"`: screen readers announce the content as soon as the alert enters the page. For static messages that are already on the page at load, the announcement can be redundant.\n- The close button (`dismissible`) is a native `<button>` with a translated accessible label. On close, the alert leaves the DOM and focus is not moved: consider sending it to a nearby element.\n- The icon is decorative (`aria-hidden`); severity must be clear from the text, not just the color.",
+    "es-ES": "- Renderiza `role=\"alert\"`: los lectores de pantalla anuncian el contenido en cuanto la alerta entra en la página. Para mensajes estáticos que ya están en la página al cargar, el anuncio puede ser redundante.\n- El botón de cerrar (`dismissible`) es un `<button>` nativo con una etiqueta accesible traducida. Al cerrar, la alerta sale del DOM y el foco no se mueve: considera llevarlo a un elemento cercano.\n- El icono es decorativo (`aria-hidden`); la gravedad debe quedar clara por el texto, no solo por el color."
+  },
+  "related": ["banner", "toast", "empty-state", "confirm-dialog"]
 }

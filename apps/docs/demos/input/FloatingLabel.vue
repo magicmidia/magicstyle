@@ -9,7 +9,7 @@ const password = ref("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsInput v-model="name" autocomplete="name" :floating-label="t.fullName" />
     <MsInput
       v-model="password"

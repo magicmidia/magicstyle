@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 24px; max-width: 560px">
+  <div class="ms-u-grid ms-u-gap-6 ms-u-max-w-xl">
     <MsBlockquote variant="card" author="Renato Dias" :author-role="t.ctoRole" icon>
       <p>{{ t.quoteShip }}</p>
     </MsBlockquote>

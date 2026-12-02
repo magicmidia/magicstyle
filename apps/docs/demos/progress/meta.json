@@ -4,10 +4,41 @@
     "en-US": "Shows the progress of a task with a known value, or a continuous animation when the duration is unknown.",
     "es-ES": "Muestra el avance de una tarea con valor conocido, o una animación continua cuando la duración es desconocida."
   },
+  "features": [
+    {
+      "pt-BR": "Barra com valor, mínimo e máximo, ou modo indeterminado",
+      "en-US": "Bar with value, min and max, or an indeterminate mode",
+      "es-ES": "Barra con valor, mínimo y máximo, o modo indeterminado"
+    },
+    {
+      "pt-BR": "Sete alturas, de 2px a 24px, e três formas",
+      "en-US": "Seven heights from 2px to 24px and three shapes",
+      "es-ES": "Siete alturas, de 2px a 24px, y tres formas"
+    },
+    {
+      "pt-BR": "Seis tons, com gradiente opcional",
+      "en-US": "Six tones, with an optional gradient",
+      "es-ES": "Seis tonos, con degradado opcional"
+    },
+    {
+      "pt-BR": "Listras estáticas ou animadas",
+      "en-US": "Static or animated stripes",
+      "es-ES": "Rayas estáticas o animadas"
+    },
+    {
+      "pt-BR": "Rótulo e porcentagem no cabeçalho ou dentro da barra",
+      "en-US": "Label and percentage in the header or inside the bar",
+      "es-ES": "Etiqueta y porcentaje en la cabecera o dentro de la barra"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`label` descreve a tarefa e `show-value` exibe o percentual ao lado.",
         "en-US": "`label` describes the task and `show-value` shows the percentage next to it.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "`tone` aceita `primary`, `accent`, `neutral`, `success`, `warning` e `danger`; `gradient` aplica um degradê na barra.",
         "en-US": "`tone` accepts `primary`, `accent`, `neutral`, `success`, `warning` and `danger`; `gradient` applies a gradient to the bar.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` vai de `2xs` (2px) a `2xl` (24px); nos maiores, `inline-value` mostra o percentual dentro da barra.",
         "en-US": "`size` goes from `2xs` (2px) to `2xl` (24px); on the larger ones, `inline-value` shows the percentage inside the bar.",
@@ -60,8 +99,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- A trilha usa `role=\"progressbar\"` com `aria-valuemin`, `aria-valuemax`, `aria-valuenow` e `aria-valuetext` (percentual).\n- `label` vira o `aria-label` da barra; sem ele, a barra fica sem nome acessível.\n- No modo indeterminado, `aria-valuenow` é omitido e `aria-valuetext` anuncia o texto traduzido de carregamento.",
-    "en-US": "- The track uses `role=\"progressbar\"` with `aria-valuemin`, `aria-valuemax`, `aria-valuenow` and `aria-valuetext` (percentage).\n- `label` becomes the bar's `aria-label`; without it the bar has no accessible name.\n- In indeterminate mode `aria-valuenow` is omitted and `aria-valuetext` announces the translated loading text.",
-    "es-ES": "- La pista usa `role=\"progressbar\"` con `aria-valuemin`, `aria-valuemax`, `aria-valuenow` y `aria-valuetext` (porcentaje).\n- `label` se convierte en el `aria-label` de la barra; sin él, la barra no tiene nombre accesible.\n- En modo indeterminado se omite `aria-valuenow` y `aria-valuetext` anuncia el texto traducido de carga."
-  }
+    "pt-BR": "- A trilha usa `role=\"progressbar\"` com `aria-valuemin`, `aria-valuemax`, `aria-valuenow` e `aria-valuetext` (porcentagem).\n- `label` vira o `aria-label` da barra; sem ele (ou usando só o slot `label`), a barra fica sem nome acessível.\n- No modo indeterminado, `aria-valuenow` é omitido e `aria-valuetext` anuncia o texto de carregamento traduzido.\n- Com movimento reduzido, a barra não anima a transição, as listras param e a animação indeterminada fica mais lenta.",
+    "en-US": "- The track uses `role=\"progressbar\"` with `aria-valuemin`, `aria-valuemax`, `aria-valuenow` and `aria-valuetext` (percentage).\n- `label` becomes the bar's `aria-label`; without it (or with only the `label` slot), the bar has no accessible name.\n- In indeterminate mode `aria-valuenow` is omitted and `aria-valuetext` announces the translated loading text.\n- With reduced motion, the bar does not animate its transition, stripes stop and the indeterminate animation slows down.",
+    "es-ES": "- La pista usa `role=\"progressbar\"` con `aria-valuemin`, `aria-valuemax`, `aria-valuenow` y `aria-valuetext` (porcentaje).\n- `label` se convierte en el `aria-label` de la barra; sin él (o usando solo el slot `label`), la barra no tiene nombre accesible.\n- En modo indeterminado se omite `aria-valuenow` y `aria-valuetext` anuncia el texto de carga traducido.\n- Con movimiento reducido, la barra no anima la transición, las rayas se detienen y la animación indeterminada se ralentiza."
+  },
+  "related": ["progress-radial", "spinner", "skeleton", "stepper"]
 }

@@ -4,6 +4,29 @@
     "en-US": "`MsPage` is the container of an app screen, `MsPageHeader` groups breadcrumbs, title, description and actions, and `MsPageActions` aligns the button bar at the end of a form.",
     "es-ES": "`MsPage` es el contenedor de una pantalla de la app, `MsPageHeader` agrupa breadcrumbs, título, descripción y acciones, y `MsPageActions` alinea la barra de botones al final de un formulario."
   },
+  "features": [
+    {
+      "pt-BR": "Cabeçalho com breadcrumbs, título em h1, descrição e ações",
+      "en-US": "Header with breadcrumbs, an h1 title, description and actions",
+      "es-ES": "Encabezado con breadcrumbs, título en h1, descripción y acciones"
+    },
+    {
+      "pt-BR": "Slots title e description para trocar o nível do heading ou o conteúdo",
+      "en-US": "title and description slots to change the heading level or content",
+      "es-ES": "Slots title y description para cambiar el nivel del encabezado o el contenido"
+    },
+    {
+      "pt-BR": "MsPageActions alinha botões no início, no centro ou no fim",
+      "en-US": "MsPageActions aligns buttons at the start, center or end",
+      "es-ES": "MsPageActions alinea botones al inicio, en el centro o al final"
+    },
+    {
+      "pt-BR": "Modo fluid sem largura máxima e espaçamento compact",
+      "en-US": "Fluid mode without a max width and compact spacing",
+      "es-ES": "Modo fluid sin ancho máximo y espaciado compact"
+    }
+  ],
+  "anatomy": "<MsPage>\n  <MsPageHeader title=\"…\" description=\"…\">\n    <template #breadcrumbs />\n    <template #actions />\n  </MsPageHeader>\n  <!-- sections -->\n  <MsPageActions align=\"end\" />\n</MsPage>",
   "demos": [
     {
       "file": "Basic",
@@ -49,5 +72,6 @@
     "pt-BR": "- A prop `title` renderiza um `<h1>`; mantenha um único `<h1>` por página ou use o slot `title` com o nível de heading adequado.\n- `description` vira um `<p>` logo abaixo do título.\n- Os slots não adicionam papéis ARIA; a ordem de foco segue o DOM (breadcrumbs, título, ações).",
     "en-US": "- The `title` prop renders an `<h1>`; keep a single `<h1>` per page or use the `title` slot with the right heading level.\n- `description` becomes a `<p>` right below the title.\n- The slots add no ARIA roles; focus order follows the DOM (breadcrumbs, title, actions).",
     "es-ES": "- La prop `title` renderiza un `<h1>`; mantén un único `<h1>` por página o usa el slot `title` con el nivel de encabezado adecuado.\n- `description` se convierte en un `<p>` justo debajo del título.\n- Los slots no añaden roles ARIA; el orden de foco sigue el DOM (breadcrumbs, título, acciones)."
-  }
+  },
+  "related": ["app-shell", "breadcrumbs", "container"]
 }

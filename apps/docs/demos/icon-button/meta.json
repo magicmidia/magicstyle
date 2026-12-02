@@ -4,6 +4,33 @@
     "en-US": "Use the icon button in toolbars and compact actions whose icon is widely recognized. Give it an accessible name with the `label` prop (or `aria-label`), because the button has no visible text.",
     "es-ES": "Usa el botón de icono en barras de herramientas y acciones compactas cuyo icono es ampliamente reconocido. Dale un nombre accesible con la prop `label` (o `aria-label`), porque el botón no tiene texto visible."
   },
+  "features": [
+    {
+      "pt-BR": "Nome acessível obrigatório pela prop label, com aviso em desenvolvimento",
+      "en-US": "Required accessible name through the label prop, with a dev-mode warning",
+      "es-ES": "Nombre accesible obligatorio mediante la prop label, con aviso en desarrollo"
+    },
+    {
+      "pt-BR": "Quatro variantes e oito tons semânticos",
+      "en-US": "Four variants and eight semantic tones",
+      "es-ES": "Cuatro variantes y ocho tonos semánticos"
+    },
+    {
+      "pt-BR": "Seis tamanhos, de 2xs a xl, e formatos rounded, circle ou square",
+      "en-US": "Six sizes from 2xs to xl and rounded, circle or square shapes",
+      "es-ES": "Seis tamaños de 2xs a xl y formas rounded, circle o square"
+    },
+    {
+      "pt-BR": "Modo alternável com aria-pressed via active",
+      "en-US": "Toggle mode with aria-pressed through active",
+      "es-ES": "Modo conmutable con aria-pressed mediante active"
+    },
+    {
+      "pt-BR": "Estado de carregamento que troca o ícone por um spinner",
+      "en-US": "Loading state that swaps the icon for a spinner",
+      "es-ES": "Estado de carga que cambia el icono por un spinner"
+    }
+  ],
   "demos": [
     {
       "file": "Variants",
@@ -71,9 +98,20 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Dispara a ação do botão ou alterna o estado pressionado",
+        "en-US": "Triggers the button action or toggles the pressed state",
+        "es-ES": "Ejecuta la acción del botón o alterna el estado pulsado"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza um `<button>` nativo: `Tab` foca e `Enter`/`Espaço` ativam.\n- A prop `label` vira o atributo `aria-label`, o nome acessível do botão; marque o ícone com `aria-hidden=\"true\"`.\n- Com `active` definido, o botão expõe `aria-pressed=\"true\"` ou `\"false\"`.\n- `loading` e `disabled` aplicam `disabled` e `aria-disabled=\"true\"`; `loading` também define `aria-busy=\"true\"`.",
-    "en-US": "- Renders a native `<button>`: `Tab` focuses and `Enter`/`Space` activate.\n- The `label` prop becomes the `aria-label` attribute, the button's accessible name; mark the icon with `aria-hidden=\"true\"`.\n- When `active` is set, the button exposes `aria-pressed=\"true\"` or `\"false\"`.\n- `loading` and `disabled` set `disabled` and `aria-disabled=\"true\"`; `loading` also sets `aria-busy=\"true\"`.",
-    "es-ES": "- Renderiza un `<button>` nativo: `Tab` enfoca y `Enter`/`Espacio` activan.\n- La prop `label` se convierte en el atributo `aria-label`, el nombre accesible del botón; marca el icono con `aria-hidden=\"true\"`.\n- Con `active` definido, el botón expone `aria-pressed=\"true\"` o `\"false\"`.\n- `loading` y `disabled` aplican `disabled` y `aria-disabled=\"true\"`; `loading` también define `aria-busy=\"true\"`."
-  }
+    "pt-BR": "- Renderiza um `<button>` nativo com `type=\"button\"` por padrão.\n- A prop `label` vira o atributo `aria-label`, o nome acessível do botão; sem nome, o componente avisa no console em desenvolvimento. Marque o ícone com `aria-hidden=\"true\"`.\n- Com `active` definido, o botão expõe `aria-pressed=\"true\"` ou `\"false\"`.\n- `loading` e `disabled` aplicam `disabled` e `aria-disabled=\"true\"`, o que tira o botão da ordem de tabulação; `loading` também define `aria-busy=\"true\"`.",
+    "en-US": "- Renders a native `<button>` with `type=\"button\"` by default.\n- The `label` prop becomes the `aria-label` attribute, the button's accessible name; without a name the component warns in the console in development. Mark the icon with `aria-hidden=\"true\"`.\n- When `active` is set, the button exposes `aria-pressed=\"true\"` or `\"false\"`.\n- `loading` and `disabled` set `disabled` and `aria-disabled=\"true\"`, which removes the button from the tab order; `loading` also sets `aria-busy=\"true\"`.",
+    "es-ES": "- Renderiza un `<button>` nativo con `type=\"button\"` por defecto.\n- La prop `label` se convierte en el atributo `aria-label`, el nombre accesible del botón; sin nombre, el componente avisa en la consola en desarrollo. Marca el icono con `aria-hidden=\"true\"`.\n- Con `active` definido, el botón expone `aria-pressed=\"true\"` o `\"false\"`.\n- `loading` y `disabled` aplican `disabled` y `aria-disabled=\"true\"`, lo que quita el botón del orden de tabulación; `loading` también define `aria-busy=\"true\"`."
+  },
+  "related": ["button", "tooltip", "toggle-group", "button-group"]
 }

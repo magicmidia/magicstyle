@@ -8,7 +8,7 @@ const card = reactive({ holder: "", number: "", expiry: "", cvc: "" });
 </script>
 
 <template>
-  <form style="display: grid; gap: 12px; width: 100%; max-width: 380px" @submit.prevent>
+  <form class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm" @submit.prevent>
     <MsField :label="t.holder">
       <MsInput v-model="card.holder" autocomplete="cc-name" :placeholder="t.holderPlaceholder" />
     </MsField>
@@ -20,7 +20,7 @@ const card = reactive({ holder: "", number: "", expiry: "", cvc: "" });
         autocomplete="cc-number"
       />
     </MsField>
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px">
+    <div class="ms-u-grid ms-u-gap-3" style="grid-template-columns: 1fr 1fr">
       <MsField :label="t.expiry">
         <MsMaskedInput
           v-model="card.expiry"

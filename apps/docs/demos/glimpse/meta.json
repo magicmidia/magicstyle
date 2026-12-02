@@ -4,10 +4,41 @@
     "en-US": "Shows a preview of a link's destination (title, description, domain and image) when the user hovers or focuses the link.",
     "es-ES": "Muestra una vista previa del destino de un enlace (título, descripción, dominio e imagen) cuando el usuario pasa el cursor o enfoca el enlace."
   },
+  "features": [
+    {
+      "pt-BR": "Prévia do link com imagem, domínio, favicon, selo, título e descrição",
+      "en-US": "Link preview with image, domain, favicon, badge, title and description",
+      "es-ES": "Vista previa del enlace con imagen, dominio, favicon, insignia, título y descripción"
+    },
+    {
+      "pt-BR": "Abre ao passar o mouse ou focar, com atrasos configuráveis",
+      "en-US": "Opens on hover or focus, with configurable delays",
+      "es-ES": "Se abre al pasar el ratón o al enfocar, con retardos configurables"
+    },
+    {
+      "pt-BR": "Quatro posições: top, bottom, left e right",
+      "en-US": "Four placements: top, bottom, left and right",
+      "es-ES": "Cuatro posiciones: top, bottom, left y right"
+    },
+    {
+      "pt-BR": "Estado de carregamento com skeleton",
+      "en-US": "Loading state with a skeleton",
+      "es-ES": "Estado de carga con skeleton"
+    },
+    {
+      "pt-BR": "No toque, o primeiro toque abre a prévia em vez de navegar",
+      "en-US": "On touch screens, the first tap opens the preview instead of navigating",
+      "es-ES": "En pantallas táctiles, el primer toque abre la vista previa en lugar de navegar"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`href` e `label` geram o link; `title`, `description` e `badge` preenchem o cartão, e o domínio é extraído de `href`. O slot `image` aceita qualquer conteúdo no lugar da miniatura.",
         "en-US": "`href` and `label` render the link; `title`, `description` and `badge` fill the card, and the domain is derived from `href`. The `image` slot accepts any content in place of the thumbnail.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Placement",
-      "title": { "pt-BR": "Posição", "en-US": "Placement", "es-ES": "Posición" },
+      "title": {
+        "pt-BR": "Posição",
+        "en-US": "Placement",
+        "es-ES": "Posición"
+      },
       "description": {
         "pt-BR": "`placement` posiciona o cartão em `top` (padrão), `right`, `bottom` ou `left`.",
         "en-US": "`placement` positions the card at `top` (default), `right`, `bottom` or `left`.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "Loading",
-      "title": { "pt-BR": "Carregando", "en-US": "Loading", "es-ES": "Cargando" },
+      "title": {
+        "pt-BR": "Carregando",
+        "en-US": "Loading",
+        "es-ES": "Cargando"
+      },
       "description": {
         "pt-BR": "Use `loading` com os eventos `open` e `close` para buscar os metadados só quando a prévia for aberta.",
         "en-US": "Use `loading` with the `open` and `close` events to fetch metadata only when the preview opens.",
@@ -33,9 +72,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Foca o link e abre a prévia após showDelay",
+        "en-US": "Focuses the link and opens the preview after showDelay",
+        "es-ES": "Enfoca el enlace y abre la vista previa tras showDelay"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha a prévia imediatamente",
+        "en-US": "Closes the preview immediately",
+        "es-ES": "Cierra la vista previa de inmediato"
+      }
+    },
+    {
+      "keys": ["Enter"],
+      "action": {
+        "pt-BR": "Segue o link",
+        "en-US": "Follows the link",
+        "es-ES": "Sigue el enlace"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O gatilho padrão é um `<a>` nativo; o cartão abre ao focar o link com `Tab` e fecha ao perder o foco.\n- `Esc`: fecha o cartão imediatamente.\n- O cartão tem `role=\"dialog\"` com `aria-label` traduzido, mas não recebe foco; a prévia é um complemento visual, então o texto do link deve bastar por si só.\n- Links com `target=\"_blank\"` (padrão) recebem `rel=\"noopener noreferrer\"` automaticamente.",
-    "en-US": "- The default trigger is a native `<a>`; the card opens when the link receives focus via `Tab` and closes when it loses focus.\n- `Esc`: closes the card immediately.\n- The card has `role=\"dialog\"` with a translated `aria-label`, but it doesn't take focus; the preview is a visual extra, so the link text must stand on its own.\n- Links with `target=\"_blank\"` (the default) get `rel=\"noopener noreferrer\"` automatically.",
-    "es-ES": "- El disparador por defecto es un `<a>` nativo; la tarjeta se abre al enfocar el enlace con `Tab` y se cierra al perder el foco.\n- `Esc`: cierra la tarjeta de inmediato.\n- La tarjeta tiene `role=\"dialog\"` con un `aria-label` traducido, pero no recibe el foco; la vista previa es un complemento visual, así que el texto del enlace debe bastar por sí solo.\n- Los enlaces con `target=\"_blank\"` (por defecto) reciben `rel=\"noopener noreferrer\"` automáticamente."
-  }
+    "pt-BR": "- O gatilho padrão é um `<a>` nativo com `aria-haspopup=\"dialog\"`, `aria-expanded` e `aria-controls`; com um gatilho próprio no slot, esses atributos vão para o primeiro elemento focável. O cartão fecha quando o link perde o foco.\n- O cartão tem `role=\"dialog\"` com `aria-label` traduzido, mas não recebe foco; a prévia é um complemento visual, então o texto do link deve bastar por si só.\n- Links com `target=\"_blank\"` (padrão) recebem `rel=\"noopener noreferrer\"` automaticamente.\n- Com `prefers-reduced-motion: reduce`, a transição do cartão e a animação do skeleton são desativadas.",
+    "en-US": "- The default trigger is a native `<a>` with `aria-haspopup=\"dialog\"`, `aria-expanded` and `aria-controls`; with a custom trigger in the slot, these attributes go on its first focusable element. The card closes when the link loses focus.\n- The card has `role=\"dialog\"` with a translated `aria-label`, but it doesn't take focus; the preview is a visual extra, so the link text must stand on its own.\n- Links with `target=\"_blank\"` (the default) get `rel=\"noopener noreferrer\"` automatically.\n- With `prefers-reduced-motion: reduce`, the card transition and the skeleton animation are turned off.",
+    "es-ES": "- El disparador por defecto es un `<a>` nativo con `aria-haspopup=\"dialog\"`, `aria-expanded` y `aria-controls`; con un disparador propio en el slot, estos atributos van a su primer elemento enfocable. La tarjeta se cierra cuando el enlace pierde el foco.\n- La tarjeta tiene `role=\"dialog\"` con un `aria-label` traducido, pero no recibe el foco; la vista previa es un complemento visual, así que el texto del enlace debe bastar por sí solo.\n- Los enlaces con `target=\"_blank\"` (por defecto) reciben `rel=\"noopener noreferrer\"` automáticamente.\n- Con `prefers-reduced-motion: reduce`, la transición de la tarjeta y la animación del skeleton se desactivan."
+  },
+  "related": ["hover-card", "link", "tooltip"]
 }

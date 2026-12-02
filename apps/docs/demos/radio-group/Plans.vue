@@ -8,7 +8,7 @@ const plan = ref("pro");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 420px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsRadioGroup v-model="plan" card orientation="vertical" :aria-label="t.plan">
       <MsRadio value="starter" :label="t.starter" :description="t.starterHint" />
       <MsRadio value="pro" :label="t.pro" :description="t.proHint" />

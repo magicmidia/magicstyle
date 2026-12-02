@@ -8,7 +8,7 @@ const brands = ["Nimbus", "Vértice", "Kora", "Lumen", "Aurora", "Quanta", "Sola
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; text-align: center">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-text-center">
     <small style="opacity: 0.7">{{ t.trustedBy }}</small>
     <MsMarquee>
       <span

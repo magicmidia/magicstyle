@@ -4,10 +4,42 @@
     "en-US": "The top navigation bar holds the brand, primary links and account actions. The examples keep it static; in an app, use `position=\"sticky\"` or `\"fixed\"`.",
     "es-ES": "La barra de navegación superior reúne la marca, los enlaces principales y las acciones de la cuenta. En los ejemplos es estática; en una app, usa `position=\"sticky\"` o `\"fixed\"`."
   },
+  "features": [
+    {
+      "pt-BR": "Slots para marca, links, ações e menu móvel",
+      "en-US": "Slots for brand, links, actions and a mobile menu",
+      "es-ES": "Slots para marca, enlaces, acciones y menú móvil"
+    },
+    {
+      "pt-BR": "Posição estática, sticky, fixa no topo ou na base",
+      "en-US": "Static, sticky, fixed or fixed-bottom position",
+      "es-ES": "Posición estática, sticky, fija arriba o abajo"
+    },
+    {
+      "pt-BR": "Variantes default, elevated, bordered e glass com nove tons",
+      "en-US": "Default, elevated, bordered and glass variants with nine tones",
+      "es-ES": "Variantes default, elevated, bordered y glass con nueve tonos"
+    },
+    {
+      "pt-BR": "Estilo flutuante, sombra e contêiner de largura máxima",
+      "en-US": "Floating style, shadow and a max-width container",
+      "es-ES": "Estilo flotante, sombra y contenedor de ancho máximo"
+    },
+    {
+      "pt-BR": "Botão de menu móvel com v-model:mobileMenuOpen",
+      "en-US": "Mobile menu toggle with v-model:mobileMenuOpen",
+      "es-ES": "Botón de menú móvil con v-model:mobileMenuOpen"
+    }
+  ],
+  "anatomy": "<MsNavbar v-model:mobile-menu-open=\"open\">\n  <template #brand />\n  <!-- default slot: primary links -->\n  <template #actions />\n  <template #mobile-toggle />\n  <template #mobile-menu />\n</MsNavbar>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Os slots `brand`, padrão e `actions` organizam a barra da esquerda para a direita.",
         "en-US": "The `brand`, default and `actions` slots lay out the bar from left to right.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`bordered`, `elevated` e `glass` (fundo translúcido com desfoque).",
         "en-US": "`bordered`, `elevated` and `glass` (translucent background with blur).",
@@ -25,7 +61,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "`tone` pinta a barra com uma cor da marca e ajusta a cor do texto para manter o contraste.",
         "en-US": "`tone` paints the bar with a brand color and adjusts the text color to keep contrast.",
@@ -34,7 +74,11 @@
     },
     {
       "file": "Floating",
-      "title": { "pt-BR": "Flutuante", "en-US": "Floating", "es-ES": "Flotante" },
+      "title": {
+        "pt-BR": "Flutuante",
+        "en-US": "Floating",
+        "es-ES": "Flotante"
+      },
       "description": {
         "pt-BR": "`floating` afasta a barra das bordas e arredonda os cantos, comum em landing pages.",
         "en-US": "`floating` insets the bar from the edges and rounds its corners, common on landing pages.",
@@ -43,7 +87,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` ajusta a altura mínima e o espaçamento: `sm` (48px), `md` (56px) e `lg` (68px).",
         "en-US": "`size` adjusts the minimum height and padding: `sm` (48px), `md` (56px) and `lg` (68px).",
@@ -52,8 +100,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- Renderiza um `<header>`; envolva os links principais em `<nav>` com `aria-label` e marque a página atual com `aria-current=\"page\"`.\n- Com o slot `mobile-menu`, aparece em telas estreitas um botão com `aria-expanded` e `aria-label` vindo das mensagens da biblioteca.\n- `Tab`: percorre links e ações na ordem do DOM.",
-    "en-US": "- Renders a `<header>`; wrap the primary links in a `<nav>` with `aria-label` and mark the current page with `aria-current=\"page\"`.\n- With the `mobile-menu` slot, narrow screens get a toggle button with `aria-expanded` and an `aria-label` from the library messages.\n- `Tab`: moves through links and actions in DOM order.",
-    "es-ES": "- Renderiza un `<header>`; envuelve los enlaces principales en un `<nav>` con `aria-label` y marca la página actual con `aria-current=\"page\"`.\n- Con el slot `mobile-menu`, las pantallas estrechas muestran un botón con `aria-expanded` y un `aria-label` de los mensajes de la biblioteca.\n- `Tab`: recorre enlaces y acciones en el orden del DOM."
-  }
+    "pt-BR": "- Renderiza um `<header>`; envolva os links principais em um `<nav>` com `aria-label` e marque a página atual com `aria-current=\"page\"`.\n- Com o slot `mobile-menu`, telas estreitas ganham um botão nativo com `aria-expanded` e `aria-label` das mensagens da biblioteca; ele não tem `aria-controls` e o foco não é movido para o menu aberto, que vem no fim do `<header>`.\n- `Tab` passa pelos links e ações na ordem do DOM: mantenha a ordem do código igual à ordem visual.",
+    "en-US": "- Renders a `<header>`; wrap the primary links in a `<nav>` with `aria-label` and mark the current page with `aria-current=\"page\"`.\n- With the `mobile-menu` slot, narrow screens get a native toggle button with `aria-expanded` and an `aria-label` from the library messages; it has no `aria-controls` and focus is not moved into the open menu, which comes at the end of the `<header>`.\n- `Tab` moves through links and actions in DOM order: keep the source order the same as the visual order.",
+    "es-ES": "- Renderiza un `<header>`; envuelve los enlaces principales en un `<nav>` con `aria-label` y marca la página actual con `aria-current=\"page\"`.\n- Con el slot `mobile-menu`, las pantallas estrechas tienen un botón nativo con `aria-expanded` y un `aria-label` de los mensajes de la biblioteca; no tiene `aria-controls` y el foco no se mueve al menú abierto, que va al final del `<header>`.\n- `Tab` recorre los enlaces y las acciones en el orden del DOM: mantén el orden del código igual al orden visual."
+  },
+  "related": ["sidebar", "app-shell", "dock", "breadcrumbs"]
 }

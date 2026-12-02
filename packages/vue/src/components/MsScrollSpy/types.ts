@@ -27,6 +27,7 @@ export interface MsScrollSpyProps {
   /**
    * Scrollable element that contains the sections (element, ref or CSS selector,
    * resolved after mount). Defaults to the window.
+   * @since 0.2.0
    */
   container?: MsScrollSpyContainer;
 }

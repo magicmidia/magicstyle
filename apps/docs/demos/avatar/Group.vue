@@ -16,12 +16,12 @@ const team: MsAvatarProps[] = [
 </script>
 
 <template>
-  <div style="display: grid; gap: 24px">
-    <div style="display: grid; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-6">
+    <div class="ms-u-grid ms-u-gap-2">
       <small>{{ t.projectTeam }}</small>
       <MsAvatarGroup :items="team" :max="4" />
     </div>
-    <div style="display: grid; gap: 8px">
+    <div class="ms-u-grid ms-u-gap-2">
       <small>{{ t.reviewers }}</small>
       <MsAvatarGroup size="sm" spacing="tight">
         <MsAvatar name="Ana Ribeiro" src="/demo/avatar-ana-ribeiro.svg" />
@@ -29,7 +29,7 @@ const team: MsAvatarProps[] = [
         <MsAvatar name="Clara Mendes" tone="accent" />
       </MsAvatarGroup>
     </div>
-    <div style="display: grid; gap: 8px">
+    <div class="ms-u-grid ms-u-gap-2">
       <small>{{ t.attendees }}</small>
       <MsAvatarGroup :items="team" :max="5" size="lg" spacing="loose" />
     </div>

@@ -8,7 +8,7 @@ const attachments = ref<File | File[] | null>([]);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 440px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsField :label="t.attachments" :description="t.attachmentsHint">
       <MsFileInput
         v-model="attachments"

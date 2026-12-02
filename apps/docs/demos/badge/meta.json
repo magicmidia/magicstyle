@@ -4,10 +4,41 @@
     "en-US": "Compact label for statuses, categories and counters. Keep the text short; for removable or clickable items, use `MsTag` instead.",
     "es-ES": "Etiqueta compacta para estados, categorías y contadores. Usa texto corto; para elementos removibles o clicables, prefiere `MsTag`."
   },
+  "features": [
+    {
+      "pt-BR": "Variantes solid, soft e outline com tons semânticos",
+      "en-US": "solid, soft and outline variants with semantic tones",
+      "es-ES": "Variantes solid, soft y outline con tonos semánticos"
+    },
+    {
+      "pt-BR": "Contador com limite maxCount (99+) e showZero opcional",
+      "en-US": "Counter with a maxCount cap (99+) and optional showZero",
+      "es-ES": "Contador con límite maxCount (99+) y showZero opcional"
+    },
+    {
+      "pt-BR": "Ancorado no canto do elemento envolvido com placement",
+      "en-US": "Anchored to a corner of the wrapped element with placement",
+      "es-ES": "Anclado a una esquina del elemento envuelto con placement"
+    },
+    {
+      "pt-BR": "Indicadores dot, dot-only e pulse animado",
+      "en-US": "dot, dot-only and animated pulse indicators",
+      "es-ES": "Indicadores dot, dot-only y pulse animado"
+    },
+    {
+      "pt-BR": "Cinco tamanhos, formato pill e renderização como link com as",
+      "en-US": "Five sizes, a pill shape and rendering as a link with as",
+      "es-ES": "Cinco tamaños, forma pill y renderizado como enlace con as"
+    }
+  ],
   "demos": [
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`solid` é o padrão; `outline` e `soft` reduzem o peso visual para informações secundárias.",
         "en-US": "`solid` is the default; `outline` and `soft` lower the visual weight for secondary information.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "Todos os valores de `tone` em cada variante.",
         "en-US": "Every `tone` value in each variant.",
@@ -51,7 +86,11 @@
     },
     {
       "file": "Pulse",
-      "title": { "pt-BR": "Pulso", "en-US": "Pulse", "es-ES": "Pulso" },
+      "title": {
+        "pt-BR": "Pulso",
+        "en-US": "Pulse",
+        "es-ES": "Pulso"
+      },
       "description": {
         "pt-BR": "`pulse` anima um halo para chamar atenção a estados ao vivo; use com moderação.",
         "en-US": "`pulse` animates a halo to draw attention to live states; use it sparingly.",
@@ -63,5 +102,6 @@
     "pt-BR": "- O badge é um `<span>` sem papel ARIA; o texto é lido junto com o conteúdo ao redor.\n- O ponto de `dot` é decorativo (`aria-hidden=\"true\"`), assim como a cor: o texto precisa transmitir o status sozinho.\n- Um contador ancorado lê apenas o número; dê contexto no rótulo do elemento envolvido (por exemplo, `aria-label=\"Caixa de entrada, 8 não lidas\"`). Um badge `dot-only` não tem texto acessível.",
     "en-US": "- The badge is a `<span>` with no ARIA role; its text is read along with the surrounding content.\n- The `dot` indicator is decorative (`aria-hidden=\"true\"`), and so is color: the text must convey the status on its own.\n- An anchored counter reads only the number; add context to the wrapped element's label (for example, `aria-label=\"Inbox, 8 unread\"`). A `dot-only` badge has no accessible text.",
     "es-ES": "- El badge es un `<span>` sin rol ARIA; su texto se lee junto con el contenido circundante.\n- El punto de `dot` es decorativo (`aria-hidden=\"true\"`), igual que el color: el texto debe transmitir el estado por sí solo.\n- Un contador anclado solo lee el número; da contexto en la etiqueta del elemento envuelto (por ejemplo, `aria-label=\"Bandeja de entrada, 8 sin leer\"`). Un badge `dot-only` no tiene texto accesible."
-  }
+  },
+  "related": ["tag", "status", "avatar"]
 }

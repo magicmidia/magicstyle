@@ -11,7 +11,7 @@ const pill = ref("week");
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 320px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-xs">
     <MsNativeSelect v-model="outline" :aria-label="t.outline">
       <option value="week">{{ t.lastWeek }}</option>
       <option value="month">{{ t.lastMonth }}</option>

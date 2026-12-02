@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-6">
     <MsLink href="#">{{ t.resendCode }}</MsLink>
     <MsLink href="#" disabled>{{ t.resendIn }}</MsLink>
   </div>

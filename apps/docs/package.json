@@ -5,15 +5,16 @@
   "type": "module",
   "description": "Magic-Style documentation site and landing page (VitePress, pt-BR / en / es).",
   "scripts": {
-    "dev": "node scripts/gen-api.ts --if-stale && vitepress dev",
-    "build": "node scripts/gen-api.ts --strict && node scripts/api-i18n.ts --check && vitepress build",
+    "dev": "node scripts/gen-api.ts --if-stale && node scripts/gen-demo-js.ts && vitepress dev",
+    "build": "node scripts/gen-api.ts --strict && node scripts/api-i18n.ts --check && node scripts/gen-demo-js.ts && vitepress build",
     "preview": "vitepress preview --port 4173",
     "typecheck": "vue-tsc -p tsconfig.json --noEmit",
     "e2e": "node scripts/e2e.ts",
     "test": "vitest run --passWithNoTests",
     "gen:api": "node scripts/gen-api.ts",
     "api:i18n": "node scripts/api-i18n.ts",
-    "check:demos": "node scripts/check-demos.ts"
+    "check:demos": "node scripts/check-demos.ts",
+    "gen:demo-js": "node scripts/gen-demo-js.ts"
   },
   "dependencies": {
     "@magic-style/css": "workspace:*",
@@ -29,6 +30,7 @@
     "@types/node": "^26.3.0",
     "axe-core": "^4.13.0",
     "playwright-core": "1.63.0",
+    "prettier": "^3.9.6",
     "typescript": "~5.9.3",
     "vite": "^8.2.2",
     "vitepress": "2.0.0-alpha.20",

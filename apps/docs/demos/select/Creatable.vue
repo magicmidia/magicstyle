@@ -22,7 +22,7 @@ function onCreate(label: string) {
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.issueLabels" :description="t.createHelp">
       <MsSelect
         v-model="labels"

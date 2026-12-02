@@ -19,13 +19,13 @@ const maxDate = isoDate(30);
 </script>
 
 <template>
-  <div style="display: grid; gap: 8px; width: 100%; max-width: 280px">
+  <div class="ms-u-grid ms-u-gap-2 ms-u-w-full ms-u-max-w-xs">
     <MsDatePicker
       v-model="appointment"
       :min-date="minDate"
       :max-date="maxDate"
       :placeholder="t.appointment"
     />
-    <p style="margin: 0">{{ t.bookingWindow }}</p>
+    <p class="ms-u-m-0">{{ t.bookingWindow }}</p>
   </div>
 </template>

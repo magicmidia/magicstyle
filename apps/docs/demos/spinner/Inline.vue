@@ -6,8 +6,8 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; justify-items: center">
-    <div style="display: flex; align-items: center; gap: 8px; font-size: 14px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-justify-items-center">
+    <div class="ms-u-flex ms-u-items-center ms-u-gap-2" style="font-size: 14px">
       <MsSpinner size="sm" tone="current" :label="t.syncing" />
       <span aria-hidden="true">{{ t.syncingInbox }}</span>
     </div>

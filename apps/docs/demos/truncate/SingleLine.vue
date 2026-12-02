@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 8px; width: 100%; max-width: 280px">
+  <div class="ms-u-grid ms-u-gap-2 ms-u-w-full ms-u-max-w-xs">
     <strong>{{ t.productName }}</strong>
     <MsTruncate :text="t.productSubtitle" />
   </div>

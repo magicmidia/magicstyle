@@ -10,17 +10,18 @@ const tones = ["primary", "neutral"] as const;
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-4 ms-u-justify-center">
     <div
       v-for="tone in tones"
       :key="tone"
-      style="display: flex; height: 280px; overflow: hidden; border-radius: 12px"
+      class="ms-u-flex"
+      style="height: 280px; overflow: hidden; border-radius: 12px"
     >
       <MsSidebar :tone="tone" position="relative" style="min-block-size: 0">
         <template #header>
           <strong>{{ t.brand }}</strong>
         </template>
-        <nav :aria-label="t.brand" style="display: grid; gap: 12px; padding: 8px 4px">
+        <nav :aria-label="t.brand" class="ms-u-grid ms-u-gap-3" style="padding: 8px 4px">
           <MsLink v-for="link in links" :key="link" href="#" variant="subtle" underline="none">
             {{ link }}
           </MsLink>

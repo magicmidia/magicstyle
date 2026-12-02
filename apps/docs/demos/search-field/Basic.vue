@@ -9,7 +9,7 @@ const lastSearch = ref("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 8px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-2 ms-u-w-full ms-u-max-w-sm">
     <MsSearchField
       v-model="query"
       :placeholder="t.placeholder"

@@ -9,7 +9,7 @@ const query = ref(t.initialQuery);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 480px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-md">
     <MsSearchField v-model="query" :placeholder="t.searchPlaceholder" />
     <MsEmptyState
       v-if="query"
@@ -37,6 +37,6 @@ const query = ref(t.initialQuery);
         {{ t.clearSearch }}
       </MsButton>
     </MsEmptyState>
-    <p v-else style="margin: 0; font-size: 14px; text-align: center">{{ t.typeToSearch }}</p>
+    <p v-else class="ms-u-m-0 ms-u-text-center" style="font-size: 14px">{{ t.typeToSearch }}</p>
   </div>
 </template>

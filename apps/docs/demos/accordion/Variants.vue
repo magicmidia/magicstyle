@@ -9,7 +9,7 @@ const flush = ref<MsAccordionValue | MsAccordionValue[]>("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 32px; width: 100%; max-width: 520px">
+  <div class="ms-u-grid ms-u-gap-8 ms-u-w-full ms-u-max-w-lg">
     <MsAccordion v-model="separated" variant="separated" size="sm">
       <MsAccordionItem value="plans" :title="t.plansTitle">
         <p>{{ t.plansBody }}</p>

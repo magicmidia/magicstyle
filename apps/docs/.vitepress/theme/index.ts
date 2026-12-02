@@ -18,6 +18,7 @@ const ThemeBuilder = defineAsyncComponent(() => import("./pages/ThemeBuilder.vue
 const ThemeGallery = defineAsyncComponent(() => import("./pages/ThemeGallery.vue"));
 const TokenExplorer = defineAsyncComponent(() => import("./pages/TokenExplorer.vue"));
 const ComponentIndex = defineAsyncComponent(() => import("./pages/ComponentIndex.vue"));
+const PropsPlayground = defineAsyncComponent(() => import("./components/PropsPlayground.vue"));
 
 export default {
   extends: DefaultTheme,
@@ -30,5 +31,6 @@ export default {
     app.component("ThemeBuilder", ThemeBuilder);
     app.component("TokenExplorer", TokenExplorer);
     app.component("ComponentIndex", ComponentIndex);
+    app.component("PropsPlayground", PropsPlayground);
   },
 } satisfies Theme;

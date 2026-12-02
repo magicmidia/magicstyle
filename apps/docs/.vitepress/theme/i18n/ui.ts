@@ -2,6 +2,21 @@
 export type SiteLang = "pt-BR" | "en-US" | "es-ES";
 
 export interface UiStrings {
+  playground: { controls: string; reset: string; none: string; code: string };
+  demo: {
+    mode: string;
+    options: string;
+    site: string;
+    light: string;
+    dark: string;
+    direction: string;
+    ltr: string;
+    rtl: string;
+    expand: string;
+    collapse: string;
+    language: string;
+  };
+  since: string;
   notFound: { title: string; text: string; home: string; popular: string };
   footer: {
     themes: string;
@@ -54,6 +69,21 @@ export interface UiStrings {
 
 export const UI: Record<SiteLang, UiStrings> = {
   "pt-BR": {
+    playground: { controls: "Props", reset: "Restaurar", none: "(nenhum)", code: "Código gerado" },
+    demo: {
+      mode: "Modo",
+      options: "Opções da prévia",
+      site: "Do site",
+      light: "Claro",
+      dark: "Escuro",
+      direction: "Direção",
+      ltr: "LTR",
+      rtl: "RTL",
+      expand: "Mostrar código completo",
+      collapse: "Recolher código",
+      language: "Linguagem do código",
+    },
+    since: "Adicionado na versão {version}",
     notFound: {
       title: "Página não encontrada",
       text: "O endereço pode ter mudado. Tente a busca ou um destes atalhos:",
@@ -109,6 +139,21 @@ export const UI: Record<SiteLang, UiStrings> = {
     viewports: { desktop: "Desktop", tablet: "Tablet", mobile: "Celular" },
   },
   "en-US": {
+    playground: { controls: "Props", reset: "Reset", none: "(none)", code: "Generated code" },
+    demo: {
+      mode: "Mode",
+      options: "Preview options",
+      site: "Site",
+      light: "Light",
+      dark: "Dark",
+      direction: "Direction",
+      ltr: "LTR",
+      rtl: "RTL",
+      expand: "Show full code",
+      collapse: "Collapse code",
+      language: "Code language",
+    },
+    since: "Added in version {version}",
     notFound: {
       title: "Page not found",
       text: "The address may have changed. Try the search or one of these shortcuts:",
@@ -164,6 +209,26 @@ export const UI: Record<SiteLang, UiStrings> = {
     viewports: { desktop: "Desktop", tablet: "Tablet", mobile: "Mobile" },
   },
   "es-ES": {
+    playground: {
+      controls: "Props",
+      reset: "Restablecer",
+      none: "(ninguno)",
+      code: "Código generado",
+    },
+    demo: {
+      mode: "Modo",
+      options: "Opciones de la vista previa",
+      site: "Del sitio",
+      light: "Claro",
+      dark: "Oscuro",
+      direction: "Dirección",
+      ltr: "LTR",
+      rtl: "RTL",
+      expand: "Mostrar el código completo",
+      collapse: "Contraer el código",
+      language: "Lenguaje del código",
+    },
+    since: "Añadido en la versión {version}",
     notFound: {
       title: "Página no encontrada",
       text: "La dirección puede haber cambiado. Prueba la búsqueda o uno de estos atajos:",

@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 760px">
+  <div class="ms-u-w-full" style="max-width: 760px">
     <MsNavbar variant="bordered">
       <template #brand>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -14,7 +14,7 @@ const t = useDemoStrings(strings);
         </svg>
         {{ t.brand }}
       </template>
-      <nav :aria-label="t.mainNav" style="display: flex; gap: 20px">
+      <nav :aria-label="t.mainNav" class="ms-u-flex ms-u-gap-5">
         <MsLink href="#" underline="none" aria-current="page">{{ t.dashboard }}</MsLink>
         <MsLink href="#" variant="subtle" underline="none">{{ t.projects }}</MsLink>
         <MsLink href="#" variant="subtle" underline="none">{{ t.team }}</MsLink>

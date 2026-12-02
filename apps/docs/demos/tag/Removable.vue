@@ -14,8 +14,8 @@ function remove(skill: string) {
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: start">
-    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-start">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
       <MsTag
         v-for="skill in skills"
         :key="skill"

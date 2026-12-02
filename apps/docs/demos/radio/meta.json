@@ -4,10 +4,41 @@
     "en-US": "`MsRadio` is a single option and always lives inside an `MsRadioGroup`, which controls the selected value and the shared `name`.",
     "es-ES": "`MsRadio` es una opción individual y siempre va dentro de un `MsRadioGroup`, que controla el valor seleccionado y el `name` compartido."
   },
+  "features": [
+    {
+      "pt-BR": "input radio nativo envolvido por um label clicável",
+      "en-US": "Native radio input wrapped in a clickable label",
+      "es-ES": "input radio nativo envuelto en un label clicable"
+    },
+    {
+      "pt-BR": "Rótulo e descrição por props ou slots",
+      "en-US": "Label and description through props or slots",
+      "es-ES": "Etiqueta y descripción mediante props o slots"
+    },
+    {
+      "pt-BR": "Estilo de card com a área inteira clicável",
+      "en-US": "Card style with the whole area clickable",
+      "es-ES": "Estilo de tarjeta con toda el área clicable"
+    },
+    {
+      "pt-BR": "Tamanho, tom e card herdados do grupo, com substituição por opção",
+      "en-US": "Size, tone and card inherited from the group, overridable per option",
+      "es-ES": "Tamaño, tono y card heredados del grupo, reemplazables por opción"
+    },
+    {
+      "pt-BR": "Desabilitação individual ou pelo grupo",
+      "en-US": "Disabled individually or through the group",
+      "es-ES": "Deshabilitado individualmente o mediante el grupo"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Cada `MsRadio` define o seu `value` e o texto em `label`.",
         "en-US": "Each `MsRadio` sets its own `value` and its text in `label`.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Card",
-      "title": { "pt-BR": "Cartão", "en-US": "Card", "es-ES": "Tarjeta" },
+      "title": {
+        "pt-BR": "Cartão",
+        "en-US": "Card",
+        "es-ES": "Tarjeta"
+      },
       "description": {
         "pt-BR": "`card` transforma a opção em um cartão clicável.",
         "en-US": "`card` turns the option into a clickable card.",
@@ -63,9 +98,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Entra e sai do grupo, focando a opção marcada",
+        "en-US": "Moves into and out of the group, focusing the checked option",
+        "es-ES": "Entra y sale del grupo, enfocando la opción marcada"
+      }
+    },
+    {
+      "keys": ["↑", "↓", "←", "→"],
+      "action": {
+        "pt-BR": "Move a seleção para a opção anterior ou seguinte do grupo",
+        "en-US": "Moves the selection to the previous or next option in the group",
+        "es-ES": "Mueve la selección a la opción anterior o siguiente del grupo"
+      }
+    },
+    {
+      "keys": ["Space"],
+      "action": {
+        "pt-BR": "Marca a opção focada, se ainda não estiver marcada",
+        "en-US": "Checks the focused option if it is not checked yet",
+        "es-ES": "Marca la opción enfocada si aún no está marcada"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Cada opção é um `input type=\"radio\"` nativo envolvido por um `label`, com o `name` do grupo.\n- `Tab`: entra e sai do grupo, focando a opção marcada.\n- `Setas`: movem a seleção entre as opções do grupo (comportamento nativo do navegador).\n- `Espaço`: marca a opção focada, se ainda não estiver marcada.",
-    "en-US": "- Each option is a native `input type=\"radio\"` wrapped in a `label`, with the group `name`.\n- `Tab`: moves into and out of the group, focusing the checked option.\n- `Arrow keys`: move the selection between options in the group (native browser behavior).\n- `Space`: checks the focused option if it is not checked yet.",
-    "es-ES": "- Cada opción es un `input type=\"radio\"` nativo envuelto en un `label`, con el `name` del grupo.\n- `Tab`: entra y sale del grupo, enfocando la opción marcada.\n- `Flechas`: mueven la selección entre las opciones del grupo (comportamiento nativo del navegador).\n- `Espacio`: marca la opción enfocada si aún no está marcada."
-  }
+    "pt-BR": "- Cada opção é um `input type=\"radio\"` nativo envolvido por um `label`, com o `name` do grupo; clicar no texto também marca a opção.\n- A navegação por setas é o comportamento nativo do navegador para radios com o mesmo `name`.\n- O círculo desenhado é decorativo (`aria-hidden`); rótulo e descrição fazem parte do nome acessível.\n- Use sempre dentro de `MsRadioGroup`, que fornece o `role=\"radiogroup\"` e o nome do grupo.",
+    "en-US": "- Each option is a native `input type=\"radio\"` wrapped in a `label`, with the group `name`; clicking the text also checks the option.\n- Arrow-key navigation is the browser's native behavior for radios sharing a `name`.\n- The drawn dot is decorative (`aria-hidden`); the label and description are part of the accessible name.\n- Always use it inside `MsRadioGroup`, which provides the `role=\"radiogroup\"` and the group name.",
+    "es-ES": "- Cada opción es un `input type=\"radio\"` nativo envuelto en un `label`, con el `name` del grupo; hacer clic en el texto también marca la opción.\n- La navegación con flechas es el comportamiento nativo del navegador para radios con el mismo `name`.\n- El círculo dibujado es decorativo (`aria-hidden`); la etiqueta y la descripción forman parte del nombre accesible.\n- Úsalo siempre dentro de `MsRadioGroup`, que proporciona el `role=\"radiogroup\"` y el nombre del grupo."
+  },
+  "related": ["radio-group", "checkbox", "choicebox", "switch"]
 }

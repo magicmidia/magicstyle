@@ -9,7 +9,7 @@ const layout = ref("grid");
 </script>
 
 <template>
-  <div style="display: grid; justify-items: center; gap: 12px">
+  <div class="ms-u-grid ms-u-justify-items-center ms-u-gap-3">
     <MsToggleGroup v-model="layout" mandatory size="sm" :aria-label="t.layout">
       <MsToggleGroupItem value="grid">{{ t.grid }}</MsToggleGroupItem>
       <MsToggleGroupItem value="list">{{ t.list }}</MsToggleGroupItem>

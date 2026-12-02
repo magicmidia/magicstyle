@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm">
     <MsField size="sm" :label="t.small" :description="t.sizeHint">
       <MsInput size="sm" :placeholder="t.usernamePlaceholder" />
     </MsField>

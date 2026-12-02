@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; gap: 8px">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
     <MsTag>{{ t.design }}</MsTag>
     <MsTag tone="primary">{{ t.frontend }}</MsTag>
     <MsTag tone="secondary">{{ t.backend }}</MsTag>

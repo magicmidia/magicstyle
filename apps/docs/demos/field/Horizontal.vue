@@ -9,7 +9,7 @@ const timezone = ref("america-sao-paulo");
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 520px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-lg">
     <MsField :label="t.displayName" orientation="horizontal" :description="t.displayNameHint">
       <MsInput v-model="displayName" />
     </MsField>

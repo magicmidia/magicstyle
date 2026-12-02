@@ -47,9 +47,8 @@ const items = computed(() => [
 
 <template>
   <div
+    class="ms-u-flex ms-u-w-full"
     style="
-      display: flex;
-      width: 100%;
       max-width: 760px;
       height: 360px;
       overflow: hidden;
@@ -88,8 +87,8 @@ const items = computed(() => [
         </ul>
       </MsSidebarMenu>
     </MsSidebar>
-    <main style="flex: 1; padding: 24px">
-      <p class="ms-u-text-muted" style="margin: 0">{{ t.collapseHint }}</p>
+    <main class="ms-u-flex-1" style="padding: 24px">
+      <p class="ms-u-text-muted ms-u-m-0">{{ t.collapseHint }}</p>
     </main>
   </div>
 </template>

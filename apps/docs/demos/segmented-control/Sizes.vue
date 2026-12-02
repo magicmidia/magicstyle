@@ -15,7 +15,7 @@ const options = computed(() => [
 </script>
 
 <template>
-  <div style="display: grid; justify-items: center; gap: 12px">
+  <div class="ms-u-grid ms-u-justify-items-center ms-u-gap-3">
     <MsSegmentedControl v-model="range" :options="options" size="xs" :aria-label="t.period" />
     <MsSegmentedControl v-model="range" :options="options" size="sm" :aria-label="t.period" />
     <MsSegmentedControl v-model="range" :options="options" size="md" :aria-label="t.period" />

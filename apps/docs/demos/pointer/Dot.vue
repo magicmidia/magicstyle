@@ -8,9 +8,9 @@ const enabled = ref(false);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; justify-items: start">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-justify-items-start">
     <MsSwitch v-model="enabled" :label="t.dotToggle" />
-    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
       <MsButton variant="outline" tone="neutral">{{ t.hoverMe }}</MsButton>
       <MsButton variant="soft">{{ t.orMe }}</MsButton>
     </div>

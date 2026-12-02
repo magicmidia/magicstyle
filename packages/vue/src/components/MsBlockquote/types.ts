@@ -10,7 +10,10 @@ export type MsBlockquoteSize = "sm" | "md" | "lg";
 export interface MsBlockquoteProps {
   /** Visible title of the quote's source, rendered in a `<cite>` in the footer. @default "" */
   cite?: string;
-  /** URL of the quote's source, set as the native `cite` attribute of `<blockquote>`. @default "" */
+  /**
+   * URL of the quote's source, set as the native `cite` attribute of `<blockquote>`. @default ""
+   * @since 0.2.0
+   */
   citeUrl?: string;
   /** Author name shown in the footer (also the avatar alt text). @default "" */
   author?: string;

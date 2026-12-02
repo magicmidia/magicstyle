@@ -4,10 +4,41 @@
     "en-US": "Animates the transition between two numeric values. Ideal for KPIs, counters and dashboards that update in real time.",
     "es-ES": "Anima la transición entre dos valores numéricos. Ideal para KPI, contadores y paneles que se actualizan en tiempo real."
   },
+  "features": [
+    {
+      "pt-BR": "Anima do valor anterior até o novo com uma curva ease-out",
+      "en-US": "Animates from the previous value to the new one on an ease-out curve",
+      "es-ES": "Anima del valor anterior al nuevo con una curva ease-out"
+    },
+    {
+      "pt-BR": "Conta a partir de zero ao montar",
+      "en-US": "Counts up from zero on mount",
+      "es-ES": "Cuenta desde cero al montarse"
+    },
+    {
+      "pt-BR": "Duração configurável, 800 ms por padrão",
+      "en-US": "Configurable duration, 800 ms by default",
+      "es-ES": "Duración configurable, 800 ms por defecto"
+    },
+    {
+      "pt-BR": "Casas decimais fixas, prefixo e sufixo",
+      "en-US": "Fixed decimal places, prefix and suffix",
+      "es-ES": "Decimales fijos, prefijo y sufijo"
+    },
+    {
+      "pt-BR": "Função format própria, por exemplo com Intl.NumberFormat",
+      "en-US": "Custom format function, for example with Intl.NumberFormat",
+      "es-ES": "Función format propia, por ejemplo con Intl.NumberFormat"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Ao mudar `value`, o número anima do valor anterior até o novo com easing suave.",
         "en-US": "When `value` changes, the number animates from the previous value to the new one with smooth easing.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Formatting",
-      "title": { "pt-BR": "Formatação", "en-US": "Formatting", "es-ES": "Formato" },
+      "title": {
+        "pt-BR": "Formatação",
+        "en-US": "Formatting",
+        "es-ES": "Formato"
+      },
       "description": {
         "pt-BR": "Combine `decimals`, `prefix` e `suffix`, ou passe uma função `format` com `Intl.NumberFormat` para moeda; `duration` controla a velocidade.",
         "en-US": "Combine `decimals`, `prefix` and `suffix`, or pass a `format` function using `Intl.NumberFormat` for currency; `duration` controls the speed.",
@@ -38,8 +73,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- O número é renderizado em um `<span>` com `aria-live=\"polite\"`, então leitores de tela anunciam o valor quando ele muda.\n- Como os quadros intermediários também alteram o texto, prefira atualizações pouco frequentes para não gerar anúncios repetidos.\n- Coloque um rótulo visível junto ao número para dar contexto ao valor.",
-    "en-US": "- The number is rendered in a `<span>` with `aria-live=\"polite\"`, so screen readers announce the value when it changes.\n- Because intermediate frames also change the text, prefer infrequent updates to avoid repeated announcements.\n- Place a visible label next to the number to give the value context.",
-    "es-ES": "- El número se renderiza en un `<span>` con `aria-live=\"polite\"`, así que los lectores de pantalla anuncian el valor cuando cambia.\n- Como los fotogramas intermedios también cambian el texto, prefiere actualizaciones poco frecuentes para evitar anuncios repetidos.\n- Coloca una etiqueta visible junto al número para dar contexto al valor."
-  }
+    "pt-BR": "- O número é renderizado em um `<span>` com `aria-live=\"polite\"`, então leitores de tela anunciam o valor quando ele muda.\n- Como os quadros intermediários também alteram o texto, prefira atualizações pouco frequentes para não gerar anúncios repetidos.\n- Coloque um rótulo visível junto ao número para dar contexto ao valor.\n- A animação roda em JavaScript e não respeita `prefers-reduced-motion` por conta própria; passe `:duration=\"0\"` para quem prefere menos movimento.",
+    "en-US": "- The number is rendered in a `<span>` with `aria-live=\"polite\"`, so screen readers announce the value when it changes.\n- Because intermediate frames also change the text, prefer infrequent updates to avoid repeated announcements.\n- Place a visible label next to the number to give the value context.\n- The animation runs in JavaScript and doesn't honor `prefers-reduced-motion` by itself; pass `:duration=\"0\"` for users who prefer less motion.",
+    "es-ES": "- El número se renderiza en un `<span>` con `aria-live=\"polite\"`, así que los lectores de pantalla anuncian el valor cuando cambia.\n- Como los fotogramas intermedios también cambian el texto, prefiere actualizaciones poco frecuentes para evitar anuncios repetidos.\n- Coloca una etiqueta visible junto al número para dar contexto al valor.\n- La animación se ejecuta en JavaScript y no respeta `prefers-reduced-motion` por sí sola; pasa `:duration=\"0\"` a quienes prefieren menos movimiento."
+  },
+  "related": ["progress", "progress-radial", "badge"]
 }

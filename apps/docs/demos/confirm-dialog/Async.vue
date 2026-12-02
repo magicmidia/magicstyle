@@ -20,11 +20,11 @@ async function revoke() {
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-center">
     <MsButton tone="danger" :disabled="revoked" @click="open = true">
       {{ t.revokeKey }}
     </MsButton>
-    <p v-if="revoked" style="margin: 0; font-size: 14px">{{ t.revokedNotice }}</p>
+    <p v-if="revoked" class="ms-u-m-0" style="font-size: 14px">{{ t.revokedNotice }}</p>
   </div>
   <MsConfirmDialog
     v-model:open="open"

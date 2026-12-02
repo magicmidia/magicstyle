@@ -3,8 +3,8 @@ import { MsSkeleton } from "@magic-style/vue";
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 360px">
-    <div style="display: flex; align-items: center; gap: 12px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm">
+    <div class="ms-u-flex ms-u-items-center ms-u-gap-3">
       <MsSkeleton variant="circle" />
       <MsSkeleton variant="avatar" />
       <MsSkeleton variant="button" />

@@ -6,11 +6,11 @@ const thicknesses = [1, 2, 4] as const;
 </script>
 
 <template>
-  <div style="display: grid; gap: 24px; width: 100%; max-width: 420px">
-    <div style="display: grid; gap: 16px">
+  <div class="ms-u-grid ms-u-gap-6 ms-u-w-full ms-u-max-w-md">
+    <div class="ms-u-grid ms-u-gap-4">
       <MsSeparator v-for="tone in tones" :key="tone" :tone="tone" :thickness="2" />
     </div>
-    <div style="display: grid; gap: 16px">
+    <div class="ms-u-grid ms-u-gap-4">
       <MsSeparator
         v-for="thickness in thicknesses"
         :key="thickness"

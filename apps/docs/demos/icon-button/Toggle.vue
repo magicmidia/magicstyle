@@ -10,7 +10,7 @@ const muted = ref(true);
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
     <MsIconButton
       variant="ghost"
       tone="danger"

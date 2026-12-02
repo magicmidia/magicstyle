@@ -16,10 +16,8 @@ const services = computed<{ name: string; tone: MsStatusTone; status: string }[]
 
 <template>
   <ul
+    class="ms-u-w-full ms-u-max-w-md ms-u-m-0"
     style="
-      width: 100%;
-      max-width: 420px;
-      margin: 0;
       padding: 0;
       list-style: none;
       border: 1px solid var(--ms-color-border-default);

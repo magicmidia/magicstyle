@@ -8,7 +8,7 @@ const open = ref<MsAccordionValue | MsAccordionValue[]>("shipping");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 520px">
+  <div class="ms-u-w-full ms-u-max-w-lg">
     <MsAccordion v-model="open">
       <MsAccordionItem value="shipping" :title="t.shippingTitle">
         <p>{{ t.shippingBody }}</p>

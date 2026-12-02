@@ -15,9 +15,9 @@ const icon = ref("calendar");
     padding="md"
     :title="t.cardTitle"
     :description="t.cardDescription"
-    style="width: 100%; max-width: 420px"
+    class="ms-u-w-full ms-u-max-w-md"
   >
-    <div style="display: grid; grid-template-columns: auto 1fr; align-items: end; gap: 12px">
+    <div class="ms-u-grid ms-u-items-end ms-u-gap-3" style="grid-template-columns: auto 1fr">
       <MsIconPicker v-model="icon" />
       <MsField :label="t.labelField">
         <MsInput v-model="label" />

@@ -8,7 +8,7 @@ const sizes = ["sm", "md", "lg"] as const;
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 760px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full" style="max-width: 760px">
     <MsNavbar v-for="size in sizes" :key="size" :size="size" variant="bordered">
       <template #brand>{{ t.brand }}</template>
       <template #actions>

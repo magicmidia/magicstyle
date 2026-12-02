@@ -4,10 +4,41 @@
     "en-US": "Use the select when users choose among many options that don't fit as buttons or radios. For short lists without search, `MsNativeSelect` also works.",
     "es-ES": "Usa el select cuando el usuario elige entre muchas opciones que no caben como botones o radios. Para listas cortas sin búsqueda, `MsNativeSelect` también sirve."
   },
+  "features": [
+    {
+      "pt-BR": "Seleção única ou múltipla com tags removíveis ou contador",
+      "en-US": "Single or multiple selection with removable tags or a counter",
+      "es-ES": "Selección única o múltiple con etiquetas eliminables o contador"
+    },
+    {
+      "pt-BR": "Busca no painel com filtro próprio, limite e tamanho mínimo da consulta",
+      "en-US": "In-panel search with custom filter, result limit and minimum query length",
+      "es-ES": "Búsqueda en el panel con filtro propio, límite de resultados y longitud mínima de consulta"
+    },
+    {
+      "pt-BR": "Opções com descrição, grupos e criação de itens a partir da busca",
+      "en-US": "Options with descriptions, groups and item creation from the search",
+      "es-ES": "Opciones con descripción, grupos y creación de elementos desde la búsqueda"
+    },
+    {
+      "pt-BR": "Botão de limpar, estado de carregamento e rótulo flutuante",
+      "en-US": "Clear button, loading state and floating label",
+      "es-ES": "Botón de borrar, estado de carga y etiqueta flotante"
+    },
+    {
+      "pt-BR": "Variantes, tons, tamanhos e formas, com slots para opções e tags",
+      "en-US": "Variants, tones, sizes and shapes, with slots for options and tags",
+      "es-ES": "Variantes, tonos, tamaños y formas, con slots para opciones y etiquetas"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Passe `options` com `value` e `label` e envolva em `MsField` para ligar o rótulo ao combobox.",
         "en-US": "Pass `options` with `value` and `label`, and wrap it in `MsField` to link the label to the combobox.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Searchable",
-      "title": { "pt-BR": "Com busca", "en-US": "Searchable", "es-ES": "Con búsqueda" },
+      "title": {
+        "pt-BR": "Com busca",
+        "en-US": "Searchable",
+        "es-ES": "Con búsqueda"
+      },
       "description": {
         "pt-BR": "`searchable` adiciona um campo de busca no painel, útil para listas longas como países.",
         "en-US": "`searchable` adds a search field to the panel, useful for long lists such as countries.",
@@ -38,7 +73,11 @@
     },
     {
       "file": "Grouped",
-      "title": { "pt-BR": "Grupos", "en-US": "Groups", "es-ES": "Grupos" },
+      "title": {
+        "pt-BR": "Grupos",
+        "en-US": "Groups",
+        "es-ES": "Grupos"
+      },
       "description": {
         "pt-BR": "Use objetos `{ group, options }` para agrupar opções; `description` mostra uma segunda linha em cada item.",
         "en-US": "Use `{ group, options }` objects to group options; `description` shows a second line on each item.",
@@ -47,7 +86,11 @@
     },
     {
       "file": "Creatable",
-      "title": { "pt-BR": "Criando itens", "en-US": "Creating items", "es-ES": "Crear ítems" },
+      "title": {
+        "pt-BR": "Criando itens",
+        "en-US": "Creating items",
+        "es-ES": "Crear ítems"
+      },
       "description": {
         "pt-BR": "Com `creatable` e `searchable`, o termo buscado pode virar um novo valor; ouça `create` para incluí-lo em `options`.",
         "en-US": "With `creatable` and `searchable`, the search term can become a new value; listen to `create` to add it to `options`.",
@@ -68,9 +111,76 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["↓", "↑", "Enter", "Space"],
+      "action": {
+        "pt-BR": "Com o painel fechado, abre a lista de opções",
+        "en-US": "With the panel closed, opens the option list",
+        "es-ES": "Con el panel cerrado, abre la lista de opciones"
+      }
+    },
+    {
+      "keys": ["↓", "↑"],
+      "action": {
+        "pt-BR": "Com o painel aberto, move a opção ativa para a próxima ou a anterior, pulando as desabilitadas e voltando ao início",
+        "en-US": "With the panel open, moves the active option to the next or previous one, skipping disabled ones and wrapping around",
+        "es-ES": "Con el panel abierto, mueve la opción activa a la siguiente o a la anterior, omitiendo las deshabilitadas y volviendo al inicio"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Ativa a primeira ou a última opção habilitada",
+        "en-US": "Activates the first or last enabled option",
+        "es-ES": "Activa la primera o la última opción habilitada"
+      }
+    },
+    {
+      "keys": ["Enter"],
+      "action": {
+        "pt-BR": "Escolhe a opção ativa; com creatable, cria o termo buscado quando nada corresponde",
+        "en-US": "Chooses the active option; with creatable, creates the search term when nothing matches",
+        "es-ES": "Elige la opción activa; con creatable, crea el término buscado cuando nada coincide"
+      }
+    },
+    {
+      "keys": ["Space"],
+      "action": {
+        "pt-BR": "Sem busca, escolhe a opção ativa",
+        "en-US": "Without search, chooses the active option",
+        "es-ES": "Sin búsqueda, elige la opción activa"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o painel e devolve o foco ao gatilho",
+        "en-US": "Closes the panel and returns focus to the trigger",
+        "es-ES": "Cierra el panel y devuelve el foco al disparador"
+      }
+    },
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Fecha o painel e segue para o próximo elemento",
+        "en-US": "Closes the panel and moves on to the next element",
+        "es-ES": "Cierra el panel y pasa al siguiente elemento"
+      }
+    },
+    {
+      "keys": ["Backspace"],
+      "action": {
+        "pt-BR": "Com multiple, no gatilho, remove a última tag selecionada",
+        "en-US": "With multiple, on the trigger, removes the last selected tag",
+        "es-ES": "Con multiple, en el disparador, elimina la última etiqueta seleccionada"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O gatilho é um `role=\"combobox\"` focável, com `aria-expanded`, `aria-controls`, `aria-activedescendant` e, dentro de um `MsField`, `aria-labelledby`, `aria-describedby` e `aria-invalid`.\n- Com o painel fechado, `↓`, `↑`, `Enter` ou `Espaço` o abrem.\n- No painel (`role=\"listbox\"`): `↓`/`↑` movem a opção ativa pulando as desabilitadas, `Home`/`End` vão à primeira/última, `Enter` escolhe (sem busca, `Espaço` também) e `Esc` fecha e devolve o foco ao gatilho; `Tab` fecha o painel.\n- Com `searchable`, o foco vai para o campo de busca ao abrir. Com `creatable`, `Enter` cria o termo buscado quando não há opção correspondente.\n- Com `multiple`, a lista tem `aria-multiselectable`, o painel continua aberto após cada escolha e `Backspace` no gatilho remove a última etiqueta.",
-    "en-US": "- The trigger is a focusable `role=\"combobox\"` with `aria-expanded`, `aria-controls`, `aria-activedescendant` and, inside an `MsField`, `aria-labelledby`, `aria-describedby` and `aria-invalid`.\n- With the panel closed, `↓`, `↑`, `Enter` or `Space` open it.\n- In the panel (`role=\"listbox\"`): `↓`/`↑` move the active option skipping disabled ones, `Home`/`End` go to the first/last one, `Enter` chooses (without search, `Space` too) and `Esc` closes and returns focus to the trigger; `Tab` closes the panel.\n- With `searchable`, focus moves to the search field on open. With `creatable`, `Enter` creates the search term when no option matches.\n- With `multiple`, the list has `aria-multiselectable`, the panel stays open after each choice and `Backspace` on the trigger removes the last tag.",
-    "es-ES": "- El disparador es un `role=\"combobox\"` enfocable, con `aria-expanded`, `aria-controls`, `aria-activedescendant` y, dentro de un `MsField`, `aria-labelledby`, `aria-describedby` y `aria-invalid`.\n- Con el panel cerrado, `↓`, `↑`, `Enter` o `Espacio` lo abren.\n- En el panel (`role=\"listbox\"`): `↓`/`↑` mueven la opción activa saltando las deshabilitadas, `Home`/`End` van a la primera/última, `Enter` elige (sin búsqueda, `Espacio` también) y `Esc` cierra y devuelve el foco al disparador; `Tab` cierra el panel.\n- Con `searchable`, el foco va al campo de búsqueda al abrir. Con `creatable`, `Enter` crea el término buscado cuando ninguna opción coincide.\n- Con `multiple`, la lista tiene `aria-multiselectable`, el panel sigue abierto tras cada elección y `Backspace` en el disparador quita la última etiqueta."
-  }
+    "pt-BR": "- O gatilho é um `role=\"combobox\"` focável com `aria-haspopup=\"listbox\"`, `aria-expanded`, `aria-controls`, `aria-activedescendant` e, dentro de um `MsField`, `aria-labelledby`, `aria-describedby` e `aria-invalid`. Fora de um `MsField`, associe um rótulo.\n- Sem busca, o foco fica no gatilho enquanto ele controla a lista (`role=\"listbox\"`). Com `searchable`, o foco vai para o campo de busca ao abrir, que também é um `role=\"combobox\"` ligado à lista.\n- As opções têm `role=\"option\"` com `aria-selected` e `aria-disabled`; os grupos são `role=\"group\"` com `aria-label`. Indicadores e o spinner ficam com `aria-hidden`.\n- Com `multiple`, a lista tem `aria-multiselectable`, o painel continua aberto após cada escolha e cada tag tem um botão de remover com `aria-label`.",
+    "en-US": "- The trigger is a focusable `role=\"combobox\"` with `aria-haspopup=\"listbox\"`, `aria-expanded`, `aria-controls`, `aria-activedescendant` and, inside an `MsField`, `aria-labelledby`, `aria-describedby` and `aria-invalid`. Outside an `MsField`, associate a label.\n- Without search, focus stays on the trigger while it drives the list (`role=\"listbox\"`). With `searchable`, focus moves on open to the search field, which is also a `role=\"combobox\"` linked to the list.\n- Options have `role=\"option\"` with `aria-selected` and `aria-disabled`; groups are `role=\"group\"` with `aria-label`. Indicators and the spinner are `aria-hidden`.\n- With `multiple`, the list has `aria-multiselectable`, the panel stays open after each choice and each tag has a remove button with an `aria-label`.",
+    "es-ES": "- El disparador es un `role=\"combobox\"` enfocable con `aria-haspopup=\"listbox\"`, `aria-expanded`, `aria-controls`, `aria-activedescendant` y, dentro de un `MsField`, `aria-labelledby`, `aria-describedby` y `aria-invalid`. Fuera de un `MsField`, asocia una etiqueta.\n- Sin búsqueda, el foco permanece en el disparador mientras este controla la lista (`role=\"listbox\"`). Con `searchable`, el foco pasa al abrir al campo de búsqueda, que también es un `role=\"combobox\"` vinculado a la lista.\n- Las opciones tienen `role=\"option\"` con `aria-selected` y `aria-disabled`; los grupos son `role=\"group\"` con `aria-label`. Los indicadores y el spinner tienen `aria-hidden`.\n- Con `multiple`, la lista tiene `aria-multiselectable`, el panel sigue abierto tras cada elección y cada etiqueta tiene un botón de eliminar con `aria-label`."
+  },
+  "related": ["native-select", "command-palette", "field", "tag"]
 }

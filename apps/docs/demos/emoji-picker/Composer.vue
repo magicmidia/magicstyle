@@ -15,13 +15,13 @@ function insert(item: MsEmojiItem) {
 </script>
 
 <template>
-  <div style="display: flex; align-items: center; gap: 8px; width: 100%; max-width: 440px">
+  <div class="ms-u-flex ms-u-items-center ms-u-gap-2 ms-u-w-full ms-u-max-w-md">
     <MsEmojiPicker v-model="emoji" placeholder="🙂" @select="insert" />
     <MsInput
       v-model="message"
       :placeholder="t.messagePlaceholder"
       :aria-label="t.message"
-      style="flex: 1"
+      class="ms-u-flex-1"
     />
     <MsButton :disabled="!message">{{ t.send }}</MsButton>
   </div>

@@ -27,7 +27,7 @@ export async function fetchInvoices(page = 1): Promise<Invoice[]> {
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; width: 100%; max-width: 640px">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-w-full ms-u-max-w-2xl">
     <MsCodeBlock :code="code" language="ts" filename="invoices.ts" collapsible default-collapsed />
     <MsCodeBlock :code="code" language="ts" filename="invoices.ts" :max-height="220" />
   </div>

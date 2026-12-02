@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 480px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsDropzone disabled>
       <template #title>{{ t.limitTitle }}</template>
       <template #subtitle>{{ t.limitHint }}</template>

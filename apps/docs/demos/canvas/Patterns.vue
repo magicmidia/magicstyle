@@ -18,13 +18,8 @@ const patterns = [
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-      gap: 12px;
-      width: 100%;
-      max-width: 720px;
-    "
+    class="ms-u-grid ms-u-gap-3 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); max-width: 720px"
   >
     <MsCanvas
       v-for="pattern in patterns"

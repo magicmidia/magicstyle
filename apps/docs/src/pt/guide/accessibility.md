@@ -46,7 +46,6 @@ Os componentes interativos seguem os padrões do [WAI-ARIA Authoring Practices G
 | Slider             | [Range](/pt/components/range), [Rating](/pt/components/rating)                                                                          |
 | Switch             | [Switch](/pt/components/switch)                                                                                                         |
 | Tabs               | [Tabs](/pt/components/tabs)                                                                                                             |
-| Toolbar            | [Dock](/pt/components/dock)                                                                                                             |
 | Tooltip            | [Tooltip](/pt/components/tooltip)                                                                                                       |
 | Tree View          | [Tree](/pt/components/tree)                                                                                                             |
 | Window Splitter    | [Split Pane](/pt/components/split-pane)                                                                                                 |

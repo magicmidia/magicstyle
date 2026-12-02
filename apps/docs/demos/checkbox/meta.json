@@ -4,10 +4,41 @@
     "en-US": "Use a checkbox for independent options that can be turned on or off, or to confirm an agreement before submitting a form.",
     "es-ES": "Usa una casilla para opciones independientes que se pueden activar o desactivar, o para confirmar una aceptación antes de enviar un formulario."
   },
+  "features": [
+    {
+      "pt-BR": "Input nativo com v-model ou v-model:checked",
+      "en-US": "Native input with v-model or v-model:checked",
+      "es-ES": "Input nativo con v-model o v-model:checked"
+    },
+    {
+      "pt-BR": "Estado indeterminado com aria-checked=\"mixed\"",
+      "en-US": "Indeterminate state with aria-checked=\"mixed\"",
+      "es-ES": "Estado indeterminado con aria-checked=\"mixed\""
+    },
+    {
+      "pt-BR": "Rótulo e descrição por props ou slots",
+      "en-US": "Label and description through props or slots",
+      "es-ES": "Etiqueta y descripción mediante props o slots"
+    },
+    {
+      "pt-BR": "Estilo de card para opções selecionáveis",
+      "en-US": "Card style for selectable options",
+      "es-ES": "Estilo de tarjeta para opciones seleccionables"
+    },
+    {
+      "pt-BR": "Três tamanhos e cinco tons para o estado marcado",
+      "en-US": "Three sizes and five tones for the checked state",
+      "es-ES": "Tres tamaños y cinco tonos para el estado marcado"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Ligue o estado a um booleano com `v-model` e defina o texto em `label`.",
         "en-US": "Bind the state to a boolean with `v-model` and set the text with `label`.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "SelectAll",
-      "title": { "pt-BR": "Selecionar todos", "en-US": "Select all", "es-ES": "Seleccionar todos" },
+      "title": {
+        "pt-BR": "Selecionar todos",
+        "en-US": "Select all",
+        "es-ES": "Seleccionar todos"
+      },
       "description": {
         "pt-BR": "`indeterminate` mostra o estado parcial quando só parte dos itens está marcada.",
         "en-US": "`indeterminate` shows the partial state when only some items are checked.",
@@ -38,7 +73,11 @@
     },
     {
       "file": "Cards",
-      "title": { "pt-BR": "Cartões", "en-US": "Cards", "es-ES": "Tarjetas" },
+      "title": {
+        "pt-BR": "Cartões",
+        "en-US": "Cards",
+        "es-ES": "Tarjetas"
+      },
       "description": {
         "pt-BR": "`card` transforma cada opção em um cartão selecionável, ótimo para adicionais de um plano.",
         "en-US": "`card` turns each option into a selectable card, great for plan add-ons.",
@@ -72,9 +111,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o checkbox",
+        "en-US": "Moves focus to the checkbox",
+        "es-ES": "Mueve el foco a la casilla"
+      }
+    },
+    {
+      "keys": ["Space"],
+      "action": {
+        "pt-BR": "Marca ou desmarca o checkbox",
+        "en-US": "Checks or unchecks the checkbox",
+        "es-ES": "Marca o desmarca la casilla"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Usa um `input type=\"checkbox\"` nativo envolvido por um `label`, então clicar no texto também alterna o valor.\n- `Tab`: move o foco para o checkbox.\n- `Espaço`: marca ou desmarca.\n- No estado `indeterminate`, a propriedade nativa é aplicada e o input recebe `aria-checked=\"mixed\"`.\n- Dentro de `MsField`, recebe `aria-describedby` e `aria-invalid` do campo.",
-    "en-US": "- Uses a native `input type=\"checkbox\"` wrapped in a `label`, so clicking the text also toggles the value.\n- `Tab`: moves focus to the checkbox.\n- `Space`: checks or unchecks it.\n- In the `indeterminate` state, the native property is set and the input gets `aria-checked=\"mixed\"`.\n- Inside `MsField`, it receives `aria-describedby` and `aria-invalid` from the field.",
-    "es-ES": "- Usa un `input type=\"checkbox\"` nativo envuelto en un `label`, así que hacer clic en el texto también alterna el valor.\n- `Tab`: mueve el foco a la casilla.\n- `Espacio`: la marca o desmarca.\n- En el estado `indeterminate`, se aplica la propiedad nativa y el input recibe `aria-checked=\"mixed\"`.\n- Dentro de `MsField`, recibe `aria-describedby` y `aria-invalid` del campo."
-  }
+    "pt-BR": "- Usa um `input type=\"checkbox\"` nativo envolvido por um `label`, então clicar no texto também alterna o valor; rótulo e descrição fazem parte do nome acessível.\n- No estado `indeterminate`, a propriedade nativa é aplicada e o input recebe `aria-checked=\"mixed\"`.\n- A caixa desenhada é decorativa (`aria-hidden`); atributos como `aria-label` e `required` vão para o input, e `class`/`style` para o `label`.\n- Dentro de `MsField`, recebe o id do rótulo, `aria-describedby` e `aria-invalid` do campo.",
+    "en-US": "- Uses a native `input type=\"checkbox\"` wrapped in a `label`, so clicking the text also toggles the value; the label and description are part of the accessible name.\n- In the `indeterminate` state, the native property is set and the input gets `aria-checked=\"mixed\"`.\n- The drawn box is decorative (`aria-hidden`); attributes such as `aria-label` and `required` go to the input, and `class`/`style` to the `label`.\n- Inside `MsField`, it receives the label id, `aria-describedby` and `aria-invalid` from the field.",
+    "es-ES": "- Usa un `input type=\"checkbox\"` nativo envuelto en un `label`, así que hacer clic en el texto también alterna el valor; la etiqueta y la descripción forman parte del nombre accesible.\n- En el estado `indeterminate`, se aplica la propiedad nativa y el input recibe `aria-checked=\"mixed\"`.\n- La casilla dibujada es decorativa (`aria-hidden`); atributos como `aria-label` y `required` van al input, y `class`/`style` al `label`.\n- Dentro de `MsField`, recibe el id de la etiqueta, `aria-describedby` y `aria-invalid` del campo."
+  },
+  "related": ["switch", "radio", "choicebox", "field"]
 }

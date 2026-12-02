@@ -4,10 +4,41 @@
     "en-US": "Short label shown when an element is hovered or focused. Use it to describe icons and shortcuts, never for essential information or interactive content.",
     "es-ES": "Etiqueta breve que aparece al pasar el ratón o enfocar un elemento. Úsala para describir iconos y atajos, nunca para información esencial ni contenido interactivo."
   },
+  "features": [
+    {
+      "pt-BR": "Abre ao passar o mouse e ao focar, com atrasos configuráveis",
+      "en-US": "Opens on hover and focus, with configurable delays",
+      "es-ES": "Se abre al pasar el ratón y al enfocar, con retrasos configurables"
+    },
+    {
+      "pt-BR": "Quatro posições, com seta opcional",
+      "en-US": "Four placements, with an optional arrow",
+      "es-ES": "Cuatro posiciones, con flecha opcional"
+    },
+    {
+      "pt-BR": "Tons escuro, claro e primário em três tamanhos",
+      "en-US": "Dark, light and primary tones in three sizes",
+      "es-ES": "Tonos oscuro, claro y primario en tres tamaños"
+    },
+    {
+      "pt-BR": "Largura máxima para textos longos em várias linhas",
+      "en-US": "Maximum width for long, multiline text",
+      "es-ES": "Ancho máximo para textos largos en varias líneas"
+    },
+    {
+      "pt-BR": "Liga-se ao gatilho por aria-describedby automaticamente",
+      "en-US": "Wires itself to the trigger through aria-describedby automatically",
+      "es-ES": "Se vincula al disparador mediante aria-describedby automáticamente"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Envolva o gatilho e passe o texto em `content`.",
         "en-US": "Wrap the trigger and pass the text in `content`.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Placements",
-      "title": { "pt-BR": "Posicionamento", "en-US": "Placement", "es-ES": "Posición" },
+      "title": {
+        "pt-BR": "Posicionamento",
+        "en-US": "Placement",
+        "es-ES": "Posición"
+      },
       "description": {
         "pt-BR": "`placement` aceita `top` (padrão), `right`, `bottom` e `left`.",
         "en-US": "`placement` accepts `top` (default), `right`, `bottom` and `left`.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "`tone` define a superfície: `primary` (padrão), `dark` ou `light`.",
         "en-US": "`tone` sets the surface: `primary` (default), `dark` or `light`.",
@@ -34,7 +73,11 @@
     },
     {
       "file": "Multiline",
-      "title": { "pt-BR": "Texto longo", "en-US": "Long text", "es-ES": "Texto largo" },
+      "title": {
+        "pt-BR": "Texto longo",
+        "en-US": "Long text",
+        "es-ES": "Texto largo"
+      },
       "description": {
         "pt-BR": "Com `max-width`, o texto quebra em várias linhas.",
         "en-US": "With `max-width`, the text wraps onto several lines.",
@@ -55,9 +98,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Ao focar o gatilho, mostra o tooltip após show-delay; ao sair, esconde",
+        "en-US": "Focusing the trigger shows the tooltip after show-delay; leaving hides it",
+        "es-ES": "Al enfocar el disparador, muestra el tooltip tras show-delay; al salir, lo oculta"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Esconde o tooltip na hora, sem mover o foco",
+        "en-US": "Hides the tooltip immediately without moving focus",
+        "es-ES": "Oculta el tooltip al instante sin mover el foco"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O balão usa `role=\"tooltip\"` e fica sempre no DOM; o primeiro elemento focável do gatilho recebe `aria-describedby` apontando para ele.\n- Abre ao passar o mouse e ao receber foco com `Tab`, respeitando `show-delay`; fecha ao sair ou perder o foco.\n- `Esc`: fecha imediatamente sem mover o foco.\n- Botões só com ícone ainda precisam de `aria-label`: o tooltip descreve, não rotula.",
-    "en-US": "- The bubble uses `role=\"tooltip\"` and always stays in the DOM; the first focusable element in the trigger gets `aria-describedby` pointing at it.\n- Opens on hover and when focused with `Tab`, honoring `show-delay`; closes on leave or blur.\n- `Esc`: closes immediately without moving focus.\n- Icon-only buttons still need an `aria-label`: the tooltip describes, it does not label.",
-    "es-ES": "- El globo usa `role=\"tooltip\"` y siempre está en el DOM; el primer elemento enfocable del disparador recibe `aria-describedby` apuntando a él.\n- Se abre al pasar el ratón y al recibir el foco con `Tab`, respetando `show-delay`; se cierra al salir o perder el foco.\n- `Esc`: cierra de inmediato sin mover el foco.\n- Los botones solo con icono siguen necesitando `aria-label`: el tooltip describe, no etiqueta."
-  }
+    "pt-BR": "- O balão usa `role=\"tooltip\"` e fica sempre no DOM (só é escondido); o primeiro elemento focável do gatilho recebe `aria-describedby` apontando para ele, somado a descrições existentes.\n- O balão fica dentro do contêiner do gatilho, então o mouse pode passar para ele sem fechá-lo.\n- O gatilho precisa ser focável para o tooltip aparecer pelo teclado.\n- Botões só com ícone ainda precisam de `aria-label`: o tooltip descreve, não rotula. Não coloque conteúdo interativo nele.",
+    "en-US": "- The bubble uses `role=\"tooltip\"` and always stays in the DOM (it is only hidden); the first focusable element in the trigger gets `aria-describedby` pointing at it, added to any existing descriptions.\n- The bubble sits inside the trigger's container, so the pointer can move onto it without closing it.\n- The trigger must be focusable for the tooltip to show from the keyboard.\n- Icon-only buttons still need an `aria-label`: the tooltip describes, it does not label. Do not put interactive content in it.",
+    "es-ES": "- La burbuja usa `role=\"tooltip\"` y siempre está en el DOM (solo se oculta); el primer elemento enfocable del disparador recibe `aria-describedby` apuntando a ella, sumado a las descripciones existentes.\n- La burbuja está dentro del contenedor del disparador, así que el puntero puede pasar a ella sin cerrarla.\n- El disparador debe ser enfocable para que el tooltip aparezca con el teclado.\n- Los botones solo con icono siguen necesitando `aria-label`: el tooltip describe, no etiqueta. No pongas contenido interactivo en él."
+  },
+  "related": ["popover", "hover-card", "icon-button", "kbd"]
 }

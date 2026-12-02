@@ -10,7 +10,7 @@ const large = ref(4);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-center">
     <MsRating v-model="small" size="sm" :aria-label="t.small" />
     <MsRating v-model="medium" :aria-label="t.medium" />
     <MsRating v-model="large" size="lg" :aria-label="t.large" />

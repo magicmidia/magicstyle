@@ -4,10 +4,41 @@
     "en-US": "Single-line text field for names, emails, searches and short values. Wrap it in `MsField` to get an accessible label, help text and error message.",
     "es-ES": "Campo de texto de una línea para nombres, correos, búsquedas y valores cortos. Envuélvelo en `MsField` para obtener una etiqueta, ayuda y mensaje de error accesibles."
   },
+  "features": [
+    {
+      "pt-BR": "Variantes outline, filled e flushed em seis tamanhos",
+      "en-US": "Outline, filled and flushed variants in six sizes",
+      "es-ES": "Variantes outline, filled y flushed en seis tamaños"
+    },
+    {
+      "pt-BR": "Slots prefix e suffix para ícones, unidades ou domínios",
+      "en-US": "prefix and suffix slots for icons, units or domains",
+      "es-ES": "Slots prefix y suffix para iconos, unidades o dominios"
+    },
+    {
+      "pt-BR": "Botão de limpar e botão de revelar senha opcionais",
+      "en-US": "Optional clear button and reveal-password button",
+      "es-ES": "Botón de borrar y botón de mostrar contraseña opcionales"
+    },
+    {
+      "pt-BR": "Rótulo flutuante dentro do campo",
+      "en-US": "Floating label inside the field",
+      "es-ES": "Etiqueta flotante dentro del campo"
+    },
+    {
+      "pt-BR": "Estado processing com spinner que bloqueia a digitação",
+      "en-US": "processing state with a spinner that blocks typing",
+      "es-ES": "Estado processing con spinner que bloquea la escritura"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Use `v-model` para o valor; atributos nativos como `autocomplete` e `aria-label` vão direto para o `input`.",
         "en-US": "Use `v-model` for the value; native attributes such as `autocomplete` and `aria-label` go straight to the `input`.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`variant` alterna entre `outline`, `filled` e `flushed`; `pill` deixa as bordas totalmente arredondadas.",
         "en-US": "`variant` switches between `outline`, `filled` and `flushed`; `pill` makes the corners fully rounded.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` vai de `xs` a `xxl`; alinhe com o tamanho dos botões ao lado.",
         "en-US": "`size` ranges from `xs` to `xxl`; match it with nearby buttons.",
@@ -60,7 +99,11 @@
     },
     {
       "file": "States",
-      "title": { "pt-BR": "Estados", "en-US": "States", "es-ES": "Estados" },
+      "title": {
+        "pt-BR": "Estados",
+        "en-US": "States",
+        "es-ES": "Estados"
+      },
       "description": {
         "pt-BR": "`disabled`, `readonly`, `invalid` e `processing`, que mostra um indicador de carregamento e bloqueia a digitação.",
         "en-US": "`disabled`, `readonly`, `invalid` and `processing`, which shows a spinner and blocks typing.",
@@ -68,9 +111,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o campo e, depois, para os botões de limpar ou revelar senha, quando presentes",
+        "en-US": "Moves focus to the field and then to the clear or reveal-password buttons, when present",
+        "es-ES": "Mueve el foco al campo y luego a los botones de borrar o mostrar contraseña, si existen"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "No botão de limpar, esvazia o campo; no de revelar, mostra ou oculta a senha",
+        "en-US": "On the clear button, empties the field; on the reveal button, shows or hides the password",
+        "es-ES": "En el botón de borrar, vacía el campo; en el de mostrar, muestra u oculta la contraseña"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza um `input` nativo; atributos extras (`aria-label`, `autocomplete`, `inputmode`) são repassados a ele.\n- `Tab`: move o foco para o campo e, em seguida, para os botões de limpar ou revelar senha, quando presentes.\n- Os botões de limpar e revelar senha são `button` nativos com `aria-label` localizado.\n- `invalid` (ou um `error` no `MsField`) aplica `aria-invalid=\"true\"`.\n- Sem `MsField` nem `floating-label`, informe um `aria-label`.",
-    "en-US": "- Renders a native `input`; extra attributes (`aria-label`, `autocomplete`, `inputmode`) are forwarded to it.\n- `Tab`: moves focus to the field and then to the clear or reveal-password buttons, when present.\n- The clear and reveal-password buttons are native `button` elements with a localized `aria-label`.\n- `invalid` (or an `error` on `MsField`) sets `aria-invalid=\"true\"`.\n- Without `MsField` or `floating-label`, provide an `aria-label`.",
-    "es-ES": "- Renderiza un `input` nativo; los atributos extra (`aria-label`, `autocomplete`, `inputmode`) se le reenvían.\n- `Tab`: mueve el foco al campo y luego a los botones de borrar o mostrar contraseña, si existen.\n- Los botones de borrar y mostrar contraseña son `button` nativos con `aria-label` localizado.\n- `invalid` (o un `error` en `MsField`) aplica `aria-invalid=\"true\"`.\n- Sin `MsField` ni `floating-label`, proporciona un `aria-label`."
-  }
+    "pt-BR": "- Renderiza um `input` nativo; atributos extras (`aria-label`, `autocomplete`, `inputmode`) são repassados a ele, e `class`/`style` ficam no contêiner.\n- Os botões de limpar e revelar senha são `button` nativos com `aria-label` localizado; o rótulo de revelar muda conforme o estado. Depois de limpar, o botão some e o foco não volta ao campo.\n- `invalid` (ou um `error` no `MsField`) aplica `aria-invalid=\"true\"`; dentro de `MsField`, o campo também recebe o id do rótulo e `aria-describedby`.\n- `processing` desabilita o input; o spinner é decorativo (`aria-hidden`).\n- Sem `MsField` nem `floating-label`, informe um `aria-label`.",
+    "en-US": "- Renders a native `input`; extra attributes (`aria-label`, `autocomplete`, `inputmode`) are forwarded to it, and `class`/`style` stay on the wrapper.\n- The clear and reveal-password buttons are native `button` elements with a localized `aria-label`; the reveal label follows its state. After clearing, the button disappears and focus does not return to the field.\n- `invalid` (or an `error` on `MsField`) sets `aria-invalid=\"true\"`; inside `MsField`, the field also gets the label id and `aria-describedby`.\n- `processing` disables the input; the spinner is decorative (`aria-hidden`).\n- Without `MsField` or `floating-label`, provide an `aria-label`.",
+    "es-ES": "- Renderiza un `input` nativo; los atributos extra (`aria-label`, `autocomplete`, `inputmode`) se le reenvían, y `class`/`style` se quedan en el contenedor.\n- Los botones de borrar y mostrar contraseña son `button` nativos con `aria-label` localizado; la etiqueta de mostrar cambia según el estado. Tras borrar, el botón desaparece y el foco no vuelve al campo.\n- `invalid` (o un `error` en `MsField`) aplica `aria-invalid=\"true\"`; dentro de `MsField`, el campo también recibe el id de la etiqueta y `aria-describedby`.\n- `processing` deshabilita el input; el spinner es decorativo (`aria-hidden`).\n- Sin `MsField` ni `floating-label`, proporciona un `aria-label`."
+  },
+  "related": ["field", "textarea", "search-field", "masked-input"]
 }

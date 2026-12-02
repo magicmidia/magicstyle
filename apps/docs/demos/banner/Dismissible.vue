@@ -9,13 +9,13 @@ const visible = ref(true);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: center; width: 100%">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-center ms-u-w-full">
     <MsBanner
       v-if="visible"
       tone="primary"
       dismissible
       :title="t.eventTitle"
-      style="width: 100%"
+      class="ms-u-w-full"
       @dismiss="visible = false"
     >
       {{ t.eventBody }}

@@ -9,12 +9,12 @@ const loading = ref(true);
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-w-full ms-u-max-w-sm">
     <MsSwitch v-model="loading" :label="t.simulateLoading" />
-    <div :aria-busy="loading" style="display: flex; gap: 12px; min-height: 64px">
+    <div :aria-busy="loading" class="ms-u-flex ms-u-gap-3" style="min-height: 64px">
       <template v-if="loading">
         <MsSkeleton variant="avatar" />
-        <div style="flex: 1">
+        <div class="ms-u-flex-1">
           <MsSkeleton width="50%" height="16px" />
           <MsSkeleton :count="2" />
         </div>
@@ -23,7 +23,7 @@ const loading = ref(true);
         <MsAvatar name="Beatriz Nogueira" size="lg" />
         <div style="font-size: 14px">
           <strong>Beatriz Nogueira</strong>
-          <p style="margin: 4px 0 0">{{ t.bio }}</p>
+          <p class="ms-u-m-0 ms-u-mt-1">{{ t.bio }}</p>
         </div>
       </template>
     </div>

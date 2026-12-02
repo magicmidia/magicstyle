@@ -15,7 +15,7 @@ const tools = computed(() => [
 </script>
 
 <template>
-  <MsCanvas pattern="blueprint" style="max-width: 640px; transform: translateZ(0)">
+  <MsCanvas pattern="blueprint" class="ms-u-max-w-2xl" style="transform: translateZ(0)">
     <MsDock position="left" size="sm">
       <MsDockItem
         v-for="tool in tools"

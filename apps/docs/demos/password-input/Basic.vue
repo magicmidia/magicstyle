@@ -8,7 +8,7 @@ const password = ref("");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.password">
       <MsPasswordInput v-model="password" autocomplete="current-password" />
     </MsField>

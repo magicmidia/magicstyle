@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
     <MsButton size="xs">{{ t.sizeXs }}</MsButton>
     <MsButton size="sm">{{ t.sizeSm }}</MsButton>
     <MsButton size="md">{{ t.sizeMd }}</MsButton>

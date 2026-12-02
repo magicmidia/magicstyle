@@ -4,6 +4,34 @@
     "en-US": "Represents a person or organization with a photo, initials or custom content. Use the group to show who takes part in a project, document or meeting.",
     "es-ES": "Representa a una persona u organización con foto, iniciales o contenido propio. Usa el grupo para mostrar quién participa en un proyecto, documento o reunión."
   },
+  "features": [
+    {
+      "pt-BR": "Oito tamanhos, de 2xs a 3xl, e formatos circle, rounded ou square",
+      "en-US": "Eight sizes, from 2xs to 3xl, and circle, rounded or square shapes",
+      "es-ES": "Ocho tamaños, de 2xs a 3xl, y formas circle, rounded o square"
+    },
+    {
+      "pt-BR": "Iniciais de name quando não há imagem ou ela falha ao carregar",
+      "en-US": "Initials from name when there is no image or it fails to load",
+      "es-ES": "Iniciales de name cuando no hay imagen o falla al cargar"
+    },
+    {
+      "pt-BR": "Indicador de status online, offline, busy ou away no canto superior ou inferior",
+      "en-US": "online, offline, busy or away status dot in the top or bottom corner",
+      "es-ES": "Indicador de estado online, offline, busy o away en la esquina superior o inferior"
+    },
+    {
+      "pt-BR": "MsAvatarGroup com sobreposição ajustável e contador +N a partir de max",
+      "en-US": "MsAvatarGroup with adjustable overlap and a +N counter beyond max",
+      "es-ES": "MsAvatarGroup con superposición ajustable y contador +N a partir de max"
+    },
+    {
+      "pt-BR": "Oito tons para o fundo das iniciais e anel de contorno opcional",
+      "en-US": "Eight tones for the initials background and an optional ring",
+      "es-ES": "Ocho tonos para el fondo de las iniciales y anillo de contorno opcional"
+    }
+  ],
+  "anatomy": "<MsAvatar src=\"…\" name=\"…\" status=\"online\" />\n\n<MsAvatarGroup :items=\"people\" :max=\"3\" />\n\n<MsAvatarGroup>\n  <MsAvatar name=\"…\" />\n  <MsAvatar name=\"…\" />\n</MsAvatarGroup>",
   "demos": [
     {
       "file": "Sizes",
@@ -59,8 +87,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- A imagem usa `name` como texto alternativo; sempre informe `name` quando houver foto.\n- O indicador de `status` é decorativo (`aria-hidden=\"true\"`): mostre a presença também em texto quando ela for relevante.\n- O contador `+N` do grupo recebe o `aria-label` genérico \"Mais membros\", sem a quantidade; se o número importar, liste os nomes em outro lugar (por exemplo, numa dica).",
-    "en-US": "- The image uses `name` as its alt text; always set `name` when there is a photo.\n- The `status` indicator is decorative (`aria-hidden=\"true\"`): also show presence as text when it matters.\n- The group's `+N` counter gets the generic `aria-label` \"More members\", without the count; if the number matters, list the names elsewhere (in a tooltip, for example).",
-    "es-ES": "- La imagen usa `name` como texto alternativo; indica siempre `name` cuando haya foto.\n- El indicador de `status` es decorativo (`aria-hidden=\"true\"`): muestra la presencia también en texto cuando sea relevante.\n- El contador `+N` del grupo recibe el `aria-label` genérico \"Más miembros\", sin la cantidad; si el número importa, lista los nombres en otro lugar (por ejemplo, en un tooltip)."
-  }
+    "pt-BR": "- A imagem usa `name` como texto alternativo (ou o genérico \"Avatar\" sem ele); sempre informe `name` quando houver foto.\n- O indicador de `status` é decorativo (`aria-hidden=\"true\"`): mostre a presença também em texto quando ela for relevante.\n- Com `items` e `max`, o contador `+N` é um `role=\"img\"` cujo `aria-label` traz a quantidade (por exemplo, \"Mais 3 membros\"); os nomes ocultos não são anunciados, então liste-os em outro lugar se forem importantes (numa dica, por exemplo).",
+    "en-US": "- The image uses `name` as its alt text (or the generic \"Avatar\" without it); always set `name` when there is a photo.\n- The `status` indicator is decorative (`aria-hidden=\"true\"`): also show presence as text when it matters.\n- With `items` and `max`, the `+N` counter is a `role=\"img\"` whose `aria-label` includes the count (for example, \"3 more members\"); the hidden names aren't announced, so list them elsewhere if they matter (in a tooltip, for example).",
+    "es-ES": "- La imagen usa `name` como texto alternativo (o el genérico \"Avatar\" sin él); indica siempre `name` cuando haya foto.\n- El indicador de `status` es decorativo (`aria-hidden=\"true\"`): muestra la presencia también en texto cuando sea relevante.\n- Con `items` y `max`, el contador `+N` es un `role=\"img\"` cuyo `aria-label` incluye la cantidad (por ejemplo, \"3 miembros más\"); los nombres ocultos no se anuncian, así que lístalos en otro lugar si importan (en un tooltip, por ejemplo)."
+  },
+  "related": ["badge", "status", "chat-bubble"]
 }

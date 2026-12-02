@@ -4,10 +4,42 @@
     "en-US": "The dock is a floating, macOS-style bar of shortcuts to the most used destinations or tools. It uses `position: fixed` and sticks to a viewport edge; in these examples a `transform` on the container keeps it inside the demo area.",
     "es-ES": "El dock es una barra flotante de accesos directos, al estilo de macOS, para los destinos o herramientas más usados. Usa `position: fixed` y se fija a un borde de la ventana; en estos ejemplos un `transform` en el contenedor lo limita al área de la demo."
   },
+  "features": [
+    {
+      "pt-BR": "Barra flutuante fixa em qualquer borda da tela",
+      "en-US": "Floating bar fixed to any viewport edge",
+      "es-ES": "Barra flotante fija en cualquier borde de la pantalla"
+    },
+    {
+      "pt-BR": "Três tamanhos de ícone: sm, md e lg",
+      "en-US": "Three icon sizes: sm, md and lg",
+      "es-ES": "Tres tamaños de icono: sm, md y lg"
+    },
+    {
+      "pt-BR": "Itens com rótulo como nome acessível e dica nativa",
+      "en-US": "Items with a label used as accessible name and native tooltip",
+      "es-ES": "Elementos con etiqueta como nombre accesible y sugerencia nativa"
+    },
+    {
+      "pt-BR": "Ponto indicador para o item ativo",
+      "en-US": "Indicator dot for the active item",
+      "es-ES": "Punto indicador para el elemento activo"
+    },
+    {
+      "pt-BR": "Enter e Espaço acionam o clique de cada item",
+      "en-US": "Enter and Space trigger each item's click",
+      "es-ES": "Enter y Espacio activan el clic de cada elemento"
+    }
+  ],
+  "anatomy": "<MsDock position=\"bottom\">\n  <MsDockItem label=\"Home\" active>\n    <!-- icon -->\n  </MsDockItem>\n  <MsDockItem label=\"Search\" />\n</MsDock>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Cada `MsDockItem` recebe um `label` acessível; `active` mostra o ponto indicador sob o app aberto.",
         "en-US": "Each `MsDockItem` takes an accessible `label`; `active` shows the indicator dot under the open app.",
@@ -41,9 +73,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Move o foco entre os itens",
+        "en-US": "Moves focus between items",
+        "es-ES": "Mueve el foco entre los elementos"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Aciona o item focado (dispara o seu @click)",
+        "en-US": "Activates the focused item (fires its @click)",
+        "es-ES": "Activa el elemento enfocado (dispara su @click)"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- A lista tem `role=\"toolbar\"` com `aria-label` vindo das mensagens da biblioteca.\n- Cada item tem `role=\"button\"`, `tabindex=\"0\"` e `aria-label` igual ao `label`.\n- `Tab`: move o foco entre os itens.\n- O componente não trata `Enter` nem `Espaço`; se o item executa uma ação, adicione `@keydown.enter` e `@keydown.space` além de `@click`.",
-    "en-US": "- The list has `role=\"toolbar\"` with an `aria-label` from the library messages.\n- Each item has `role=\"button\"`, `tabindex=\"0\"` and an `aria-label` equal to `label`.\n- `Tab`: moves focus between items.\n- The component does not handle `Enter` or `Space`; if an item triggers an action, add `@keydown.enter` and `@keydown.space` alongside `@click`.",
-    "es-ES": "- La lista tiene `role=\"toolbar\"` con un `aria-label` de los mensajes de la biblioteca.\n- Cada ítem tiene `role=\"button\"`, `tabindex=\"0\"` y un `aria-label` igual a `label`.\n- `Tab`: mueve el foco entre los ítems.\n- El componente no gestiona `Enter` ni `Espacio`; si un ítem ejecuta una acción, añade `@keydown.enter` y `@keydown.space` además de `@click`."
-  }
+    "pt-BR": "- A lista tem `role=\"toolbar\"` com `aria-label` das mensagens da biblioteca.\n- Cada item tem `role=\"button\"`, `tabindex=\"0\"` e `aria-label` igual a `label`; sem `label`, um item só com ícone fica sem nome.\n- Cada item é uma parada de tabulação própria: não há navegação por setas dentro da barra de ferramentas.\n- O ponto do item ativo é decorativo (`aria-hidden`) e não há `aria-current`; se o item representa a página atual, informe isso no `label`.",
+    "en-US": "- The list has `role=\"toolbar\"` with an `aria-label` from the library messages.\n- Each item has `role=\"button\"`, `tabindex=\"0\"` and an `aria-label` equal to `label`; without `label`, an icon-only item has no name.\n- Every item is its own tab stop: there is no arrow-key navigation inside the toolbar.\n- The active item's dot is decorative (`aria-hidden`) and there is no `aria-current`; if the item represents the current page, say so in its `label`.",
+    "es-ES": "- La lista tiene `role=\"toolbar\"` con un `aria-label` de los mensajes de la biblioteca.\n- Cada elemento tiene `role=\"button\"`, `tabindex=\"0\"` y un `aria-label` igual a `label`; sin `label`, un elemento solo con icono queda sin nombre.\n- Cada elemento es su propia parada de tabulación: no hay navegación con flechas dentro de la barra de herramientas.\n- El punto del elemento activo es decorativo (`aria-hidden`) y no hay `aria-current`; si el elemento representa la página actual, indícalo en su `label`."
+  },
+  "related": ["navbar", "fab", "icon-button", "tooltip"]
 }

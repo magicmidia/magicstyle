@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-3">
     <MsBadge>{{ t.new }}</MsBadge>
     <MsBadge variant="outline">{{ t.beta }}</MsBadge>
     <MsBadge variant="soft">{{ t.draft }}</MsBadge>

@@ -10,7 +10,7 @@ const large = ref(70);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm">
     <MsRange v-model="small" size="sm" :aria-label="t.small" />
     <MsRange v-model="medium" :aria-label="t.medium" />
     <MsRange v-model="large" size="lg" :aria-label="t.large" />

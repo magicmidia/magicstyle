@@ -36,7 +36,7 @@ const items = computed(() => [
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-center">
     <div class="ms-u-p-2 ms-u-rounded-lg ms-u-border ms-u-bg-raised">
       <MsSidebarMenu v-model="active" :collapsed="collapsed">
         <ul class="ms-sidebar-menu-list">

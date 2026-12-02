@@ -6,8 +6,8 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+  <div class="ms-u-grid ms-u-gap-5">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-3">
       <MsAvatar name="Lucas Almeida" tone="primary" size="lg" />
       <MsAvatar name="Beatriz Nogueira" tone="accent" size="lg" />
       <MsAvatar name="Rafael Souza" tone="success" size="lg" />
@@ -15,7 +15,7 @@ const t = useDemoStrings(strings);
       <MsAvatar name="Diego Martins" tone="danger" size="lg" />
       <MsAvatar name="Helena" size="lg" />
     </div>
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-3">
       <MsAvatar name="Pedro Lima" src="/avatars/missing.png" tone="primary" size="lg" />
       <MsAvatar name="Studio Norte" shape="rounded" tone="accent" size="lg" />
       <MsAvatar shape="square" tone="neutral" size="lg">{{ t.guest }}</MsAvatar>

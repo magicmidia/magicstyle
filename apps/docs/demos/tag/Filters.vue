@@ -22,7 +22,7 @@ function toggle(id: string) {
 </script>
 
 <template>
-  <div role="group" :aria-label="t.filtersLabel" style="display: flex; flex-wrap: wrap; gap: 8px">
+  <div role="group" :aria-label="t.filtersLabel" class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
     <MsTag
       v-for="filter in filters"
       :key="filter.id"

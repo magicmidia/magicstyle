@@ -43,8 +43,8 @@ const messages = computed(() => [
 
 <template>
   <div
+    class="ms-u-w-full"
     style="
-      width: 100%;
       max-width: 880px;
       height: 420px;
       overflow: hidden;
@@ -93,7 +93,7 @@ const messages = computed(() => [
       </template>
 
       <MsContent>
-        <div style="display: grid; gap: 16px">
+        <div class="ms-u-grid ms-u-gap-4">
           <div v-for="msg in messages" :key="msg.id" class="ms-u-flex ms-u-gap-3">
             <MsAvatar size="sm" :name="msg.author" />
             <div>
@@ -106,9 +106,9 @@ const messages = computed(() => [
 
       <template #aside>
         <MsAside width="220px">
-          <div class="ms-u-p-4" style="display: grid; gap: 8px">
+          <div class="ms-u-p-4 ms-u-grid ms-u-gap-2">
             <strong>{{ t.about }}</strong>
-            <p class="ms-u-text-muted" style="margin: 0; font-size: var(--ms-typography-size-sm)">
+            <p class="ms-u-text-muted ms-u-m-0 ms-u-text-sm">
               {{ t.aboutBody }}
             </p>
           </div>

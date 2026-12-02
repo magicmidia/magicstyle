@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: start">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-start">
     <MsLink href="https://vuejs.org">{{ t.vueDocs }}</MsLink>
     <MsLink href="https://github.com" :external="false">{{ t.sameTab }}</MsLink>
     <MsLink href="/files/relatorio-anual.pdf" download="relatorio-anual.pdf">

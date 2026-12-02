@@ -4,10 +4,36 @@
     "en-US": "Colored dot with a label to show the state of a service, user or process. The default tone is `success`.",
     "es-ES": "Punto de color con etiqueta para indicar el estado de un servicio, usuario o proceso. El tono predeterminado es `success`."
   },
+  "features": [
+    {
+      "pt-BR": "Ponto colorido com rótulo por prop ou slot",
+      "en-US": "Colored dot with a label from a prop or slot",
+      "es-ES": "Punto de color con etiqueta por prop o slot"
+    },
+    {
+      "pt-BR": "Oito tons semânticos, sucesso por padrão",
+      "en-US": "Eight semantic tones, success by default",
+      "es-ES": "Ocho tonos semánticos, éxito por defecto"
+    },
+    {
+      "pt-BR": "Anel pulsante opcional para estados ao vivo",
+      "en-US": "Optional pulsing ring for live states",
+      "es-ES": "Anillo pulsante opcional para estados en vivo"
+    },
+    {
+      "pt-BR": "Três tamanhos: sm, md e lg",
+      "en-US": "Three sizes: sm, md and lg",
+      "es-ES": "Tres tamaños: sm, md y lg"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Passe o texto em `label` ou no slot padrão.",
         "en-US": "Pass the text in `label` or in the default slot.",
@@ -16,7 +42,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "`tone` define a cor do ponto; o texto deve dizer o estado, sem depender só da cor.",
         "en-US": "`tone` sets the dot color; the text should state the status without relying on color alone.",
@@ -25,7 +55,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` aceita `sm`, `md` (padrão) e `lg`.",
         "en-US": "`size` accepts `sm`, `md` (default) and `lg`.",
@@ -34,7 +68,11 @@
     },
     {
       "file": "Pulse",
-      "title": { "pt-BR": "Pulso", "en-US": "Pulse", "es-ES": "Pulso" },
+      "title": {
+        "pt-BR": "Pulso",
+        "en-US": "Pulse",
+        "es-ES": "Pulso"
+      },
       "description": {
         "pt-BR": "`pulse` anima um anel ao redor do ponto para estados ao vivo ou que pedem atenção.",
         "en-US": "`pulse` animates a ring around the dot for live states or ones that need attention.",
@@ -43,7 +81,11 @@
     },
     {
       "file": "ServiceList",
-      "title": { "pt-BR": "Página de status", "en-US": "Status page", "es-ES": "Página de estado" },
+      "title": {
+        "pt-BR": "Página de status",
+        "en-US": "Status page",
+        "es-ES": "Página de estado"
+      },
       "description": {
         "pt-BR": "Lista de serviços com o estado de cada um, destacando incidentes com `pulse`.",
         "en-US": "List of services with each one's status, highlighting incidents with `pulse`.",
@@ -52,8 +94,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- O ponto e o pulso são decorativos (`aria-hidden`); apenas o rótulo é lido.\n- O componente não é uma região viva: mudanças de estado não são anunciadas. Se precisar anunciá-las, use um toast ou uma região `aria-live`.",
-    "en-US": "- The dot and pulse are decorative (`aria-hidden`); only the label is read.\n- The component is not a live region: status changes are not announced. If you need to announce them, use a toast or an `aria-live` region.",
-    "es-ES": "- El punto y el pulso son decorativos (`aria-hidden`); solo se lee la etiqueta.\n- El componente no es una región viva: los cambios de estado no se anuncian. Si necesitas anunciarlos, usa un toast o una región `aria-live`."
-  }
+    "pt-BR": "- O ponto e o pulso são decorativos (`aria-hidden`); só o rótulo é lido, então ele precisa descrever o estado sem depender da cor.\n- O componente não é uma região viva: mudanças de estado não são anunciadas. Se precisar anunciá-las, use um toast ou uma região `aria-live`.\n- Com movimento reduzido, o pulso para.",
+    "en-US": "- The dot and pulse are decorative (`aria-hidden`); only the label is read, so it must describe the state without relying on color.\n- The component is not a live region: status changes are not announced. If you need to announce them, use a toast or an `aria-live` region.\n- With reduced motion, the pulse stops.",
+    "es-ES": "- El punto y el pulso son decorativos (`aria-hidden`); solo se lee la etiqueta, así que debe describir el estado sin depender del color.\n- El componente no es una región viva: los cambios de estado no se anuncian. Si necesitas anunciarlos, usa un toast o una región `aria-live`.\n- Con movimiento reducido, el pulso se detiene."
+  },
+  "related": ["badge", "tag", "avatar", "spinner"]
 }

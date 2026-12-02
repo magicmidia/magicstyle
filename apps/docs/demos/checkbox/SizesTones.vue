@@ -13,13 +13,13 @@ const accent = ref(true);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px">
-    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center">
+  <div class="ms-u-grid ms-u-gap-3">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-5 ms-u-items-center">
       <MsCheckbox v-model="small" size="sm" :label="t.small" />
       <MsCheckbox v-model="medium" :label="t.medium" />
       <MsCheckbox v-model="large" size="lg" :label="t.large" />
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-5 ms-u-items-center">
       <MsCheckbox v-model="success" tone="success" :label="t.success" />
       <MsCheckbox v-model="warning" tone="warning" :label="t.warning" />
       <MsCheckbox v-model="accent" tone="accent" :label="t.accent" />

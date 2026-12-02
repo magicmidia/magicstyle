@@ -53,9 +53,9 @@ function toggle(email: string, checked: boolean) {
           />
         </MsTableCell>
         <MsTableCell>
-          <div style="display: flex; align-items: center; gap: 12px">
+          <div class="ms-u-flex ms-u-items-center ms-u-gap-3">
             <MsAvatar :name="user.name" size="sm" />
-            <div style="display: grid">
+            <div class="ms-u-grid">
               <strong>{{ user.name }}</strong>
               <small style="opacity: 0.7">{{ user.email }}</small>
             </div>

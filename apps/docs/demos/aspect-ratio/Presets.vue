@@ -9,16 +9,10 @@ const ratios = ["1/1", "4/3", "16/9", "21/9"] as const;
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-      gap: 16px;
-      width: 100%;
-      max-width: 720px;
-      align-items: end;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-items-end"
+    style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); max-width: 720px"
   >
-    <figure v-for="ratio in ratios" :key="ratio" style="margin: 0; display: grid; gap: 6px">
+    <figure v-for="ratio in ratios" :key="ratio" class="ms-u-m-0 ms-u-grid" style="gap: 6px">
       <MsAspectRatio :ratio="ratio" class="ms-u-rounded-md">
         <img src="/demo/photo-1043-800x800.svg" :alt="t.forestAlt" loading="lazy" />
       </MsAspectRatio>

@@ -16,7 +16,7 @@ const price = computed(() => (cycle.value === "monthly" ? t.monthlyPrice : t.yea
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 320px; text-align: center">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-xs ms-u-text-center">
     <MsSegmentedControl
       v-model="cycle"
       :options="options"

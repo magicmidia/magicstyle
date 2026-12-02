@@ -17,9 +17,9 @@ const photos = computed<MsLightboxItem[]>(() => [
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-center">
     <MsButton @click="open = true">{{ t.resume }}</MsButton>
-    <p style="margin: 0; font-size: 14px">
+    <p class="ms-u-m-0" style="font-size: 14px">
       {{ t.lastViewed }} <strong>{{ photos[index]?.title }}</strong>
     </p>
   </div>

@@ -8,7 +8,7 @@ const form = reactive({ cpf: "", cnpj: "", phone: "", cep: "", birth: "" });
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.cpf">
       <MsMaskedInput v-model="form.cpf" mask="cpf" />
     </MsField>

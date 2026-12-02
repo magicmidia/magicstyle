@@ -8,7 +8,7 @@ const webhook = ref("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 6px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-w-full ms-u-max-w-sm" style="gap: 6px">
     <MsLabel for="label-demo-webhook" :tooltip="t.webhookHelp">{{ t.webhook }}</MsLabel>
     <MsInput id="label-demo-webhook" v-model="webhook" type="url" placeholder="https://" />
   </div>

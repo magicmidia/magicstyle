@@ -4,10 +4,42 @@
     "en-US": "Message bubble for chats, support and comments, with sender, time, avatar and delivery status.",
     "es-ES": "Burbuja de mensaje para chats, soporte y comentarios, con remitente, hora, avatar y estado de entrega."
   },
+  "features": [
+    {
+      "pt-BR": "Alinhamento start para mensagens recebidas e end para enviadas",
+      "en-US": "start placement for received messages and end for sent ones",
+      "es-ES": "Alineación start para mensajes recibidos y end para enviados"
+    },
+    {
+      "pt-BR": "Variantes solid, soft e outline em oito tons",
+      "en-US": "solid, soft and outline variants in eight tones",
+      "es-ES": "Variantes solid, soft y outline en ocho tonos"
+    },
+    {
+      "pt-BR": "Nome, horário e avatar do remetente",
+      "en-US": "Sender name, timestamp and avatar",
+      "es-ES": "Nombre, hora y avatar del remitente"
+    },
+    {
+      "pt-BR": "Status de entrega sending, sent ou read com rótulo traduzido",
+      "en-US": "sending, sent or read delivery status with a translated label",
+      "es-ES": "Estado de entrega sending, sent o read con etiqueta traducida"
+    },
+    {
+      "pt-BR": "Indicador de digitação com role=\"status\"",
+      "en-US": "Typing indicator with role=\"status\"",
+      "es-ES": "Indicador de escritura con role=\"status\""
+    }
+  ],
+  "anatomy": "<MsChatBubble placement=\"end\" name=\"…\" timestamp=\"…\" status=\"read\">\n  <template #avatar />\n  <template #header />\n  <!-- message -->\n  <template #status />\n</MsChatBubble>",
   "demos": [
     {
       "file": "Conversation",
-      "title": { "pt-BR": "Conversa", "en-US": "Conversation", "es-ES": "Conversación" },
+      "title": {
+        "pt-BR": "Conversa",
+        "en-US": "Conversation",
+        "es-ES": "Conversación"
+      },
       "description": {
         "pt-BR": "`placement=\"end\"` alinha as mensagens enviadas à direita; `name` e `timestamp` formam o cabeçalho e o slot `avatar` mostra quem escreveu.",
         "en-US": "`placement=\"end\"` aligns sent messages to the right; `name` and `timestamp` build the header and the `avatar` slot shows who wrote it.",
@@ -42,7 +74,11 @@
     },
     {
       "file": "Typing",
-      "title": { "pt-BR": "Digitando", "en-US": "Typing", "es-ES": "Escribiendo" },
+      "title": {
+        "pt-BR": "Digitando",
+        "en-US": "Typing",
+        "es-ES": "Escribiendo"
+      },
       "description": {
         "pt-BR": "`typing` troca o conteúdo pelos três pontos animados, com um rótulo traduzido para leitores de tela; ao desligar, o texto da mensagem aparece.",
         "en-US": "`typing` replaces the content with the animated three dots, with a translated label for screen readers; turn it off to show the message text.",
@@ -51,7 +87,11 @@
     },
     {
       "file": "Support",
-      "title": { "pt-BR": "Chat de suporte", "en-US": "Support chat", "es-ES": "Chat de soporte" },
+      "title": {
+        "pt-BR": "Chat de suporte",
+        "en-US": "Support chat",
+        "es-ES": "Chat de soporte"
+      },
       "description": {
         "pt-BR": "Um chat simples com `MsInput`: cada mensagem enviada vira um novo balão.",
         "en-US": "A simple chat with `MsInput`: each sent message becomes a new bubble.",
@@ -63,5 +103,6 @@
     "pt-BR": "- Os balões são `<div>` sem papel ARIA: agrupe a conversa num contêiner com rótulo (por exemplo, `role=\"log\"` e `aria-label`) quando novas mensagens chegarem dinamicamente.\n- O ícone de `status` é um `role=\"img\"` com rótulo traduzido (mensagens `chatBubble.sending`, `sent` e `read`).\n- Com `typing`, o balão vira um `role=\"status\"` com o texto traduzido `chatBubble.typing`; os pontos animados ficam ocultos para tecnologias assistivas.\n- A cor do tom não deve ser a única pista: deixe o significado claro no texto.",
     "en-US": "- Bubbles are `<div>` elements with no ARIA role: wrap the conversation in a labeled container (for example, `role=\"log\"` with `aria-label`) when new messages arrive dynamically.\n- The `status` icon is a `role=\"img\"` with a translated label (messages `chatBubble.sending`, `sent` and `read`).\n- With `typing`, the bubble becomes a `role=\"status\"` with the translated text `chatBubble.typing`; the animated dots are hidden from assistive technology.\n- Tone color shouldn't be the only cue: make the meaning clear in the text.",
     "es-ES": "- Las burbujas son `<div>` sin rol ARIA: agrupa la conversación en un contenedor con etiqueta (por ejemplo, `role=\"log\"` y `aria-label`) cuando lleguen mensajes de forma dinámica.\n- El icono de `status` es un `role=\"img\"` con etiqueta traducida (mensajes `chatBubble.sending`, `sent` y `read`).\n- Con `typing`, la burbuja se convierte en un `role=\"status\"` con el texto traducido `chatBubble.typing`; los puntos animados quedan ocultos para las tecnologías de asistencia.\n- El color del tono no debe ser la única pista: deja claro el significado en el texto."
-  }
+  },
+  "related": ["avatar", "timeline", "blockquote"]
 }

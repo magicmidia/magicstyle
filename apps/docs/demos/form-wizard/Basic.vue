@@ -22,10 +22,10 @@ const steps = computed<MsWizardStep[]>(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 560px">
+  <div class="ms-u-w-full ms-u-max-w-xl">
     <MsFormWizard v-model="step" :steps="steps" @finish="finished = true">
       <template #account>
-        <div style="display: grid; gap: 12px">
+        <div class="ms-u-grid ms-u-gap-3">
           <MsField :label="t.name">
             <MsInput v-model="form.name" :placeholder="t.namePlaceholder" />
           </MsField>
@@ -35,7 +35,7 @@ const steps = computed<MsWizardStep[]>(() => [
         </div>
       </template>
       <template #company>
-        <div style="display: grid; gap: 12px">
+        <div class="ms-u-grid ms-u-gap-3">
           <MsField :label="t.company">
             <MsInput v-model="form.company" :placeholder="t.companyPlaceholder" />
           </MsField>

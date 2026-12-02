@@ -6,8 +6,8 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
-    <div style="display: grid; gap: 4px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
+    <div class="ms-u-grid ms-u-gap-1">
       <strong>{{ t.title }}</strong>
       <span class="ms-u-text-muted">{{ t.subtitle }}</span>
     </div>

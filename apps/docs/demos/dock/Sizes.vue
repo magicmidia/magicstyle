@@ -38,7 +38,7 @@ const apps = computed(() => [
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 640px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-2xl">
     <MsCanvas pattern="grid" style="min-height: 120px; transform: translateZ(0)">
       <MsDock size="sm" position="top">
         <MsDockItem v-for="app in apps" :key="app.id" :label="app.label">

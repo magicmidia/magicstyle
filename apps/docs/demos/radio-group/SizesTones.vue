@@ -10,7 +10,7 @@ const success = ref("a");
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px">
+  <div class="ms-u-grid ms-u-gap-4">
     <MsRadioGroup v-model="small" size="sm" :aria-label="t.small">
       <MsRadio value="a" :label="t.small" />
       <MsRadio value="b" :label="t.other" />

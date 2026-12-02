@@ -10,7 +10,7 @@ const steps = computed(() => [t.cart, t.shipping, t.payment, t.review]);
 </script>
 
 <template>
-  <div style="display: grid; gap: 24px; width: 100%; max-width: 640px">
+  <div class="ms-u-grid ms-u-gap-6 ms-u-w-full ms-u-max-w-2xl">
     <MsStepper v-model="step">
       <MsStep v-for="(title, index) in steps" :key="title" :index="index" :title="title" />
     </MsStepper>

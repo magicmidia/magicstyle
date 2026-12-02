@@ -10,7 +10,7 @@ const open = ref(false);
 <template>
   <MsButton @click="open = true">{{ t.inviteOpen }}</MsButton>
   <MsDialog v-model:open="open" :title="t.inviteTitle" :description="t.inviteDescription">
-    <p style="margin: 0">{{ t.inviteBody }}</p>
+    <p class="ms-u-m-0">{{ t.inviteBody }}</p>
     <template #footer>
       <MsButton variant="outline" tone="neutral" @click="open = false">{{ t.notNow }}</MsButton>
       <MsButton @click="open = false">{{ t.accept }}</MsButton>

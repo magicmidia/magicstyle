@@ -36,7 +36,7 @@ const expanded = ref<MsTreeKey[]>(["src"]);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsTree
       v-model:selected-key="selected"
       v-model:expanded-keys="expanded"

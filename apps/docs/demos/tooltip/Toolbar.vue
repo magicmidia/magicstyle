@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; gap: 4px">
+  <div class="ms-u-flex ms-u-gap-1">
     <MsTooltip size="sm" tone="dark" :show-delay="0">
       <MsButton variant="ghost" tone="neutral" size="sm" :aria-label="t.bold">
         <strong>B</strong>

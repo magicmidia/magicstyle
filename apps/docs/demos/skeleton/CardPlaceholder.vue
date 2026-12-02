@@ -9,15 +9,15 @@ const t = useDemoStrings(strings);
   <MsCard
     variant="outline"
     padding="md"
-    style="width: 100%; max-width: 320px"
+    class="ms-u-w-full ms-u-max-w-xs"
     aria-busy="true"
     :aria-label="t.loadingArticle"
   >
-    <div style="display: grid; gap: 12px">
+    <div class="ms-u-grid ms-u-gap-3">
       <MsSkeleton variant="card" height="140px" animation="shimmer" />
       <MsSkeleton width="80%" height="18px" animation="shimmer" />
       <MsSkeleton :count="2" animation="shimmer" />
-      <div style="display: flex; align-items: center; gap: 8px">
+      <div class="ms-u-flex ms-u-items-center ms-u-gap-2">
         <MsSkeleton variant="circle" width="32px" height="32px" animation="shimmer" />
         <MsSkeleton width="120px" animation="shimmer" />
       </div>

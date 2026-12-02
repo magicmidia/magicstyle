@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; border-radius: 16px; overflow: hidden">
+  <div class="ms-u-w-full" style="border-radius: 16px; overflow: hidden">
     <MsParallax :height="360">
       <template #background>
         <div
@@ -21,19 +21,11 @@ const t = useDemoStrings(strings);
         />
       </template>
       <div
-        style="
-          display: grid;
-          place-content: center;
-          justify-items: center;
-          gap: 16px;
-          height: 360px;
-          padding: 24px;
-          color: #fff;
-          text-align: center;
-        "
+        class="ms-u-grid ms-u-justify-items-center ms-u-gap-4 ms-u-text-center"
+        style="place-content: center; height: 360px; padding: 24px; color: #fff"
       >
         <strong style="font-size: 2rem; line-height: 1.2">{{ t.heroTitle }}</strong>
-        <span style="max-width: 420px; opacity: 0.85">{{ t.heroText }}</span>
+        <span class="ms-u-max-w-md" style="opacity: 0.85">{{ t.heroText }}</span>
         <MsButton>{{ t.heroCta }}</MsButton>
       </div>
     </MsParallax>

@@ -4,10 +4,41 @@
     "en-US": "A native `select` styled to match the library. Prefer it for short lists and on mobile, where the system picker is the best experience.",
     "es-ES": "Un `select` nativo con el estilo de la biblioteca. Prefiérelo en listas cortas y en móviles, donde el selector del sistema ofrece la mejor experiencia."
   },
+  "features": [
+    {
+      "pt-BR": "select nativo com o seletor do sistema",
+      "en-US": "Native select with the system picker",
+      "es-ES": "select nativo con el selector del sistema"
+    },
+    {
+      "pt-BR": "Opções pela prop options ou por option e optgroup no slot",
+      "en-US": "Options through the options prop or option and optgroup in the slot",
+      "es-ES": "Opciones mediante la prop options o con option y optgroup en el slot"
+    },
+    {
+      "pt-BR": "Placeholder como primeira opção desabilitada",
+      "en-US": "Placeholder as a disabled first option",
+      "es-ES": "Placeholder como primera opción deshabilitada"
+    },
+    {
+      "pt-BR": "Variantes outline, filled e flushed em quatro tamanhos",
+      "en-US": "Outline, filled and flushed variants in four sizes",
+      "es-ES": "Variantes outline, filled y flushed en cuatro tamaños"
+    },
+    {
+      "pt-BR": "Tons de estado e integração com MsField",
+      "en-US": "State tones and MsField integration",
+      "es-ES": "Tonos de estado e integración con MsField"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Passe elementos `option` no slot padrão; `placeholder` cria uma primeira opção desabilitada.",
         "en-US": "Pass `option` elements in the default slot; `placeholder` adds a disabled first option.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`variant` alterna entre `outline`, `filled` e `flushed`; `pill` arredonda as bordas.",
         "en-US": "`variant` switches between `outline`, `filled` and `flushed`; `pill` rounds the corners.",
@@ -38,7 +73,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` aceita `sm`, `md`, `lg` e `xl`.",
         "en-US": "`size` accepts `sm`, `md`, `lg` and `xl`.",
@@ -59,9 +98,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o select",
+        "en-US": "Moves focus to the select",
+        "es-ES": "Mueve el foco al select"
+      }
+    },
+    {
+      "keys": ["↑", "↓"],
+      "action": {
+        "pt-BR": "Troca a opção selecionada",
+        "en-US": "Changes the selected option",
+        "es-ES": "Cambia la opción seleccionada"
+      }
+    },
+    {
+      "keys": ["Space", "Alt+↓"],
+      "action": {
+        "pt-BR": "Abre a lista de opções, conforme o sistema",
+        "en-US": "Opens the option list, depending on the platform",
+        "es-ES": "Abre la lista de opciones, según la plataforma"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza um `select` nativo, com todo o suporte de teclado do navegador.\n- `Tab`: move o foco para o select.\n- `Seta para cima`/`Seta para baixo`: trocam a opção; `Espaço` ou `Alt + Seta para baixo` abrem a lista, conforme o sistema.\n- Dentro de `MsField`, recebe `aria-describedby` e `aria-invalid` do campo. Fora dele, use `aria-label`.",
-    "en-US": "- Renders a native `select`, with all of the browser keyboard support.\n- `Tab`: moves focus to the select.\n- `Arrow Up`/`Arrow Down`: change the option; `Space` or `Alt + Arrow Down` open the list, depending on the platform.\n- Inside `MsField`, it receives `aria-describedby` and `aria-invalid` from the field. Outside of it, use `aria-label`.",
-    "es-ES": "- Renderiza un `select` nativo, con todo el soporte de teclado del navegador.\n- `Tab`: mueve el foco al select.\n- `Flecha arriba`/`Flecha abajo`: cambian la opción; `Espacio` o `Alt + Flecha abajo` abren la lista, según la plataforma.\n- Dentro de `MsField`, recibe `aria-describedby` y `aria-invalid` del campo. Fuera de él, usa `aria-label`."
-  }
+    "pt-BR": "- Renderiza um `select` nativo, com todo o suporte de teclado e leitor de tela do navegador; a seta desenhada é decorativa (`aria-hidden`).\n- Atributos extras vão para o `select`; `class` e `style` ficam no contêiner.\n- Dentro de `MsField`, recebe o id do rótulo, `aria-describedby` e `aria-invalid` do campo. Fora dele, use `aria-label`.\n- `required` aplica a restrição nativa.",
+    "en-US": "- Renders a native `select`, with all of the browser keyboard and screen-reader support; the drawn chevron is decorative (`aria-hidden`).\n- Extra attributes go to the `select`; `class` and `style` stay on the wrapper.\n- Inside `MsField`, it receives the label id, `aria-describedby` and `aria-invalid` from the field. Outside of it, use `aria-label`.\n- `required` sets the native constraint.",
+    "es-ES": "- Renderiza un `select` nativo, con todo el soporte de teclado y lector de pantalla del navegador; la flecha dibujada es decorativa (`aria-hidden`).\n- Los atributos extra van al `select`; `class` y `style` se quedan en el contenedor.\n- Dentro de `MsField`, recibe el id de la etiqueta, `aria-describedby` y `aria-invalid` del campo. Fuera de él, usa `aria-label`.\n- `required` aplica la restricción nativa."
+  },
+  "related": ["select", "field", "radio-group", "input"]
 }

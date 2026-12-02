@@ -17,13 +17,13 @@ const notifications = computed(() => [
   <MsCard
     :title="t.notificationsTitle"
     :description="t.notificationsDesc"
-    style="width: 100%; max-width: 380px"
+    class="ms-u-w-full ms-u-max-w-sm"
   >
-    <div style="display: grid; gap: 16px">
+    <div class="ms-u-grid ms-u-gap-4">
       <div class="ms-u-p-3 ms-u-rounded-md ms-u-border">
         <MsSwitch v-model="push" :label="t.pushLabel" :description="t.pushDesc" />
       </div>
-      <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 14px">
+      <ul class="ms-u-m-0 ms-u-grid" style="list-style: none; padding: 0; gap: 14px">
         <li v-for="n in notifications" :key="n.id" class="ms-u-flex ms-u-gap-3 ms-u-items-start">
           <span
             aria-hidden="true"

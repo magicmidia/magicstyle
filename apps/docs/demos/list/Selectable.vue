@@ -14,7 +14,7 @@ const options = computed(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 380px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsList selectable variant="bordered" :aria-label="t.shippingLabel">
       <MsListItem
         v-for="option in options"

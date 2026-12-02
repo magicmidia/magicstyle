@@ -6,7 +6,7 @@ const sizes = ["sm", "md", "lg"] as const;
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-justify-items-center">
     <MsPagination
       v-for="size in sizes"
       :key="size"

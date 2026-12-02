@@ -4,6 +4,33 @@
     "en-US": "Use a segmented control to switch between a few mutually exclusive options, such as view modes or time ranges. For more than five options, prefer a select.",
     "es-ES": "Usa el control segmentado para alternar entre pocas opciones mutuamente excluyentes, como modos de vista o períodos. Para más de cinco opciones, prefiere un select."
   },
+  "features": [
+    {
+      "pt-BR": "Padrão radiogroup com tabindex móvel",
+      "en-US": "Radiogroup pattern with a roving tabindex",
+      "es-ES": "Patrón radiogroup con tabindex móvil"
+    },
+    {
+      "pt-BR": "Opções com ícone e estado desabilitado individual",
+      "en-US": "Options with an icon and per-option disabled state",
+      "es-ES": "Opciones con icono y estado deshabilitado individual"
+    },
+    {
+      "pt-BR": "Cinco tamanhos, três formatos e três tons para o segmento ativo",
+      "en-US": "Five sizes, three shapes and three tones for the active segment",
+      "es-ES": "Cinco tamaños, tres formas y tres tonos para el segmento activo"
+    },
+    {
+      "pt-BR": "Input oculto com name para envio em formulários",
+      "en-US": "Hidden input with name for form submission",
+      "es-ES": "Input oculto con name para enviar en formularios"
+    },
+    {
+      "pt-BR": "Slot option para personalizar cada segmento",
+      "en-US": "option slot to customize each segment",
+      "es-ES": "Slot option para personalizar cada segmento"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
@@ -71,9 +98,52 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o segmento selecionado, ou para o primeiro habilitado",
+        "en-US": "Moves focus to the selected segment, or to the first enabled one",
+        "es-ES": "Mueve el foco al segmento seleccionado, o al primero habilitado"
+      }
+    },
+    {
+      "keys": ["→", "↓"],
+      "action": {
+        "pt-BR": "Seleciona e foca o próximo segmento habilitado, voltando ao início",
+        "en-US": "Selects and focuses the next enabled segment, wrapping around",
+        "es-ES": "Selecciona y enfoca el siguiente segmento habilitado, volviendo al inicio"
+      }
+    },
+    {
+      "keys": ["←", "↑"],
+      "action": {
+        "pt-BR": "Seleciona e foca o segmento habilitado anterior, voltando ao fim",
+        "en-US": "Selects and focuses the previous enabled segment, wrapping around",
+        "es-ES": "Selecciona y enfoca el segmento habilitado anterior, volviendo al final"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Seleciona e foca o primeiro ou o último segmento habilitado",
+        "en-US": "Selects and focuses the first or last enabled segment",
+        "es-ES": "Selecciona y enfoca el primer o el último segmento habilitado"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Seleciona o segmento focado",
+        "en-US": "Selects the focused segment",
+        "es-ES": "Selecciona el segmento enfocado"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O contêiner tem `role=\"radiogroup\"` e cada segmento é um `<button role=\"radio\">` com `aria-checked`; dê nome ao grupo com `aria-label`.\n- `Tab` entra no grupo pelo segmento selecionado (tabindex itinerante); sem valor selecionado, nenhum segmento recebe foco pelo `Tab`.\n- `→`/`↓` e `←`/`↑` selecionam o próximo ou o anterior, com retorno ao início, pulando opções desabilitadas; o foco do teclado não acompanha a seleção.\n- `Enter` e `Espaço` selecionam o segmento focado.",
-    "en-US": "- The container has `role=\"radiogroup\"` and each segment is a `<button role=\"radio\">` with `aria-checked`; name the group with `aria-label`.\n- `Tab` enters the group on the selected segment (roving tabindex); with no selected value, no segment is reachable with `Tab`.\n- `→`/`↓` and `←`/`↑` select the next or previous segment, wrapping around and skipping disabled options; keyboard focus does not follow the selection.\n- `Enter` and `Space` select the focused segment.",
-    "es-ES": "- El contenedor tiene `role=\"radiogroup\"` y cada segmento es un `<button role=\"radio\">` con `aria-checked`; nombra el grupo con `aria-label`.\n- `Tab` entra al grupo por el segmento seleccionado (tabindex itinerante); sin valor seleccionado, ningún segmento recibe foco con `Tab`.\n- `→`/`↓` y `←`/`↑` seleccionan el segmento siguiente o anterior, volviendo al inicio y saltando las opciones deshabilitadas; el foco del teclado no sigue a la selección.\n- `Enter` y `Espacio` seleccionan el segmento enfocado."
-  }
+    "pt-BR": "- O contêiner tem `role=\"radiogroup\"` e cada segmento é um `<button role=\"radio\">` com `aria-checked`; dê nome ao grupo com `aria-label`.\n- Só um segmento fica na ordem de tabulação: o selecionado ou, sem valor, o primeiro habilitado. As setas selecionam e movem o foco juntos, pulando opções desabilitadas.\n- `disabled` no controle aplica `aria-disabled` ao grupo e desabilita todos os segmentos.\n- O ícone de cada opção é decorativo (`aria-hidden`); o nome do segmento vem de `label`.",
+    "en-US": "- The container has `role=\"radiogroup\"` and each segment is a `<button role=\"radio\">` with `aria-checked`; name the group with `aria-label`.\n- Only one segment is in the tab order: the selected one or, with no value, the first enabled one. Arrow keys select and move focus together, skipping disabled options.\n- `disabled` on the control sets `aria-disabled` on the group and disables every segment.\n- Each option's icon is decorative (`aria-hidden`); the segment's name comes from `label`.",
+    "es-ES": "- El contenedor tiene `role=\"radiogroup\"` y cada segmento es un `<button role=\"radio\">` con `aria-checked`; nombra el grupo con `aria-label`.\n- Solo un segmento está en el orden de tabulación: el seleccionado o, sin valor, el primero habilitado. Las flechas seleccionan y mueven el foco a la vez, saltando las opciones deshabilitadas.\n- `disabled` en el control aplica `aria-disabled` al grupo y deshabilita todos los segmentos.\n- El icono de cada opción es decorativo (`aria-hidden`); el nombre del segmento viene de `label`."
+  },
+  "related": ["toggle-group", "radio-group", "tabs", "button-group"]
 }

@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 520px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-lg">
     <MsCollapse variant="bordered" :title="t.borderedTitle">
       <p>{{ t.borderedBody }}</p>
     </MsCollapse>

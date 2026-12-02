@@ -4,10 +4,42 @@
     "en-US": "`MsSidebarMenu` is the navigation list of a sidebar: titled groups, badges, collapsible submenus and an icon-only mode. Use it inside `MsSidebar` or any panel.",
     "es-ES": "`MsSidebarMenu` es la lista de navegación de una barra lateral: grupos con título, badges, submenús contraíbles y modo solo iconos. Úsalo dentro de `MsSidebar` o de cualquier panel."
   },
+  "features": [
+    {
+      "pt-BR": "Itens por array ou compostos com grupos e itens declarativos",
+      "en-US": "Items from an array or composed with declarative groups and items",
+      "es-ES": "Elementos desde un array o compuestos con grupos y elementos declarativos"
+    },
+    {
+      "pt-BR": "Submenus recolhíveis, com modo acordeão opcional",
+      "en-US": "Collapsible submenus, with an optional accordion mode",
+      "es-ES": "Submenús plegables, con modo acordeón opcional"
+    },
+    {
+      "pt-BR": "Itens com ícone, selo e link ou botão",
+      "en-US": "Items with icon, badge and a link or button",
+      "es-ES": "Elementos con icono, insignia y enlace o botón"
+    },
+    {
+      "pt-BR": "Item ativo por v-model com aria-current",
+      "en-US": "Active item through v-model with aria-current",
+      "es-ES": "Elemento activo mediante v-model con aria-current"
+    },
+    {
+      "pt-BR": "Oito tons, três densidades, três formas e modo só ícones",
+      "en-US": "Eight tones, three densities, three shapes and an icon-only mode",
+      "es-ES": "Ocho tonos, tres densidades, tres formas y modo solo iconos"
+    }
+  ],
+  "anatomy": "<MsSidebarMenu v-model=\"active\">\n  <MsSidebarMenuGroup title=\"Workspace\">\n    <MsSidebarMenuItem id=\"home\" label=\"Home\" icon=\"⌂\" />\n    <MsSidebarMenuItem id=\"projects\" label=\"Projects\" has-children>\n      <template #sub>\n        <MsSidebarMenuItem id=\"alpha\" label=\"Alpha\" />\n      </template>\n    </MsSidebarMenuItem>\n  </MsSidebarMenuGroup>\n</MsSidebarMenu>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Passe grupos em `items` (`title` + `items`); `v-model` guarda o `id` ativo e cada item aceita `badge`, `badgeTone` e `disabled`.",
         "en-US": "Pass groups in `items` (`title` + `items`); `v-model` holds the active `id` and each item accepts `badge`, `badgeTone` and `disabled`.",
@@ -55,7 +87,11 @@
     },
     {
       "file": "Collapsed",
-      "title": { "pt-BR": "Só ícones", "en-US": "Icon-only", "es-ES": "Solo iconos" },
+      "title": {
+        "pt-BR": "Só ícones",
+        "en-US": "Icon-only",
+        "es-ES": "Solo iconos"
+      },
       "description": {
         "pt-BR": "`collapsed` esconde rótulos, badges e submenus; mantenha um texto visualmente oculto para o leitor de tela.",
         "en-US": "`collapsed` hides labels, badges and submenus; keep a visually hidden text for screen readers.",
@@ -63,9 +99,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Passa pelos itens; submenus fechados ficam fora da ordem de tabulação",
+        "en-US": "Moves through the items; closed submenus are out of the tab order",
+        "es-ES": "Recorre los elementos; los submenús cerrados quedan fuera del orden de tabulación"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Seleciona o item ou abre e fecha o seu submenu (em links, só Enter)",
+        "en-US": "Selects the item or opens and closes its submenu (Enter only on links)",
+        "es-ES": "Selecciona el elemento o abre y cierra su submenú (en enlaces, solo Enter)"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza `<nav>` com `aria-label` vindo das mensagens da biblioteca; cada grupo tem `role=\"group\"`.\n- O item ativo recebe `aria-current=\"page\"`; itens com submenu têm `aria-expanded`.\n- `Tab`: percorre os itens (links ou botões nativos); `Enter` ou `Espaço` seleciona o item ou abre e fecha o submenu.\n- Não há navegação por setas.\n- No modo `collapsed` o rótulo fica com `display: none`; forneça um texto `ms-visually-hidden` para manter o nome acessível.",
-    "en-US": "- Renders a `<nav>` with an `aria-label` from the library messages; each group has `role=\"group\"`.\n- The active item gets `aria-current=\"page\"`; items with a submenu have `aria-expanded`.\n- `Tab`: moves through items (native links or buttons); `Enter` or `Space` selects the item or toggles its submenu.\n- There is no arrow-key navigation.\n- In `collapsed` mode the label is `display: none`; provide `ms-visually-hidden` text to keep an accessible name.",
-    "es-ES": "- Renderiza un `<nav>` con un `aria-label` de los mensajes de la biblioteca; cada grupo tiene `role=\"group\"`.\n- El ítem activo recibe `aria-current=\"page\"`; los ítems con submenú tienen `aria-expanded`.\n- `Tab`: recorre los ítems (enlaces o botones nativos); `Enter` o `Espacio` selecciona el ítem o abre y cierra su submenú.\n- No hay navegación con flechas.\n- En modo `collapsed` la etiqueta queda con `display: none`; añade un texto `ms-visually-hidden` para mantener el nombre accesible."
-  }
+    "pt-BR": "- Renderiza um `<nav>` com `aria-label` das mensagens da biblioteca; cada grupo tem `role=\"group\"`, mas o título não é ligado a ele por `aria-labelledby`.\n- Cada item é um `<a>` ou `<button>` nativo; o item ativo recebe `aria-current=\"page\"` e itens com submenu têm `aria-expanded`. Submenus fechados ficam `inert`.\n- Não há navegação por setas.\n- No modo `collapsed` o rótulo fica com `display: none`; forneça um texto `ms-visually-hidden` para manter um nome acessível. O ícone não é escondido de leitores de tela.\n- Em itens com `href`, `disabled` bloqueia o clique, mas o link continua focável e sem `aria-disabled`.",
+    "en-US": "- Renders a `<nav>` with an `aria-label` from the library messages; each group has `role=\"group\"`, but its title is not linked through `aria-labelledby`.\n- Each item is a native `<a>` or `<button>`; the active item gets `aria-current=\"page\"` and items with a submenu have `aria-expanded`. Closed submenus are `inert`.\n- There is no arrow-key navigation.\n- In `collapsed` mode the label is `display: none`; provide `ms-visually-hidden` text to keep an accessible name. The icon is not hidden from screen readers.\n- On items with `href`, `disabled` blocks the click, but the link stays focusable and has no `aria-disabled`.",
+    "es-ES": "- Renderiza un `<nav>` con un `aria-label` de los mensajes de la biblioteca; cada grupo tiene `role=\"group\"`, pero su título no se vincula con `aria-labelledby`.\n- Cada elemento es un `<a>` o `<button>` nativo; el elemento activo recibe `aria-current=\"page\"` y los elementos con submenú tienen `aria-expanded`. Los submenús cerrados son `inert`.\n- No hay navegación con flechas.\n- En modo `collapsed` la etiqueta tiene `display: none`; proporciona un texto `ms-visually-hidden` para mantener un nombre accesible. El icono no se oculta a los lectores de pantalla.\n- En elementos con `href`, `disabled` bloquea el clic, pero el enlace sigue siendo enfocable y no tiene `aria-disabled`."
+  },
+  "related": ["sidebar", "tree", "accordion", "navbar"]
 }

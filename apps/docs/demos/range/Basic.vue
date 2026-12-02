@@ -8,7 +8,7 @@ const volume = ref(65);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.volume">
       <MsRange v-model="volume" show-value />
     </MsField>

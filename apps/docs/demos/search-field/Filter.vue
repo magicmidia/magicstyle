@@ -22,10 +22,10 @@ const results = computed(() => {
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsSearchField v-model="query" :placeholder="t.peoplePlaceholder" />
-    <ul style="display: grid; gap: 8px; margin: 0; padding: 0; list-style: none">
-      <li v-for="person in results" :key="person.email" style="display: grid">
+    <ul class="ms-u-grid ms-u-gap-2 ms-u-m-0" style="padding: 0; list-style: none">
+      <li v-for="person in results" :key="person.email" class="ms-u-grid">
         <strong>{{ person.name }}</strong>
         <small>{{ person.email }}</small>
       </li>

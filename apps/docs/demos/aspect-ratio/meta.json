@@ -4,10 +4,36 @@
     "en-US": "Use `MsAspectRatio` to reserve space for images, videos and maps at a fixed ratio, avoiding layout shifts while content loads.",
     "es-ES": "Usa `MsAspectRatio` para reservar el espacio de imágenes, vídeos y mapas con una proporción fija, evitando saltos de diseño mientras carga el contenido."
   },
+  "features": [
+    {
+      "pt-BR": "Aceita um número ou uma string como 16/9 ou 4:3",
+      "en-US": "Accepts a number or a string such as 16/9 or 4:3",
+      "es-ES": "Acepta un número o una cadena como 16/9 o 4:3"
+    },
+    {
+      "pt-BR": "Usa 16/9 quando nenhuma proporção é informada",
+      "en-US": "Falls back to 16/9 when no ratio is given",
+      "es-ES": "Usa 16/9 cuando no se indica ninguna proporción"
+    },
+    {
+      "pt-BR": "A mídia filha preenche a caixa com object-fit: cover",
+      "en-US": "Child media fills the box with object-fit: cover",
+      "es-ES": "El contenido multimedia hijo llena la caja con object-fit: cover"
+    },
+    {
+      "pt-BR": "Baseado na propriedade CSS aspect-ratio, sem medições em JavaScript",
+      "en-US": "Built on the CSS aspect-ratio property, with no JavaScript measuring",
+      "es-ES": "Basado en la propiedad CSS aspect-ratio, sin mediciones en JavaScript"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "O filho direto ocupa toda a área com `object-fit: cover`; a proporção padrão é `16/9`.",
         "en-US": "The direct child fills the whole area with `object-fit: cover`; the default ratio is `16/9`.",
@@ -29,7 +55,11 @@
     },
     {
       "file": "Vertical",
-      "title": { "pt-BR": "Vertical", "en-US": "Vertical", "es-ES": "Vertical" },
+      "title": {
+        "pt-BR": "Vertical",
+        "en-US": "Vertical",
+        "es-ES": "Vertical"
+      },
       "description": {
         "pt-BR": "`9/16` serve para stories e vídeos curtos; a largura vem do contêiner.",
         "en-US": "`9/16` suits stories and short videos; the width comes from the container.",
@@ -38,12 +68,22 @@
     },
     {
       "file": "Embed",
-      "title": { "pt-BR": "Mapa incorporado", "en-US": "Embedded map", "es-ES": "Mapa incrustado" },
+      "title": {
+        "pt-BR": "Mapa incorporado",
+        "en-US": "Embedded map",
+        "es-ES": "Mapa incrustado"
+      },
       "description": {
         "pt-BR": "`ratio` também aceita um número, como `4 / 3`; um `iframe` com `title` descritivo preenche a área.",
         "en-US": "`ratio` also takes a number, such as `4 / 3`; an `iframe` with a descriptive `title` fills the area.",
         "es-ES": "`ratio` también acepta un número, como `4 / 3`; un `iframe` con un `title` descriptivo llena el área."
       }
     }
-  ]
+  ],
+  "a11y": {
+    "pt-BR": "- Renderiza um `<div>` simples, sem papel nem atributos ARIA: ele só define o tamanho do conteúdo.\n- O nome acessível vem do conteúdo: dê `alt` às imagens, `title` aos `<iframe>` e legendas aos vídeos.\n- O filho é esticado com `object-fit: cover`, o que pode cortar as bordas de imagens; não deixe informação essencial (como texto dentro da imagem) perto das bordas.\n- O excesso fica oculto (`overflow: hidden`): texto colocado direto na caixa pode ser cortado se não couber na proporção, inclusive quando a pessoa aumenta o zoom ou a fonte.",
+    "en-US": "- Renders a plain `<div>` with no role or ARIA attributes: it only sizes its content.\n- The accessible name comes from the content: give images an `alt`, `<iframe>` elements a `title` and videos captions.\n- The child is stretched with `object-fit: cover`, which can crop the edges of images; keep essential information (such as text inside the image) away from the edges.\n- Overflow is hidden: text placed directly in the box can be clipped when it doesn't fit the ratio, including when users zoom in or enlarge the font.",
+    "es-ES": "- Renderiza un `<div>` simple, sin rol ni atributos ARIA: solo dimensiona su contenido.\n- El nombre accesible viene del contenido: da `alt` a las imágenes, `title` a los `<iframe>` y subtítulos a los vídeos.\n- El hijo se estira con `object-fit: cover`, lo que puede recortar los bordes de las imágenes; no dejes información esencial (como texto dentro de la imagen) cerca de los bordes.\n- El desbordamiento queda oculto (`overflow: hidden`): el texto colocado directamente en la caja puede cortarse si no cabe en la proporción, también cuando se amplía el zoom o el tamaño de letra."
+  },
+  "related": ["card", "carousel", "lightbox"]
 }

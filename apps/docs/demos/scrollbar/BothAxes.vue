@@ -30,15 +30,12 @@ const rows = Array.from({ length: 24 }, (_, i) => ({
   <MsScrollbar
     orientation="both"
     :max-height="260"
-    class="ms-u-border ms-u-rounded-md"
-    style="width: 100%; max-width: 520px"
+    class="ms-u-border ms-u-rounded-md ms-u-w-full ms-u-max-w-lg"
     tabindex="0"
     role="region"
     :aria-label="t.metrics"
   >
-    <table
-      style="border-collapse: collapse; min-width: 720px; font-size: var(--ms-typography-size-sm)"
-    >
+    <table class="ms-u-text-sm" style="border-collapse: collapse; min-width: 720px">
       <thead>
         <tr>
           <th

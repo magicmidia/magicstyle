@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 420px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-md">
     <MsProgress :model-value="40" size="xs" :label="t.sizeXs" />
     <MsProgress :model-value="55" size="sm" :label="t.sizeSm" />
     <MsProgress :model-value="70" size="md" :label="t.sizeMd" />

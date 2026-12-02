@@ -6,10 +6,10 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 560px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-xl">
     <MsAlert size="lg" tone="success" icon-style="featured" align="start" :title="t.paymentTitle">
-      <p style="margin: 0 0 4px">{{ t.paymentLine1 }}</p>
-      <p style="margin: 0">{{ t.paymentLine2 }}</p>
+      <p class="ms-u-m-0 ms-u-mb-1">{{ t.paymentLine1 }}</p>
+      <p class="ms-u-m-0">{{ t.paymentLine2 }}</p>
     </MsAlert>
     <MsAlert size="sm" tone="info" :description="t.smallDescription" />
   </div>

@@ -10,7 +10,7 @@ const region = ref("south");
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 320px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-xs">
     <MsField :label="t.shipping" :error="shipping ? undefined : t.shippingError" required>
       <MsNativeSelect v-model="shipping" :placeholder="t.shippingPlaceholder" required>
         <option value="standard">{{ t.standard }}</option>

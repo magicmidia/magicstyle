@@ -8,7 +8,7 @@ const nps = ref(8);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-justify-items-center">
     <MsRating v-model="nps" :max="10" size="sm" :aria-label="t.recommend" />
     <MsRating :model-value="2" disabled :aria-label="t.disabled" />
   </div>

@@ -8,8 +8,8 @@ const unread = ref(8);
 </script>
 
 <template>
-  <div style="display: grid; gap: 24px">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px">
+  <div class="ms-u-grid ms-u-gap-6">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-8">
       <MsBadge :count="unread" tone="danger" pill placement="top-right">
         <MsButton variant="outline" tone="neutral">{{ t.inbox }}</MsButton>
       </MsBadge>
@@ -23,7 +23,7 @@ const unread = ref(8);
         <MsAvatar name="Marina Costa" tone="primary" />
       </MsBadge>
     </div>
-    <div style="display: flex; gap: 8px">
+    <div class="ms-u-flex ms-u-gap-2">
       <MsButton size="sm" variant="soft" @click="unread++">{{ t.receive }}</MsButton>
       <MsButton size="sm" variant="ghost" tone="neutral" @click="unread = 0">
         {{ t.markRead }}

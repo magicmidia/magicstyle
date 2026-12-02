@@ -4,10 +4,36 @@
     "en-US": "`MsContainer` centers content and caps its maximum width at one of the theme breakpoints, with side padding that grows with the screen.",
     "es-ES": "`MsContainer` centra el contenido y limita el ancho máximo a uno de los breakpoints del tema, con padding lateral que crece con la pantalla."
   },
+  "features": [
+    {
+      "pt-BR": "Larguras máximas sm, md, lg, xl e 2xl ligadas aos breakpoints, além de fluid",
+      "en-US": "sm, md, lg, xl and 2xl max widths tied to the breakpoints, plus fluid",
+      "es-ES": "Anchos máximos sm, md, lg, xl y 2xl ligados a los breakpoints, además de fluid"
+    },
+    {
+      "pt-BR": "Centralizado na horizontal com margens automáticas",
+      "en-US": "Centered horizontally with automatic margins",
+      "es-ES": "Centrado en horizontal con márgenes automáticos"
+    },
+    {
+      "pt-BR": "Padding horizontal responsivo que aumenta em telas mais largas",
+      "en-US": "Responsive horizontal padding that grows on wider screens",
+      "es-ES": "Padding horizontal adaptable que aumenta en pantallas más anchas"
+    },
+    {
+      "pt-BR": "Elemento raiz configurável com as, como main ou section",
+      "en-US": "Configurable root element with as, such as main or section",
+      "es-ES": "Elemento raíz configurable con as, como main o section"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Uma faixa de largura total com o texto contido em `max-width=\"sm\"`, como numa seção de landing page.",
         "en-US": "A full-width band with text constrained to `max-width=\"sm\"`, as in a landing page section.",
@@ -40,5 +66,11 @@
         "es-ES": "`:padded=\"false\"` quita el padding lateral y `as` cambia el elemento renderizado (aquí, `section`)."
       }
     }
-  ]
+  ],
+  "a11y": {
+    "pt-BR": "- Renderiza um `<div>` sem papel nem atributos ARIA; ele só limita a largura e adiciona padding.\n- Use `as` para escolher o elemento semântico certo (`main`, `section`, `article`…) e não criar um `<div>` a mais sem significado; um `<section>` só vira landmark se tiver nome acessível (`aria-label` ou `aria-labelledby`).\n- O padding lateral mantém o texto afastado das bordas da tela em telas pequenas; evite `:padded=\"false\"` em áreas de texto corrido.",
+    "en-US": "- Renders a `<div>` with no role or ARIA attributes; it only limits the width and adds padding.\n- Use `as` to pick the right semantic element (`main`, `section`, `article`…) instead of adding a meaningless extra `<div>`; a `<section>` only becomes a landmark when it has an accessible name (`aria-label` or `aria-labelledby`).\n- The side padding keeps text away from the screen edges on small screens; avoid `:padded=\"false\"` around running text.",
+    "es-ES": "- Renderiza un `<div>` sin rol ni atributos ARIA; solo limita el ancho y añade padding.\n- Usa `as` para elegir el elemento semántico adecuado (`main`, `section`, `article`…) en lugar de añadir un `<div>` sin significado; un `<section>` solo se convierte en landmark si tiene nombre accesible (`aria-label` o `aria-labelledby`).\n- El padding lateral mantiene el texto alejado de los bordes de la pantalla en pantallas pequeñas; evita `:padded=\"false\"` alrededor de texto corrido."
+  },
+  "related": ["page", "grid", "app-shell"]
 }

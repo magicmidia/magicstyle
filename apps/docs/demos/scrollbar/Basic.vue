@@ -22,10 +22,7 @@ const releases = computed(() =>
     <div class="ms-u-p-3">
       <div class="ms-u-font-semibold ms-u-mb-2">{{ t.tags }}</div>
       <template v-for="(tag, index) in releases" :key="tag">
-        <div
-          class="ms-u-font-mono"
-          style="font-size: var(--ms-typography-size-sm); padding-block: 6px"
-        >
+        <div class="ms-u-font-mono ms-u-text-sm" style="padding-block: 6px">
           {{ tag }}
         </div>
         <MsSeparator v-if="index < releases.length - 1" />

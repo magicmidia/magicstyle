@@ -4,10 +4,42 @@
     "en-US": "Full-width strip for product or system announcements, such as releases, maintenance and account issues. For messages tied to a section of the page, prefer `MsAlert`.",
     "es-ES": "Franja de ancho completo para comunicados del producto o del sistema, como novedades, mantenimientos y pendientes de la cuenta. Para mensajes ligados a una sección de la página, prefiere `MsAlert`."
   },
+  "features": [
+    {
+      "pt-BR": "Faixa de largura total, em linha ou fixa no topo ou na base",
+      "en-US": "Full-width strip, inline or sticky at the top or bottom",
+      "es-ES": "Franja de ancho completo, en línea o fija arriba o abajo"
+    },
+    {
+      "pt-BR": "Oito tons com ícone padrão e variantes soft, solid e outline",
+      "en-US": "Eight tones with a default icon and soft, solid and outline variants",
+      "es-ES": "Ocho tonos con icono por defecto y variantes soft, solid y outline"
+    },
+    {
+      "pt-BR": "Título opcional que também nomeia a região",
+      "en-US": "Optional title that also names the region",
+      "es-ES": "Título opcional que también nombra la región"
+    },
+    {
+      "pt-BR": "Botão de ação com o evento action, ou slot de ações próprio",
+      "en-US": "Action button with an action event, or a custom actions slot",
+      "es-ES": "Botón de acción con el evento action, o slot de acciones propio"
+    },
+    {
+      "pt-BR": "Botão de fechar opcional que esconde o banner e emite dismiss",
+      "en-US": "Optional close button that hides the banner and emits dismiss",
+      "es-ES": "Botón de cerrar opcional que oculta el banner y emite dismiss"
+    }
+  ],
+  "anatomy": "<MsBanner title=\"…\" dismissible>\n  <template #icon />\n  <template #title />\n  <!-- default slot: message -->\n  <template #actions />\n</MsBanner>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`title` aparece em negrito antes do texto e `action-label` cria um botão que emite `action`.",
         "en-US": "`title` is shown in bold before the text and `action-label` adds a button that emits `action`.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "O tom padrão é `info`; `neutral`, `success`, `warning` e `danger` têm ícones próprios.",
         "en-US": "The default tone is `info`; `neutral`, `success`, `warning` and `danger` have their own icons.",
@@ -25,7 +61,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`variant` alterna entre `soft` (padrão), `outline` e `solid`.",
         "en-US": "`variant` switches between `soft` (default), `outline` and `solid`.",
@@ -47,8 +87,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- Renderiza `role=\"region\"` sem nome acessível; o conteúdo não é anunciado automaticamente. Para avisos urgentes, use `MsAlert` ou um toast.\n- O botão de ação e o de fechar são `<button>` nativos, alcançáveis com `Tab` e acionados com `Enter` / `Espaço`; o de fechar tem rótulo acessível traduzido.\n- O ícone é decorativo (`aria-hidden`).",
-    "en-US": "- Renders `role=\"region\"` without an accessible name; the content is not announced automatically. For urgent notices, use `MsAlert` or a toast.\n- The action and close buttons are native `<button>` elements, reachable with `Tab` and activated with `Enter` / `Space`; the close button has a translated accessible label.\n- The icon is decorative (`aria-hidden`).",
-    "es-ES": "- Renderiza `role=\"region\"` sin nombre accesible; el contenido no se anuncia automáticamente. Para avisos urgentes, usa `MsAlert` o un toast.\n- Los botones de acción y de cerrar son `<button>` nativos, accesibles con `Tab` y activables con `Enter` / `Espacio`; el de cerrar tiene una etiqueta accesible traducida.\n- El icono es decorativo (`aria-hidden`)."
-  }
+    "pt-BR": "- Renderiza um marco `role=\"region\"` nomeado pelo título (`aria-labelledby`) ou, sem título, por um rótulo traduzido; um `aria-label` ou `aria-labelledby` seu tem prioridade.\n- O conteúdo não é anunciado automaticamente. Para avisos urgentes, use `MsAlert` ou um toast.\n- Os botões de ação e de fechar são `<button>` nativos; o de fechar tem rótulo acessível traduzido. Ao fechar, o banner sai do DOM sem mover o foco.\n- O ícone é decorativo (`aria-hidden`).",
+    "en-US": "- Renders a `role=\"region\"` landmark named by its title (`aria-labelledby`) or, without a title, by a translated label; your own `aria-label` or `aria-labelledby` takes precedence.\n- The content is not announced automatically. For urgent notices, use `MsAlert` or a toast.\n- The action and close buttons are native `<button>` elements; the close button has a translated accessible label. On close, the banner leaves the DOM without moving focus.\n- The icon is decorative (`aria-hidden`).",
+    "es-ES": "- Renderiza un punto de referencia `role=\"region\"` nombrado por su título (`aria-labelledby`) o, sin título, por una etiqueta traducida; tu propio `aria-label` o `aria-labelledby` tiene prioridad.\n- El contenido no se anuncia automáticamente. Para avisos urgentes, usa `MsAlert` o un toast.\n- Los botones de acción y de cerrar son `<button>` nativos; el de cerrar tiene una etiqueta accesible traducida. Al cerrar, el banner sale del DOM sin mover el foco.\n- El icono es decorativo (`aria-hidden`)."
+  },
+  "related": ["alert", "toast", "navbar"]
 }

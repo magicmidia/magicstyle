@@ -4,10 +4,41 @@
     "en-US": "Use the emoji picker for statuses, reactions and message fields. The built-in catalog has search and category filtering.",
     "es-ES": "Usa el selector de emoji en estados, reacciones y campos de mensaje. El catálogo integrado tiene búsqueda y filtro por categoría."
   },
+  "features": [
+    {
+      "pt-BR": "Catálogo embutido de emojis com busca por nome",
+      "en-US": "Built-in emoji catalog with search by name",
+      "es-ES": "Catálogo de emojis integrado con búsqueda por nombre"
+    },
+    {
+      "pt-BR": "Filtros por categoria, como rostos, comida e viagem",
+      "en-US": "Category filters such as smileys, food and travel",
+      "es-ES": "Filtros por categoría, como caras, comida y viajes"
+    },
+    {
+      "pt-BR": "O gatilho mostra o emoji escolhido ou um marcador",
+      "en-US": "Trigger shows the chosen emoji or a placeholder",
+      "es-ES": "El disparador muestra el emoji elegido o un marcador"
+    },
+    {
+      "pt-BR": "Evento select com o item completo, além do v-model",
+      "en-US": "Emits select with the full item, besides v-model",
+      "es-ES": "Emite select con el elemento completo, además de v-model"
+    },
+    {
+      "pt-BR": "Fecha com Esc ou clique fora e devolve o foco ao gatilho",
+      "en-US": "Closes on Esc or outside click and returns focus to the trigger",
+      "es-ES": "Se cierra con Esc o clic fuera y devuelve el foco al disparador"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "O `v-model` guarda o emoji escolhido, que aparece no próprio botão de abertura.",
         "en-US": "`v-model` stores the chosen emoji, which shows on the trigger button itself.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Reactions",
-      "title": { "pt-BR": "Reações", "en-US": "Reactions", "es-ES": "Reacciones" },
+      "title": {
+        "pt-BR": "Reações",
+        "en-US": "Reactions",
+        "es-ES": "Reacciones"
+      },
       "description": {
         "pt-BR": "Combine com `MsButton` para montar a barra de reações de uma publicação.",
         "en-US": "Combine it with `MsButton` to build the reaction bar of a post.",
@@ -38,7 +73,11 @@
     },
     {
       "file": "Disabled",
-      "title": { "pt-BR": "Desabilitado", "en-US": "Disabled", "es-ES": "Deshabilitado" },
+      "title": {
+        "pt-BR": "Desabilitado",
+        "en-US": "Disabled",
+        "es-ES": "Deshabilitado"
+      },
       "description": {
         "pt-BR": "`disabled` impede que o seletor seja aberto.",
         "en-US": "`disabled` prevents the picker from opening.",
@@ -46,9 +85,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "No gatilho, abre ou fecha o painel; em um emoji, escolhe-o e fecha o painel",
+        "en-US": "On the trigger, opens or closes the panel; on an emoji, chooses it and closes the panel",
+        "es-ES": "En el disparador, abre o cierra el panel; en un emoji, lo elige y cierra el panel"
+      }
+    },
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Passa pelo campo de busca, pelos filtros de categoria e por cada emoji",
+        "en-US": "Moves through the search field, the category filters and each emoji",
+        "es-ES": "Recorre el campo de búsqueda, los filtros de categoría y cada emoji"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o painel e devolve o foco ao gatilho",
+        "en-US": "Closes the panel and returns focus to the trigger",
+        "es-ES": "Cierra el panel y devuelve el foco al disparador"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O botão de abertura é um `<button>` nativo cujo nome acessível é o próprio emoji; ele não expõe `aria-expanded` nem `aria-haspopup`.\n- No painel, `Tab` percorre o campo de busca, os filtros de categoria e cada emoji; `Enter`/`Espaço` escolhem.\n- O campo de busca só tem `placeholder` como rótulo, e os filtros e emojis usam `title`, com nomes em português.\n- O painel não fecha com `Esc` nem ao clicar fora; ele fecha ao escolher um emoji ou ao clicar de novo no botão.",
-    "en-US": "- The trigger is a native `<button>` whose accessible name is the emoji itself; it exposes neither `aria-expanded` nor `aria-haspopup`.\n- In the panel, `Tab` moves through the search field, the category filters and each emoji; `Enter`/`Space` choose.\n- The search field is labeled only by its `placeholder`, and filters and emojis use `title`, with names in Portuguese.\n- The panel doesn't close on `Esc` or on outside click; it closes when an emoji is chosen or the trigger is clicked again.",
-    "es-ES": "- El botón de apertura es un `<button>` nativo cuyo nombre accesible es el propio emoji; no expone `aria-expanded` ni `aria-haspopup`.\n- En el panel, `Tab` recorre el campo de búsqueda, los filtros de categoría y cada emoji; `Enter`/`Espacio` eligen.\n- El campo de búsqueda solo tiene `placeholder` como etiqueta, y los filtros y emojis usan `title`, con nombres en portugués.\n- El panel no se cierra con `Esc` ni al hacer clic fuera; se cierra al elegir un emoji o al volver a hacer clic en el botón."
-  }
+    "pt-BR": "- O gatilho é um `<button>` nativo com `aria-haspopup=\"dialog\"`, `aria-expanded` e `aria-controls`; seu nome acessível é o próprio emoji (ou o marcador), então dê contexto com um rótulo visível ou `aria-label`.\n- O painel é um `role=\"dialog\"` não modal nomeado pelas mensagens da biblioteca; ao abrir, o foco vai para o campo de busca, que tem `aria-label` próprio.\n- Os filtros de categoria têm `aria-label` traduzido e `aria-pressed`; cada emoji tem `aria-label` com o nome do catálogo (em inglês).\n- Escolher um emoji, `Esc` ou clicar fora fecham o painel e devolvem o foco ao gatilho.",
+    "en-US": "- The trigger is a native `<button>` with `aria-haspopup=\"dialog\"`, `aria-expanded` and `aria-controls`; its accessible name is the emoji itself (or the placeholder), so give context with a visible label or `aria-label`.\n- The panel is a non-modal `role=\"dialog\"` named from the library messages; on open, focus moves to the search field, which has its own `aria-label`.\n- Category filters have a translated `aria-label` and `aria-pressed`; each emoji has an `aria-label` with its catalog name (in English).\n- Choosing an emoji, `Esc` or an outside click close the panel and return focus to the trigger.",
+    "es-ES": "- El disparador es un `<button>` nativo con `aria-haspopup=\"dialog\"`, `aria-expanded` y `aria-controls`; su nombre accesible es el propio emoji (o el marcador), así que da contexto con una etiqueta visible o `aria-label`.\n- El panel es un `role=\"dialog\"` no modal con nombre de los mensajes de la biblioteca; al abrir, el foco pasa al campo de búsqueda, que tiene su propio `aria-label`.\n- Los filtros de categoría tienen `aria-label` traducido y `aria-pressed`; cada emoji tiene un `aria-label` con su nombre del catálogo (en inglés).\n- Elegir un emoji, `Esc` o un clic fuera cierran el panel y devuelven el foco al disparador."
+  },
+  "related": ["icon-picker", "popover", "textarea", "chat-bubble"]
 }

@@ -21,6 +21,7 @@ export interface MsListProps {
    * `aria-selected` (from `active`), arrow-key navigation and Enter/Space activation.
    * Without it the list is a plain `role="list"` and `active` maps to `aria-current`.
    * @default false
+   * @since 0.2.0
    */
   selectable?: boolean;
 }

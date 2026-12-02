@@ -4,10 +4,41 @@
     "en-US": "Drag-and-drop area for files, with browsing, type and size validation and a list of accepted files.",
     "es-ES": "Área para arrastrar y soltar archivos, con selección desde el explorador, validación de tipo y tamaño y lista de archivos aceptados."
   },
+  "features": [
+    {
+      "pt-BR": "Arrastar e soltar ou escolher pelo explorador de arquivos",
+      "en-US": "Drag and drop or pick from the file browser",
+      "es-ES": "Arrastrar y soltar o elegir desde el explorador de archivos"
+    },
+    {
+      "pt-BR": "Validação por accept e max-size, também para arquivos soltos",
+      "en-US": "Validation by accept and max-size, also for dropped files",
+      "es-ES": "Validación por accept y max-size, también para archivos soltados"
+    },
+    {
+      "pt-BR": "Evento files-rejected com o motivo: type, size ou multiple",
+      "en-US": "files-rejected event with the reason: type, size or multiple",
+      "es-ES": "Evento files-rejected con el motivo: type, size o multiple"
+    },
+    {
+      "pt-BR": "Lista dos arquivos aceitos com tamanho e botão de remover",
+      "en-US": "List of accepted files with their size and a remove button",
+      "es-ES": "Lista de archivos aceptados con su tamaño y un botón de quitar"
+    },
+    {
+      "pt-BR": "Slots title e subtitle para o texto da área",
+      "en-US": "title and subtitle slots for the area text",
+      "es-ES": "Slots title y subtitle para el texto del área"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`@files-dropped` entrega os arquivos aceitos; o componente mantém a própria lista com botão de remover.",
         "en-US": "`@files-dropped` delivers the accepted files; the component keeps its own list with a remove button.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Validation",
-      "title": { "pt-BR": "Validação", "en-US": "Validation", "es-ES": "Validación" },
+      "title": {
+        "pt-BR": "Validação",
+        "en-US": "Validation",
+        "es-ES": "Validación"
+      },
       "description": {
         "pt-BR": "`accept` e `max-size` (em bytes) filtram os arquivos; `@files-rejected` informa o arquivo e o motivo (`type`, `size` ou `multiple`).",
         "en-US": "`accept` and `max-size` (in bytes) filter files; `@files-rejected` reports each file and the reason (`type`, `size` or `multiple`).",
@@ -38,7 +73,11 @@
     },
     {
       "file": "Disabled",
-      "title": { "pt-BR": "Desabilitado", "en-US": "Disabled", "es-ES": "Deshabilitado" },
+      "title": {
+        "pt-BR": "Desabilitado",
+        "en-US": "Disabled",
+        "es-ES": "Deshabilitado"
+      },
       "description": {
         "pt-BR": "`disabled` ignora cliques e arquivos soltos na área.",
         "en-US": "`disabled` ignores clicks and files dropped on the area.",
@@ -46,9 +85,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Foca o seletor de arquivos e, depois, os botões de remover",
+        "en-US": "Focuses the file picker and then the remove buttons",
+        "es-ES": "Enfoca el selector de archivos y luego los botones de quitar"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Abre o explorador de arquivos do sistema ou remove o arquivo do botão focado",
+        "en-US": "Opens the system file browser, or removes the file of the focused button",
+        "es-ES": "Abre el explorador de archivos del sistema o quita el archivo del botón enfocado"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Contém um `input type=\"file\"` nativo visualmente oculto, mas focável, com `aria-label` localizado; o foco aparece como anel na área inteira.\n- `Tab`: foca o seletor de arquivos.\n- `Enter`/`Espaço`: abrem o explorador de arquivos do sistema.\n- Cada arquivo da lista tem um botão de remover com `aria-label` que inclui o nome do arquivo.\n- Arrastar e soltar é só um atalho: todo o fluxo funciona pelo teclado.",
-    "en-US": "- Contains a visually hidden but focusable native `input type=\"file\"` with a localized `aria-label`; focus shows as a ring around the whole area.\n- `Tab`: focuses the file picker.\n- `Enter`/`Space`: open the system file browser.\n- Each file in the list has a remove button whose `aria-label` includes the file name.\n- Drag and drop is only a shortcut: the whole flow works with the keyboard.",
-    "es-ES": "- Contiene un `input type=\"file\"` nativo oculto visualmente pero enfocable, con `aria-label` localizado; el foco se muestra como un anillo en toda el área.\n- `Tab`: enfoca el selector de archivos.\n- `Enter`/`Espacio`: abren el explorador de archivos del sistema.\n- Cada archivo de la lista tiene un botón de quitar cuyo `aria-label` incluye el nombre del archivo.\n- Arrastrar y soltar es solo un atajo: todo el flujo funciona con el teclado."
-  }
+    "pt-BR": "- Contém um `input type=\"file\"` nativo visualmente oculto, mas focável, com `aria-label` localizado; o foco aparece como anel na área inteira.\n- Cada arquivo da lista tem um botão de remover com `aria-label` que inclui o nome do arquivo.\n- Arrastar e soltar é só um atalho: todo o fluxo funciona pelo teclado.\n- O ícone é decorativo (`aria-hidden`). Rejeições não são anunciadas: trate `files-rejected` e mostre a mensagem, por exemplo em um `MsAlert`.",
+    "en-US": "- Contains a visually hidden but focusable native `input type=\"file\"` with a localized `aria-label`; focus shows as a ring around the whole area.\n- Each file in the list has a remove button whose `aria-label` includes the file name.\n- Drag and drop is only a shortcut: the whole flow works with the keyboard.\n- The icon is decorative (`aria-hidden`). Rejections are not announced: handle `files-rejected` and show a message, for example in an `MsAlert`.",
+    "es-ES": "- Contiene un `input type=\"file\"` nativo oculto visualmente pero enfocable, con `aria-label` localizado; el foco se muestra como un anillo en toda el área.\n- Cada archivo de la lista tiene un botón de quitar cuyo `aria-label` incluye el nombre del archivo.\n- Arrastrar y soltar es solo un atajo: todo el flujo funciona con el teclado.\n- El icono es decorativo (`aria-hidden`). Los rechazos no se anuncian: gestiona `files-rejected` y muestra un mensaje, por ejemplo en un `MsAlert`."
+  },
+  "related": ["file-input", "progress", "alert"]
 }

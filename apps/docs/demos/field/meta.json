@@ -4,10 +4,41 @@
     "en-US": "`MsField` wraps any form control and wires the label, helper text and error message through `for`, `aria-describedby` and `aria-invalid`, with no manual ids.",
     "es-ES": "`MsField` envuelve cualquier control de formulario y conecta la etiqueta, el texto de ayuda y el mensaje de error mediante `for`, `aria-describedby` y `aria-invalid`, sin ids manuales."
   },
+  "features": [
+    {
+      "pt-BR": "Liga rótulo, descrição e erro ao controle sem ids manuais",
+      "en-US": "Wires label, description and error to the control with no manual ids",
+      "es-ES": "Conecta etiqueta, descripción y error al control sin ids manuales"
+    },
+    {
+      "pt-BR": "Erro marca o controle com aria-invalid e é anunciado com aria-live",
+      "en-US": "Errors mark the control with aria-invalid and are announced with aria-live",
+      "es-ES": "El error marca el control con aria-invalid y se anuncia con aria-live"
+    },
+    {
+      "pt-BR": "Indicadores de obrigatório e opcional no rótulo",
+      "en-US": "Required and optional indicators on the label",
+      "es-ES": "Indicadores de obligatorio y opcional en la etiqueta"
+    },
+    {
+      "pt-BR": "Layout vertical ou horizontal",
+      "en-US": "Vertical or horizontal layout",
+      "es-ES": "Diseño vertical u horizontal"
+    },
+    {
+      "pt-BR": "Três tamanhos de texto: sm, md e lg",
+      "en-US": "Three text sizes: sm, md and lg",
+      "es-ES": "Tres tamaños de texto: sm, md y lg"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`label` e `description` ficam ligados ao controle filho automaticamente.",
         "en-US": "`label` and `description` are linked to the child control automatically.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Horizontal",
-      "title": { "pt-BR": "Horizontal", "en-US": "Horizontal", "es-ES": "Horizontal" },
+      "title": {
+        "pt-BR": "Horizontal",
+        "en-US": "Horizontal",
+        "es-ES": "Horizontal"
+      },
       "description": {
         "pt-BR": "`orientation=\"horizontal\"` coloca o rótulo ao lado do controle, útil em telas de configurações.",
         "en-US": "`orientation=\"horizontal\"` places the label beside the control, handy for settings screens.",
@@ -38,7 +73,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "Combine o `size` do campo com o do controle: `sm`, `md` ou `lg`.",
         "en-US": "Match the field `size` with the control size: `sm`, `md` or `lg`.",
@@ -60,8 +99,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- O rótulo é um `label` nativo com `for` apontando para o primeiro controle do campo.\n- `description` e `error` entram no `aria-describedby` do controle; com `error`, o controle recebe `aria-invalid=\"true\"`.\n- A mensagem de erro usa `aria-live=\"polite\"` para ser anunciada quando aparece.\n- Controles de grupo (radio, PIN) recebem `aria-labelledby` com o id do rótulo.",
-    "en-US": "- The label is a native `label` whose `for` points to the first control in the field.\n- `description` and `error` are added to the control's `aria-describedby`; with `error`, the control gets `aria-invalid=\"true\"`.\n- The error message uses `aria-live=\"polite\"` so it is announced when it appears.\n- Group controls (radio, PIN) get `aria-labelledby` with the label id.",
-    "es-ES": "- La etiqueta es un `label` nativo cuyo `for` apunta al primer control del campo.\n- `description` y `error` se añaden al `aria-describedby` del control; con `error`, el control recibe `aria-invalid=\"true\"`.\n- El mensaje de error usa `aria-live=\"polite\"` para anunciarse cuando aparece.\n- Los controles de grupo (radio, PIN) reciben `aria-labelledby` con el id de la etiqueta."
-  }
+    "pt-BR": "- O rótulo é um `label` nativo com `for` apontando para o primeiro controle do campo; os demais controles recebem ids próprios.\n- `description` e `error` entram no `aria-describedby` do controle; com `error`, o controle recebe `aria-invalid=\"true\"`.\n- A mensagem de erro usa `aria-live=\"polite\"` para ser anunciada quando aparece.\n- Controles de grupo (radio, PIN) recebem `aria-labelledby` com o id do rótulo.\n- `required` só mostra o indicador visual: marque também o controle com `required`.",
+    "en-US": "- The label is a native `label` whose `for` points to the first control in the field; any other controls get their own ids.\n- `description` and `error` are added to the control's `aria-describedby`; with `error`, the control gets `aria-invalid=\"true\"`.\n- The error message uses `aria-live=\"polite\"` so it is announced when it appears.\n- Group controls (radio, PIN) get `aria-labelledby` with the label id.\n- `required` only shows the visual indicator: also mark the control itself as `required`.",
+    "es-ES": "- La etiqueta es un `label` nativo cuyo `for` apunta al primer control del campo; los demás controles reciben ids propios.\n- `description` y `error` se añaden al `aria-describedby` del control; con `error`, el control recibe `aria-invalid=\"true\"`.\n- El mensaje de error usa `aria-live=\"polite\"` para anunciarse cuando aparece.\n- Los controles de grupo (radio, PIN) reciben `aria-labelledby` con el id de la etiqueta.\n- `required` solo muestra el indicador visual: marca también el control con `required`."
+  },
+  "related": ["input", "label", "textarea", "form-wizard"]
 }

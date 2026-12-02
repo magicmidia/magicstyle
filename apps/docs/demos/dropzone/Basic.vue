@@ -8,7 +8,7 @@ const files = ref<File[]>([]);
 </script>
 
 <template>
-  <div style="display: grid; gap: 8px; width: 100%; max-width: 480px">
+  <div class="ms-u-grid ms-u-gap-2 ms-u-w-full ms-u-max-w-md">
     <MsDropzone @files-dropped="files = [...files, ...$event]" />
     <small v-if="files.length">{{ t.selectedCount }} {{ files.length }}</small>
   </div>

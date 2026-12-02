@@ -7,14 +7,14 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    class="ms-u-border ms-u-rounded-lg"
-    style="width: 100%; max-width: 760px; height: 340px; overflow: hidden"
+    class="ms-u-border ms-u-rounded-lg ms-u-w-full"
+    style="max-width: 760px; height: 340px; overflow: hidden"
   >
     <MsSplitPane :split="25" :min="15" :max="40">
       <template #first>
         <ul
-          class="ms-u-p-3 ms-u-m-0 ms-u-font-mono ms-u-bg-sunken ms-u-h-full"
-          style="list-style: none; display: grid; gap: 4px; align-content: start"
+          class="ms-u-p-3 ms-u-m-0 ms-u-font-mono ms-u-bg-sunken ms-u-h-full ms-u-grid ms-u-gap-1"
+          style="list-style: none; align-content: start"
         >
           <li>{{ t.folderSrc }}</li>
           <li style="padding-inline-start: 12px">{{ t.fileMain }}</li>

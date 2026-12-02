@@ -9,7 +9,7 @@ const status = ref("🎯");
 </script>
 
 <template>
-  <div style="display: flex; align-items: center; gap: 12px">
+  <div class="ms-u-flex ms-u-items-center ms-u-gap-3">
     <MsEmojiPicker v-model="status" />
     <span>{{ t.statusHint }}</span>
   </div>

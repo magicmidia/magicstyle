@@ -6,7 +6,7 @@ const wide = ref(8);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-justify-items-center">
     <MsPagination
       v-model:current-page="compact"
       :total="400"
