@@ -9,19 +9,12 @@ const t = useDemoStrings(strings);
   <ul
     aria-busy="true"
     :aria-label="t.loadingContacts"
-    style="
-      display: grid;
-      gap: 16px;
-      width: 100%;
-      max-width: 400px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm ms-u-m-0"
+    style="padding: 0; list-style: none"
   >
-    <li v-for="row in 4" :key="row" style="display: flex; align-items: center; gap: 12px">
+    <li v-for="row in 4" :key="row" class="ms-u-flex ms-u-items-center ms-u-gap-3">
       <MsSkeleton variant="avatar" />
-      <div style="flex: 1">
+      <div class="ms-u-flex-1">
         <MsSkeleton width="45%" height="14px" />
         <MsSkeleton width="75%" height="12px" tone="subtle" />
       </div>

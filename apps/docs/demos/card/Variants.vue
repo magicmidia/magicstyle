@@ -9,13 +9,8 @@ const variants = ["raised", "outline", "flat", "sunken", "glass"] as const;
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 16px;
-      width: 100%;
-      max-width: 820px;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); max-width: 820px"
   >
     <MsCard
       v-for="variant in variants"

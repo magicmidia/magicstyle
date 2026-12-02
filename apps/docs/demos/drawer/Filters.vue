@@ -28,7 +28,7 @@ function reset() {
     :title="t.filters"
     :description="t.filtersDescription"
   >
-    <div style="display: grid; gap: 16px">
+    <div class="ms-u-grid ms-u-gap-4">
       <MsField :label="t.status">
         <MsNativeSelect v-model="filters.status" :options="statusOptions" />
       </MsField>

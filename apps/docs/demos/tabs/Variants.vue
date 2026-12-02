@@ -8,7 +8,7 @@ const variants = ["pill", "line", "enclosed", "solid"] as const;
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; width: 100%; max-width: 460px">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-w-full ms-u-max-w-md">
     <MsTabs v-for="variant in variants" :key="variant" default-value="week" :variant="variant">
       <MsTabList :aria-label="t.period">
         <MsTab value="day">{{ t.day }}</MsTab>

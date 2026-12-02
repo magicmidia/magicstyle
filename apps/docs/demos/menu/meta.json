@@ -4,10 +4,41 @@
     "en-US": "List of actions following the WAI-ARIA menu pattern. `MsMenu` renders only the panel: pair it with a button and the `ms-dropdown` class to position it. For the common case, `MsDropdownButton` already does this composition.",
     "es-ES": "Lista de acciones con el patrón de menú de WAI-ARIA. `MsMenu` solo renderiza el panel: combínalo con un botón y la clase `ms-dropdown` para posicionarlo. Para el caso común, `MsDropdownButton` ya hace esa composición."
   },
+  "features": [
+    {
+      "pt-BR": "Modelo de teclado do padrão de menu WAI-ARIA, com busca por letra",
+      "en-US": "WAI-ARIA menu keyboard model with type-ahead",
+      "es-ES": "Modelo de teclado del patrón de menú WAI-ARIA, con búsqueda por letra"
+    },
+    {
+      "pt-BR": "Itens com prefixo, sufixo, divisores e estado desabilitado",
+      "en-US": "Items with prefix, suffix, dividers and disabled state",
+      "es-ES": "Elementos con prefijo, sufijo, divisores y estado deshabilitado"
+    },
+    {
+      "pt-BR": "Tons neutro, perigo e sucesso por item",
+      "en-US": "Neutral, danger and success tones per item",
+      "es-ES": "Tonos neutro, peligro y éxito por elemento"
+    },
+    {
+      "pt-BR": "Foco inicial no primeiro ou no último item habilitado",
+      "en-US": "Initial focus on the first or last enabled item",
+      "es-ES": "Foco inicial en el primer o el último elemento habilitado"
+    },
+    {
+      "pt-BR": "Evento dismiss com o motivo: escape, outside, tab ou select",
+      "en-US": "Dismiss event with the reason: escape, outside, tab or select",
+      "es-ES": "Evento dismiss con el motivo: escape, outside, tab o select"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Menu de conta", "en-US": "Account menu", "es-ES": "Menú de cuenta" },
+      "title": {
+        "pt-BR": "Menu de conta",
+        "en-US": "Account menu",
+        "es-ES": "Menú de cuenta"
+      },
       "description": {
         "pt-BR": "Renderize o menu com `v-if` e passe o wrapper em `anchor` para que o clique no gatilho não conte como clique fora.",
         "en-US": "Render the menu with `v-if` and pass the wrapper as `anchor` so clicking the trigger does not count as an outside click.",
@@ -42,7 +73,11 @@
     },
     {
       "file": "AlignEnd",
-      "title": { "pt-BR": "Ações de linha", "en-US": "Row actions", "es-ES": "Acciones de fila" },
+      "title": {
+        "pt-BR": "Ações de linha",
+        "en-US": "Row actions",
+        "es-ES": "Acciones de fila"
+      },
       "description": {
         "pt-BR": "A classe `ms-menu--right` alinha o painel à borda direita do gatilho.",
         "en-US": "The `ms-menu--right` class aligns the panel to the right edge of the trigger.",
@@ -50,9 +85,60 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["↓", "↑"],
+      "action": {
+        "pt-BR": "Move o foco para o próximo ou o anterior item habilitado, voltando ao início",
+        "en-US": "Moves focus to the next or previous enabled item, wrapping around",
+        "es-ES": "Mueve el foco al siguiente o al anterior elemento habilitado, volviendo al inicio"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Move o foco para o primeiro ou o último item habilitado",
+        "en-US": "Moves focus to the first or last enabled item",
+        "es-ES": "Mueve el foco al primer o al último elemento habilitado"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Seleciona o item focado",
+        "en-US": "Selects the focused item",
+        "es-ES": "Selecciona el elemento enfocado"
+      }
+    },
+    {
+      "keys": ["A–Z"],
+      "action": {
+        "pt-BR": "Pula para o próximo item que começa com a letra digitada",
+        "en-US": "Jumps to the next item starting with the typed character",
+        "es-ES": "Salta al siguiente elemento que empieza por el carácter escrito"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o menu e devolve o foco ao gatilho",
+        "en-US": "Closes the menu and returns focus to the trigger",
+        "es-ES": "Cierra el menú y devuelve el foco al disparador"
+      }
+    },
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Fecha o menu e deixa o foco seguir",
+        "en-US": "Closes the menu and lets focus move on",
+        "es-ES": "Cierra el menú y deja que el foco continúe"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O painel usa `role=\"menu\"` e cada item `role=\"menuitem\"`, com `aria-disabled` nos desabilitados e `role=\"separator\"` nos divisores.\n- Ao abrir, o foco vai para o primeiro item habilitado (ou o último, com `initial-focus=\"last\"`).\n- `↓` / `↑`: próximo / anterior item habilitado, com retorno ao início.\n- `Home` / `End`: primeiro / último item.\n- `Enter` / `Espaço`: seleciona o item em foco.\n- Letras: pulam para o próximo item que começa com a letra digitada.\n- `Esc` e `Tab`: fecham o menu (evento `dismiss` com o motivo); devolver o foco ao gatilho fica a cargo do app, como nas demos.\n- Adicione `aria-haspopup=\"menu\"` ao botão gatilho; a prop `open` do `MsButton` já cuida de `aria-expanded`.",
-    "en-US": "- The panel uses `role=\"menu\"` and each item `role=\"menuitem\"`, with `aria-disabled` on disabled items and `role=\"separator\"` on dividers.\n- On open, focus moves to the first enabled item (or the last one with `initial-focus=\"last\"`).\n- `↓` / `↑`: next / previous enabled item, wrapping around.\n- `Home` / `End`: first / last item.\n- `Enter` / `Space`: selects the focused item.\n- Letters: jump to the next item starting with the typed character.\n- `Esc` and `Tab`: close the menu (`dismiss` event with the reason); returning focus to the trigger is up to the app, as in the demos.\n- Add `aria-haspopup=\"menu\"` to the trigger button; the `open` prop of `MsButton` already handles `aria-expanded`.",
-    "es-ES": "- El panel usa `role=\"menu\"` y cada elemento `role=\"menuitem\"`, con `aria-disabled` en los deshabilitados y `role=\"separator\"` en los divisores.\n- Al abrirse, el foco va al primer elemento habilitado (o al último, con `initial-focus=\"last\"`).\n- `↓` / `↑`: elemento habilitado siguiente / anterior, volviendo al inicio.\n- `Home` / `End`: primer / último elemento.\n- `Enter` / `Espacio`: selecciona el elemento enfocado.\n- Letras: saltan al siguiente elemento que empieza por la letra escrita.\n- `Esc` y `Tab`: cierran el menú (evento `dismiss` con el motivo); devolver el foco al disparador corre por cuenta de la app, como en las demos.\n- Añade `aria-haspopup=\"menu\"` al botón disparador; la prop `open` de `MsButton` ya se encarga de `aria-expanded`."
-  }
+    "pt-BR": "- O painel usa `role=\"menu\"` e cada item `role=\"menuitem\"` com tabindex móvel, `aria-disabled` nos itens desabilitados e `role=\"separator\"` nos divisores. Prefixo e sufixo ficam com `aria-hidden`.\n- Ao abrir, o foco vai para o primeiro item habilitado (ou o último com `initial-focus=\"last\"`).\n- `Esc` e a seleção devolvem o foco ao elemento focado antes de abrir (ou ao botão dentro de `anchor`); `Tab` e o clique fora deixam o foco onde o usuário o colocou.\n- `update:open` só emite `false` em `Esc`, `Tab` e clique fora: feche o menu no evento `select`.\n- Adicione `aria-haspopup=\"menu\"` ao botão gatilho; a prop `open` do `MsButton` já cuida do `aria-expanded`.",
+    "en-US": "- The panel uses `role=\"menu\"` and each item `role=\"menuitem\"` with a roving tabindex, `aria-disabled` on disabled items and `role=\"separator\"` on dividers. Prefix and suffix are `aria-hidden`.\n- On open, focus moves to the first enabled item (or the last one with `initial-focus=\"last\"`).\n- `Esc` and selection return focus to the element focused before opening (or the button inside `anchor`); `Tab` and outside clicks leave focus where the user put it.\n- `update:open` only emits `false` on `Esc`, `Tab` and outside clicks: close the menu on the `select` event.\n- Add `aria-haspopup=\"menu\"` to the trigger button; the `open` prop of `MsButton` already handles `aria-expanded`.",
+    "es-ES": "- El panel usa `role=\"menu\"` y cada elemento `role=\"menuitem\"` con tabindex móvil, `aria-disabled` en los elementos deshabilitados y `role=\"separator\"` en los divisores. El prefijo y el sufijo tienen `aria-hidden`.\n- Al abrir, el foco pasa al primer elemento habilitado (o al último con `initial-focus=\"last\"`).\n- `Esc` y la selección devuelven el foco al elemento enfocado antes de abrir (o al botón dentro de `anchor`); `Tab` y el clic fuera dejan el foco donde el usuario lo puso.\n- `update:open` solo emite `false` con `Esc`, `Tab` y el clic fuera: cierra el menú en el evento `select`.\n- Añade `aria-haspopup=\"menu\"` al botón disparador; la prop `open` de `MsButton` ya gestiona `aria-expanded`."
+  },
+  "related": ["dropdown-button", "context-menu", "command-palette", "popover"]
 }

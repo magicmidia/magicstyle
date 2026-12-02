@@ -31,7 +31,7 @@ const selected = ref<MsTreeKey>("profile");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsTree
       v-model:expanded-keys="expanded"
       v-model:selected-key="selected"

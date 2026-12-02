@@ -10,22 +10,22 @@ const open = ref(false);
 <template>
   <MsButton variant="outline" tone="neutral" @click="open = true">{{ t.notifications }}</MsButton>
   <MsDrawer v-model:open="open" :title="t.notifications" :description="t.unreadCount">
-    <ul style="display: grid; gap: 16px; margin: 0; padding: 0; list-style: none">
-      <li style="display: flex; gap: 12px">
+    <ul class="ms-u-grid ms-u-gap-4 ms-u-m-0" style="padding: 0; list-style: none">
+      <li class="ms-u-flex ms-u-gap-3">
         <MsAvatar name="Ana Ribeiro" size="sm" />
         <div>
           <strong>Ana Ribeiro</strong>
           <p style="margin: 2px 0 0">{{ t.notice1 }}</p>
         </div>
       </li>
-      <li style="display: flex; gap: 12px">
+      <li class="ms-u-flex ms-u-gap-3">
         <MsAvatar name="Diego Martins" size="sm" />
         <div>
           <strong>Diego Martins</strong>
           <p style="margin: 2px 0 0">{{ t.notice2 }}</p>
         </div>
       </li>
-      <li style="display: flex; gap: 12px">
+      <li class="ms-u-flex ms-u-gap-3">
         <MsAvatar name="Júlia Souza" size="sm" />
         <div>
           <strong>Júlia Souza</strong>

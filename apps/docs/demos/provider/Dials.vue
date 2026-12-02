@@ -6,12 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <MsProvider
-    color-mode="dark"
-    density="compact"
-    radius="sharp"
-    style="width: 100%; max-width: 380px"
-  >
+  <MsProvider color-mode="dark" density="compact" radius="sharp" class="ms-u-w-full ms-u-max-w-sm">
     <MsCard :title="t.deployTitle" :description="t.deployDesc">
       <template #actions>
         <MsTag tone="success" size="sm" dot>{{ t.ready }}</MsTag>

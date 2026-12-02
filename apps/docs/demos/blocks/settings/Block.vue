@@ -63,13 +63,13 @@ const digestOptions = computed(() => [
 const currentPassword = ref("");
 const newPassword = ref("");
 const twoFactor = ref(true);
-const lastActive = computed(() =>
-  new Intl.DateTimeFormat(t.locale, {
-    dateStyle: "medium",
-    timeStyle: "short",
-    timeZone: "UTC",
-  }).format(new Date("2026-09-21T14:32:00Z")),
-);
+// Date and time formatted apart: combined patterns differ between ICU versions.
+const lastActive = computed(() => {
+  const at = new Date("2026-09-21T14:32:00Z");
+  const date = new Intl.DateTimeFormat(t.locale, { dateStyle: "medium", timeZone: "UTC" });
+  const time = new Intl.DateTimeFormat(t.locale, { timeStyle: "short", timeZone: "UTC" });
+  return `${date.format(at)} · ${time.format(at)}`;
+});
 const sessions = computed(() => [
   { id: "mac", device: t.sessionMac, where: t.sessionMacWhere, current: true },
   { id: "iphone", device: t.sessionPhone, where: t.sessionPhoneWhere, current: false },

@@ -4,6 +4,28 @@
     "en-US": "Represents keys and keyboard shortcuts in text, menus and help lists.",
     "es-ES": "Representa teclas y atajos de teclado en textos, menús y listas de ayuda."
   },
+  "features": [
+    {
+      "pt-BR": "Elemento kbd semântico",
+      "en-US": "Semantic kbd element",
+      "es-ES": "Elemento kbd semántico"
+    },
+    {
+      "pt-BR": "Variantes raised, outline e flat",
+      "en-US": "raised, outline and flat variants",
+      "es-ES": "Variantes raised, outline y flat"
+    },
+    {
+      "pt-BR": "Quatro tamanhos, de xs a lg",
+      "en-US": "Four sizes, from xs to lg",
+      "es-ES": "Cuatro tamaños, de xs a lg"
+    },
+    {
+      "pt-BR": "Oito tons semânticos",
+      "en-US": "Eight semantic tones",
+      "es-ES": "Ocho tonos semánticos"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
@@ -49,5 +71,6 @@
     "pt-BR": "- Renderiza o elemento semântico `<kbd>`, sem papel ARIA adicional.\n- Símbolos como `⌘` e `⌥` podem ser lidos de forma inconsistente por leitores de tela; quando o atalho for importante, prefira o nome da tecla ou adicione um texto visualmente oculto.",
     "en-US": "- Renders the semantic `<kbd>` element, with no extra ARIA role.\n- Symbols such as `⌘` and `⌥` may be read inconsistently by screen readers; when the shortcut matters, prefer the key name or add visually hidden text.",
     "es-ES": "- Renderiza el elemento semántico `<kbd>`, sin rol ARIA adicional.\n- Símbolos como `⌘` y `⌥` pueden leerse de forma inconsistente en los lectores de pantalla; cuando el atajo sea importante, prefiere el nombre de la tecla o agrega un texto visualmente oculto."
-  }
+  },
+  "related": ["code", "command-palette"]
 }

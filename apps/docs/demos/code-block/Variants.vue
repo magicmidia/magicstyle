@@ -17,7 +17,7 @@ const config = `{
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; width: 100%; max-width: 640px">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-w-full ms-u-max-w-2xl">
     <MsCodeBlock :code="component" language="vue" filename="PlanCard.vue" variant="card" />
     <MsCodeBlock :code="config" language="json" variant="ghost" :show-line-numbers="false" />
   </div>

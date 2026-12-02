@@ -20,7 +20,7 @@ const plans = computed<MsChoiceboxItemData[]>(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 440px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsChoicebox v-model="plan" :items="plans" :aria-label="t.planLabel" />
   </div>
 </template>

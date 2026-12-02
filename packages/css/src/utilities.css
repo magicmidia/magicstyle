@@ -99,6 +99,26 @@
   height: 100%;
 }
 
+/* Max inline size: forms, cards and panels that should not stretch */
+.ms-u-max-w-xs {
+  max-inline-size: 20rem;
+}
+.ms-u-max-w-sm {
+  max-inline-size: 24rem;
+}
+.ms-u-max-w-md {
+  max-inline-size: 28rem;
+}
+.ms-u-max-w-lg {
+  max-inline-size: 32rem;
+}
+.ms-u-max-w-xl {
+  max-inline-size: 36rem;
+}
+.ms-u-max-w-2xl {
+  max-inline-size: 40rem;
+}
+
 /* Flexbox */
 .ms-u-flex {
   display: flex;
@@ -170,6 +190,18 @@
 }
 .ms-u-grid-cols-4 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.ms-u-justify-items-start {
+  justify-items: start;
+}
+.ms-u-justify-items-center {
+  justify-items: center;
+}
+.ms-u-justify-items-end {
+  justify-items: end;
+}
+.ms-u-justify-items-stretch {
+  justify-items: stretch;
 }
 
 /* Gaps */
@@ -255,6 +287,12 @@
 }
 
 /* Typography */
+.ms-u-text-xs {
+  font-size: var(--ms-typography-size-xs);
+}
+.ms-u-text-sm {
+  font-size: var(--ms-typography-size-sm);
+}
 .ms-u-text-left {
   text-align: left;
 }

@@ -9,16 +9,16 @@ const vat = ref("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 360px">
-    <div style="display: grid; gap: 6px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm">
+    <div class="ms-u-grid" style="gap: 6px">
       <MsLabel for="label-demo-company" required>{{ t.company }}</MsLabel>
       <MsInput id="label-demo-company" v-model="company" required />
     </div>
-    <div style="display: grid; gap: 6px">
+    <div class="ms-u-grid" style="gap: 6px">
       <MsLabel for="label-demo-vat" optional>{{ t.taxId }}</MsLabel>
       <MsInput id="label-demo-vat" v-model="vat" />
     </div>
-    <div style="display: grid; gap: 6px">
+    <div class="ms-u-grid" style="gap: 6px">
       <MsLabel for="label-demo-ref" optional :optional-text="t.ifApplicable">
         {{ t.reference }}
       </MsLabel>

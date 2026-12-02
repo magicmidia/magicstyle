@@ -4,10 +4,36 @@
     "en-US": "Loading indicator for short waits without measurable progress. For long tasks with a known value, prefer `MsProgress`.",
     "es-ES": "Indicador de carga para esperas cortas sin progreso medible. Para tareas largas con valor conocido, prefiere `MsProgress`."
   },
+  "features": [
+    {
+      "pt-BR": "Sete tamanhos, de 8px a 64px",
+      "en-US": "Seven sizes from 8px to 64px",
+      "es-ES": "Siete tamaños, de 8px a 64px"
+    },
+    {
+      "pt-BR": "Seis tons, incluindo current para herdar a cor do texto",
+      "en-US": "Six tones, including current to inherit the text color",
+      "es-ES": "Seis tonos, incluido current para heredar el color del texto"
+    },
+    {
+      "pt-BR": "Três espessuras de traço e três velocidades",
+      "en-US": "Three stroke thicknesses and three speeds",
+      "es-ES": "Tres grosores de trazo y tres velocidades"
+    },
+    {
+      "pt-BR": "Região role status com texto oculto anunciado",
+      "en-US": "Role status region with announced hidden text",
+      "es-ES": "Región role status con texto oculto anunciado"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Sem props, o spinner é `md`, no tom `primary`, e anuncia o texto de carregamento traduzido.",
         "en-US": "Without props the spinner is `md`, in the `primary` tone, and announces the translated loading text.",
@@ -16,7 +42,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` vai de `2xs` (8px) a `2xl` (64px).",
         "en-US": "`size` goes from `2xs` (8px) to `2xl` (64px).",
@@ -25,7 +55,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "`tone` aceita `primary`, `neutral`, `success`, `warning`, `danger` e `current` (herda a cor do texto).",
         "en-US": "`tone` accepts `primary`, `neutral`, `success`, `warning`, `danger` and `current` (inherits the text color).",
@@ -60,8 +94,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- Renderiza `role=\"status\"` com `aria-live=\"polite\"` e um texto visualmente oculto (`label`, ou o texto traduzido de carregamento).\n- O desenho SVG é decorativo (`aria-hidden`).\n- Evite vários spinners visíveis ao mesmo tempo: cada um é uma região viva anunciada separadamente.",
-    "en-US": "- Renders `role=\"status\"` with `aria-live=\"polite\"` and visually hidden text (`label`, or the translated loading text).\n- The SVG drawing is decorative (`aria-hidden`).\n- Avoid several visible spinners at once: each one is a live region announced separately.",
-    "es-ES": "- Renderiza `role=\"status\"` con `aria-live=\"polite\"` y un texto visualmente oculto (`label`, o el texto de carga traducido).\n- El dibujo SVG es decorativo (`aria-hidden`).\n- Evita varios spinners visibles a la vez: cada uno es una región viva que se anuncia por separado."
-  }
+    "pt-BR": "- Renderiza `role=\"status\"` com `aria-live=\"polite\"` e texto visualmente oculto (`label` ou o texto de carregamento traduzido).\n- O desenho SVG é decorativo (`aria-hidden`).\n- Evite vários spinners visíveis ao mesmo tempo: cada um é uma região viva anunciada separadamente.\n- Com movimento reduzido, a rotação fica mais lenta.",
+    "en-US": "- Renders `role=\"status\"` with `aria-live=\"polite\"` and visually hidden text (`label`, or the translated loading text).\n- The SVG drawing is decorative (`aria-hidden`).\n- Avoid several visible spinners at once: each one is a live region announced separately.\n- With reduced motion, the rotation slows down.",
+    "es-ES": "- Renderiza `role=\"status\"` con `aria-live=\"polite\"` y texto visualmente oculto (`label`, o el texto de carga traducido).\n- El dibujo SVG es decorativo (`aria-hidden`).\n- Evita varios spinners visibles a la vez: cada uno es una región viva anunciada por separado.\n- Con movimiento reducido, la rotación se ralentiza."
+  },
+  "related": ["progress", "progress-radial", "skeleton", "button"]
 }

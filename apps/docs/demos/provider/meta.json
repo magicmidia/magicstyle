@@ -4,6 +4,33 @@
     "en-US": "`MsProvider` sets theme, color mode, density, contrast, radius, direction and locale for everything inside it. At the app root use `target=\"root\"`; for isolated sections, like these examples, keep the default `target=\"wrapper\"`, which applies everything only to the wrapping element.",
     "es-ES": "`MsProvider` define tema, modo de color, densidad, contraste, radio, dirección e idioma para todo lo que contiene. En la raíz de la app usa `target=\"root\"`; para secciones aisladas, como en estos ejemplos, mantén el valor por defecto `target=\"wrapper\"`, que lo aplica todo solo al elemento que envuelve el contenido."
   },
+  "features": [
+    {
+      "pt-BR": "Tema, modo de cor (light, dark, system ou inherit), densidade, contraste, raio e direção",
+      "en-US": "Theme, color mode (light, dark, system or inherit), density, contrast, radius and direction",
+      "es-ES": "Tema, modo de color (light, dark, system o inherit), densidad, contraste, radio y dirección"
+    },
+    {
+      "pt-BR": "locale e messages para traduzir os textos internos dos componentes",
+      "en-US": "locale and messages to translate the components' built-in strings",
+      "es-ES": "locale y messages para traducir los textos internos de los componentes"
+    },
+    {
+      "pt-BR": "Aplica os atributos no próprio wrapper ou no elemento html com target=\"root\"",
+      "en-US": "Applies the attributes on its own wrapper or on the html element with target=\"root\"",
+      "es-ES": "Aplica los atributos en su propio contenedor o en el elemento html con target=\"root\""
+    },
+    {
+      "pt-BR": "overrides para valores do contrato de tema como variáveis CSS",
+      "en-US": "overrides for theme contract values as CSS variables",
+      "es-ES": "overrides para valores del contrato de tema como variables CSS"
+    },
+    {
+      "pt-BR": "Modo system resolvido em CSS, com a mesma marcação no SSR e no cliente",
+      "en-US": "System mode resolved in CSS, with the same markup on the server and the client",
+      "es-ES": "Modo system resuelto en CSS, con el mismo marcado en el servidor y en el cliente"
+    }
+  ],
   "demos": [
     {
       "file": "Theme",
@@ -62,5 +89,6 @@
     "pt-BR": "- `locale` também traduz os rótulos acessíveis (`aria-label`) dos componentes internos, então defina-o com o idioma real da página.\n- `dir=\"rtl\"` inverte a direção de leitura do trecho e a navegação por setas dos componentes que a suportam.\n- `contrast=\"high\"` reforça bordas e contraste de texto para quem precisa.",
     "en-US": "- `locale` also translates the components' accessible labels (`aria-label`), so set it to the page's actual language.\n- `dir=\"rtl\"` flips the section's reading direction and the arrow-key navigation of components that support it.\n- `contrast=\"high\"` strengthens borders and text contrast for those who need it.",
     "es-ES": "- `locale` también traduce las etiquetas accesibles (`aria-label`) de los componentes, así que usa el idioma real de la página.\n- `dir=\"rtl\"` invierte la dirección de lectura de la sección y la navegación con flechas de los componentes que la admiten.\n- `contrast=\"high\"` refuerza bordes y contraste de texto para quien lo necesite."
-  }
+  },
+  "related": ["theme-scope", "app-shell"]
 }

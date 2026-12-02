@@ -6,15 +6,15 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-4">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
       <MsBadge size="xs">{{ t.version }}</MsBadge>
       <MsBadge size="sm">{{ t.version }}</MsBadge>
       <MsBadge size="md">{{ t.version }}</MsBadge>
       <MsBadge size="lg">{{ t.version }}</MsBadge>
       <MsBadge size="xl">{{ t.version }}</MsBadge>
     </div>
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
       <MsBadge pill variant="soft" tone="success" dot>{{ t.active }}</MsBadge>
       <MsBadge pill variant="soft" tone="warning" dot>{{ t.pending }}</MsBadge>
       <MsBadge pill variant="soft" tone="danger" dot>{{ t.overdue }}</MsBadge>

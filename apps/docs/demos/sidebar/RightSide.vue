@@ -7,9 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
+    class="ms-u-flex ms-u-w-full"
     style="
-      display: flex;
-      width: 100%;
       max-width: 760px;
       height: 360px;
       overflow: hidden;
@@ -17,9 +16,9 @@ const t = useDemoStrings(strings);
       border-radius: 12px;
     "
   >
-    <main style="flex: 1; padding: 24px">
-      <h3 style="margin: 0 0 8px">{{ t.ticketTitle }}</h3>
-      <p class="ms-u-text-muted" style="margin: 0; line-height: 1.6">{{ t.ticketBody }}</p>
+    <main class="ms-u-flex-1" style="padding: 24px">
+      <h3 class="ms-u-m-0 ms-u-mb-2">{{ t.ticketTitle }}</h3>
+      <p class="ms-u-text-muted ms-u-m-0" style="line-height: 1.6">{{ t.ticketBody }}</p>
     </main>
     <MsSidebar
       side="right"
@@ -32,24 +31,19 @@ const t = useDemoStrings(strings);
         <strong>{{ t.details }}</strong>
       </template>
       <dl
-        style="
-          display: grid;
-          grid-template-columns: auto 1fr;
-          gap: 10px 16px;
-          margin: 0;
-          padding: 4px;
-        "
+        class="ms-u-grid ms-u-m-0"
+        style="grid-template-columns: auto 1fr; gap: 10px 16px; padding: 4px"
       >
         <dt class="ms-u-text-muted">{{ t.status }}</dt>
-        <dd style="margin: 0">
+        <dd class="ms-u-m-0">
           <MsTag tone="warning" size="sm" dot>{{ t.inProgress }}</MsTag>
         </dd>
         <dt class="ms-u-text-muted">{{ t.assignee }}</dt>
-        <dd style="margin: 0">{{ t.userName }}</dd>
+        <dd class="ms-u-m-0">{{ t.userName }}</dd>
         <dt class="ms-u-text-muted">{{ t.priority }}</dt>
-        <dd style="margin: 0">{{ t.high }}</dd>
+        <dd class="ms-u-m-0">{{ t.high }}</dd>
         <dt class="ms-u-text-muted">{{ t.due }}</dt>
-        <dd style="margin: 0">{{ t.dueDate }}</dd>
+        <dd class="ms-u-m-0">{{ t.dueDate }}</dd>
       </dl>
       <MsSeparator spacing="md" />
       <template #footer>

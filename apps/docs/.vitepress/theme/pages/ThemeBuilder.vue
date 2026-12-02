@@ -177,13 +177,15 @@ const overrides = computed<MsThemeValues>(() => ({
   ...definition.value[mode.value],
 }));
 
-const issues = computed(() => {
+/** `null` when the check itself failed: never report "AA verified" for an unchecked theme. */
+const contrast = computed(() => {
   try {
-    return checkMsThemeContrast(definition.value);
-  } catch {
-    return [];
+    return { issues: checkMsThemeContrast(definition.value), error: null };
+  } catch (error) {
+    return { issues: null, error: String(error) };
   }
 });
+const issues = computed(() => contrast.value.issues ?? []);
 
 const tsCode = computed(
   () =>
@@ -228,24 +230,48 @@ const cssCode = computed(() => {
         <MsColorPicker v-model="state.primaryDark" :swatches="DARK_SWATCHES" show-input />
       </MsField>
       <MsField :label="s.builder.neutralTint">
-        <MsSegmentedControl v-model="state.tint" :options="tintOptions" size="sm" full-width />
+        <MsSegmentedControl
+          v-model="state.tint"
+          :options="tintOptions"
+          :aria-label="s.builder.neutralTint"
+          size="sm"
+          full-width
+        />
       </MsField>
       <div class="docs-builder__row">
         <MsField :label="s.builder.radius">
-          <MsSegmentedControl v-model="state.radius" :options="radiusOptions" size="sm" />
+          <MsSegmentedControl
+            v-model="state.radius"
+            :options="radiusOptions"
+            :aria-label="s.builder.radius"
+            size="sm"
+          />
         </MsField>
         <MsField :label="s.builder.depth">
-          <MsSegmentedControl v-model="state.depth" :options="depthOptions" size="sm" />
+          <MsSegmentedControl
+            v-model="state.depth"
+            :options="depthOptions"
+            :aria-label="s.builder.depth"
+            size="sm"
+          />
         </MsField>
       </div>
       <div class="docs-builder__row">
-        <MsSegmentedControl v-model="mode" :options="modeOptions" size="sm" />
+        <MsSegmentedControl
+          v-model="mode"
+          :options="modeOptions"
+          :aria-label="s.builder.mode"
+          size="sm"
+        />
         <MsButton size="sm" variant="ghost" tone="neutral" @click="reset">
           {{ s.builder.reset }}
         </MsButton>
       </div>
 
-      <MsAlert v-if="issues.length === 0" tone="success" variant="soft">
+      <MsAlert v-if="contrast.error" tone="danger" variant="soft" :title="s.builder.contrastError">
+        <code>{{ contrast.error }}</code>
+      </MsAlert>
+      <MsAlert v-else-if="issues.length === 0" tone="success" variant="soft">
         {{ s.builder.contrastOk }}
       </MsAlert>
       <MsAlert

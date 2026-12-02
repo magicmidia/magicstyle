@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 520px">
+  <div class="ms-u-w-full ms-u-max-w-lg">
     <MsTabs default-value="open" activation-mode="manual" variant="enclosed">
       <MsTabList :aria-label="t.issues">
         <MsTab value="open">{{ t.openIssues }}</MsTab>
@@ -15,10 +15,10 @@ const t = useDemoStrings(strings);
       </MsTabList>
       <MsTabPanels>
         <MsTabPanel value="open" lazy>
-          <p style="margin: 16px 0 0">{{ t.openBody }}</p>
+          <p class="ms-u-m-0 ms-u-mt-4">{{ t.openBody }}</p>
         </MsTabPanel>
         <MsTabPanel value="closed" lazy>
-          <p style="margin: 16px 0 0">{{ t.closedBody }}</p>
+          <p class="ms-u-m-0 ms-u-mt-4">{{ t.closedBody }}</p>
         </MsTabPanel>
       </MsTabPanels>
     </MsTabs>

@@ -4,6 +4,33 @@
     "en-US": "Scroll spy lists the sections of long content and highlights the one being read. By default it tracks the window scroll; with `container`, it tracks an element that scrolls on its own, as in the demos below.",
     "es-ES": "El scroll spy lista las secciones de un contenido largo y resalta la que se está leyendo. Por defecto observa el desplazamiento de la ventana; con `container`, observa un elemento con scroll propio, como en las demos de abajo."
   },
+  "features": [
+    {
+      "pt-BR": "Destaca a seção em leitura enquanto a página rola",
+      "en-US": "Highlights the section being read as the page scrolls",
+      "es-ES": "Resalta la sección que se está leyendo mientras la página se desplaza"
+    },
+    {
+      "pt-BR": "Observa a janela ou um contêiner com rolagem própria",
+      "en-US": "Tracks the window or a container with its own scroll",
+      "es-ES": "Observa la ventana o un contenedor con desplazamiento propio"
+    },
+    {
+      "pt-BR": "Deslocamento configurável a partir do topo, 80px por padrão",
+      "en-US": "Configurable offset from the top, 80px by default",
+      "es-ES": "Desplazamiento configurable desde arriba, 80px por defecto"
+    },
+    {
+      "pt-BR": "Clicar em um item rola suavemente até a seção",
+      "en-US": "Clicking an item smoothly scrolls to the section",
+      "es-ES": "Al hacer clic en un elemento se desplaza suavemente a la sección"
+    },
+    {
+      "pt-BR": "Evento activeChange com o id da seção ativa",
+      "en-US": "activeChange event with the active section id",
+      "es-ES": "Evento activeChange con el id de la sección activa"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
@@ -32,9 +59,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Passa pelos itens da navegação",
+        "en-US": "Moves through the navigation items",
+        "es-ES": "Recorre los elementos de la navegación"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Rola até a seção do item focado",
+        "en-US": "Scrolls to the focused item's section",
+        "es-ES": "Se desplaza a la sección del elemento enfocado"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza `<nav>` com `aria-label` vindo das mensagens da biblioteca e uma lista de `<button>`.\n- O item ativo recebe `aria-current=\"true\"`.\n- `Tab`: percorre os itens; `Enter` ou `Espaço` rola até a seção.\n- O foco não é movido para a seção de destino; se precisar, dê `tabindex=\"-1\"` à seção e foque-a no evento `active-change`.",
-    "en-US": "- Renders a `<nav>` with an `aria-label` from the library messages and a list of `<button>`s.\n- The active item gets `aria-current=\"true\"`.\n- `Tab`: moves through items; `Enter` or `Space` scrolls to the section.\n- Focus is not moved to the target section; if needed, give the section `tabindex=\"-1\"` and focus it on `active-change`.",
-    "es-ES": "- Renderiza un `<nav>` con un `aria-label` de los mensajes de la biblioteca y una lista de `<button>`.\n- El ítem activo recibe `aria-current=\"true\"`.\n- `Tab`: recorre los ítems; `Enter` o `Espacio` se desplaza a la sección.\n- El foco no se mueve a la sección de destino; si lo necesitas, da `tabindex=\"-1\"` a la sección y enfócala en `active-change`."
-  }
+    "pt-BR": "- Renderiza um `<nav>` com `aria-label` das mensagens da biblioteca e uma lista de `<button>`s.\n- O item ativo recebe `aria-current=\"true\"`.\n- O foco não é movido para a seção de destino; se precisar, dê à seção `tabindex=\"-1\"` e foque-a em `active-change`.\n- A rolagem é sempre suave (`behavior: \"smooth\"`), mesmo com movimento reduzido.",
+    "en-US": "- Renders a `<nav>` with an `aria-label` from the library messages and a list of `<button>`s.\n- The active item gets `aria-current=\"true\"`.\n- Focus is not moved to the target section; if needed, give the section `tabindex=\"-1\"` and focus it on `active-change`.\n- Scrolling is always smooth (`behavior: \"smooth\"`), even with reduced motion.",
+    "es-ES": "- Renderiza un `<nav>` con un `aria-label` de los mensajes de la biblioteca y una lista de `<button>`s.\n- El elemento activo recibe `aria-current=\"true\"`.\n- El foco no se mueve a la sección de destino; si hace falta, da a la sección `tabindex=\"-1\"` y enfócala en `active-change`.\n- El desplazamiento siempre es suave (`behavior: \"smooth\"`), incluso con movimiento reducido."
+  },
+  "related": ["tabs", "sidebar-menu", "link", "navbar"]
 }

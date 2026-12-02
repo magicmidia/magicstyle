@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsSearchField size="sm" :placeholder="t.small" />
     <MsSearchField :placeholder="t.outline" />
     <MsSearchField variant="filled" :placeholder="t.filled" />

@@ -8,7 +8,7 @@ const variants = ["bordered", "elevated", "glass"] as const;
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; width: 100%; max-width: 760px">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-w-full" style="max-width: 760px">
     <MsNavbar v-for="variant in variants" :key="variant" :variant="variant" size="sm">
       <template #brand>{{ t.brand }}</template>
       <MsLink href="#" variant="subtle" underline="none">{{ t.pricing }}</MsLink>

@@ -18,7 +18,7 @@ onBeforeUnmount(() => clearTimeout(timer));
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsSearchField v-model="query" :loading="loading" :placeholder="t.ordersPlaceholder" />
   </div>
 </template>

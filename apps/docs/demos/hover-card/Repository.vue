@@ -11,8 +11,8 @@ const t = useDemoStrings(strings);
     <MsHoverCard :open-delay="400" :close-delay="300" :width="320">
       <MsLink href="#">magic-style/vue</MsLink>
       <template #content>
-        <div style="display: grid; gap: 8px; font-size: 14px">
-          <div style="display: flex; align-items: center; gap: 8px">
+        <div class="ms-u-grid ms-u-gap-2" style="font-size: 14px">
+          <div class="ms-u-flex ms-u-items-center ms-u-gap-2">
             <strong>magic-style/vue</strong>
             <MsBadge size="sm" tone="neutral" variant="outline">{{ t.public }}</MsBadge>
           </div>

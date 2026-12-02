@@ -4,10 +4,41 @@
     "en-US": "Full-screen image viewer with caption, counter and navigation between photos. Open it from thumbnails or a button with `v-model`.",
     "es-ES": "Visor de imágenes a pantalla completa con leyenda, contador y navegación entre fotos. Ábrelo desde miniaturas o un botón con `v-model`."
   },
+  "features": [
+    {
+      "pt-BR": "Visualizador de imagens em tela cheia com contador",
+      "en-US": "Full-screen image viewer with a counter",
+      "es-ES": "Visor de imágenes a pantalla completa con contador"
+    },
+    {
+      "pt-BR": "Legenda com título e texto para cada imagem",
+      "en-US": "Caption with title and text for each image",
+      "es-ES": "Leyenda con título y texto para cada imagen"
+    },
+    {
+      "pt-BR": "Navegação por botões e setas, com índice controlado por v-model:index",
+      "en-US": "Navigation by buttons and arrow keys, with index control via v-model:index",
+      "es-ES": "Navegación con botones y flechas, con índice controlado por v-model:index"
+    },
+    {
+      "pt-BR": "Texto alternativo de alt, depois title, depois um padrão traduzido",
+      "en-US": "Alt text from alt, then title, then a translated default",
+      "es-ES": "Texto alternativo de alt, luego title, luego un valor traducido por defecto"
+    },
+    {
+      "pt-BR": "Foco preso, rolagem bloqueada e fechamento por Esc ou fundo",
+      "en-US": "Focus trap, scroll lock and closing by Esc or backdrop",
+      "es-ES": "Foco atrapado, desplazamiento bloqueado y cierre con Esc o el fondo"
+    }
+  ],
   "demos": [
     {
       "file": "Gallery",
-      "title": { "pt-BR": "Galeria", "en-US": "Gallery", "es-ES": "Galería" },
+      "title": {
+        "pt-BR": "Galeria",
+        "en-US": "Gallery",
+        "es-ES": "Galería"
+      },
       "description": {
         "pt-BR": "Cada miniatura define `v-model:index` antes de abrir; as setas navegam entre as fotos.",
         "en-US": "Each thumbnail sets `v-model:index` before opening; the arrows move between photos.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Single",
-      "title": { "pt-BR": "Imagem única", "en-US": "Single image", "es-ES": "Imagen única" },
+      "title": {
+        "pt-BR": "Imagem única",
+        "en-US": "Single image",
+        "es-ES": "Imagen única"
+      },
       "description": {
         "pt-BR": "Com um único item, as setas somem; `alt` descreve a imagem e `title` / `caption` formam a legenda.",
         "en-US": "With a single item the arrows are hidden; `alt` describes the image and `title` / `caption` build the caption.",
@@ -37,9 +72,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["←", "→"],
+      "action": {
+        "pt-BR": "Mostra a foto anterior ou a próxima, parando na primeira e na última",
+        "en-US": "Shows the previous or next photo, stopping at the first and last",
+        "es-ES": "Muestra la foto anterior o la siguiente, deteniéndose en la primera y la última"
+      }
+    },
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Percorre os botões de fechar, anterior e próximo sem sair do visualizador",
+        "en-US": "Cycles through the close, previous and next buttons without leaving the viewer",
+        "es-ES": "Recorre los botones de cerrar, anterior y siguiente sin salir del visor"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o visualizador e devolve o foco a quem o abriu",
+        "en-US": "Closes the viewer and returns focus to the element that opened it",
+        "es-ES": "Cierra el visor y devuelve el foco al elemento que lo abrió"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza `role=\"dialog\"` com `aria-modal=\"true\"` e rótulo traduzido; o foco fica preso no visualizador e a rolagem da página é bloqueada.\n- `←` / `→`: foto anterior / próxima.\n- `Tab` / `Shift+Tab`: circulam entre os botões de fechar, anterior e próxima.\n- `Esc`: fecha e devolve o foco ao elemento que abriu.\n- Os botões têm rótulos acessíveis traduzidos; o texto alternativo usa `alt`, depois `title`.",
-    "en-US": "- Renders `role=\"dialog\"` with `aria-modal=\"true\"` and a translated label; focus is trapped in the viewer and page scrolling is locked.\n- `←` / `→`: previous / next photo.\n- `Tab` / `Shift+Tab`: cycle through the close, previous and next buttons.\n- `Esc`: closes and returns focus to the element that opened it.\n- Buttons have translated accessible labels; the alt text uses `alt`, then `title`.",
-    "es-ES": "- Renderiza `role=\"dialog\"` con `aria-modal=\"true\"` y una etiqueta traducida; el foco queda atrapado en el visor y el desplazamiento de la página se bloquea.\n- `←` / `→`: foto anterior / siguiente.\n- `Tab` / `Shift+Tab`: recorren los botones de cerrar, anterior y siguiente.\n- `Esc`: cierra y devuelve el foco al elemento que lo abrió.\n- Los botones tienen etiquetas accesibles traducidas; el texto alternativo usa `alt` y luego `title`."
-  }
+    "pt-BR": "- Renderiza `role=\"dialog\"` com `aria-modal=\"true\"` e rótulo traduzido; o foco fica preso no visualizador e a rolagem da página é bloqueada.\n- Os botões têm rótulos acessíveis traduzidos; os botões anterior e próximo somem na primeira e na última foto.\n- O texto alternativo usa `alt`, depois `title`: escreva `alt` descritivo para cada imagem.\n- O contador não é uma região viva, então a troca de foto não é anunciada automaticamente.\n- Ao fechar, o foco volta para o elemento que abriu o visualizador.",
+    "en-US": "- Renders `role=\"dialog\"` with `aria-modal=\"true\"` and a translated label; focus is trapped in the viewer and page scrolling is locked.\n- Buttons have translated accessible labels; the previous and next buttons disappear on the first and last photo.\n- The alt text uses `alt`, then `title`: write a descriptive `alt` for each image.\n- The counter is not a live region, so changing photos is not announced automatically.\n- On close, focus returns to the element that opened the viewer.",
+    "es-ES": "- Renderiza `role=\"dialog\"` con `aria-modal=\"true\"` y una etiqueta traducida; el foco queda atrapado en el visor y el desplazamiento de la página se bloquea.\n- Los botones tienen etiquetas accesibles traducidas; los botones anterior y siguiente desaparecen en la primera y la última foto.\n- El texto alternativo usa `alt`, luego `title`: escribe un `alt` descriptivo para cada imagen.\n- El contador no es una región viva, así que el cambio de foto no se anuncia automáticamente.\n- Al cerrar, el foco vuelve al elemento que abrió el visor."
+  },
+  "related": ["carousel", "dialog", "glimpse"]
 }

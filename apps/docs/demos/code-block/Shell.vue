@@ -9,7 +9,7 @@ PORT=4173 pnpm preview --host 0.0.0.0 --strictPort --open "http://localhost:4173
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 640px">
+  <div class="ms-u-w-full ms-u-max-w-2xl">
     <MsCodeBlock :code="script" language="bash" filename="deploy.sh" wrap-lines />
   </div>
 </template>

@@ -18,10 +18,7 @@ const error = computed(() => (submitted.value && !plan.value ? t.planRequired : 
 </script>
 
 <template>
-  <form
-    style="display: grid; gap: 12px; width: 100%; max-width: 320px"
-    @submit.prevent="submitted = true"
-  >
+  <form class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-xs" @submit.prevent="submitted = true">
     <MsField :label="t.plan" :error="error" required>
       <MsSelect v-model="plan" :options="plans" :placeholder="t.selectPlan" />
     </MsField>

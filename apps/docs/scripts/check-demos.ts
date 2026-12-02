@@ -37,6 +37,21 @@ export function checkSlug(slug: string, options: { catalog?: boolean } = {}): st
   };
   if (meta.intro) localized(meta.intro, "intro");
   if (meta.a11y) localized(meta.a11y, "a11y");
+  if (meta.features) {
+    if (meta.features.length < 3 || meta.features.length > 6)
+      out.push(`${slug}: features should have 3 to 6 items`);
+    meta.features.forEach((feature, i) => localized(feature, `features[${i}]`));
+  }
+  for (const [i, row] of (meta.keyboard ?? []).entries()) {
+    if (!Array.isArray(row.keys) || row.keys.length === 0 || row.keys.some((k) => !k.trim()))
+      out.push(`${slug}: keyboard[${i}] has no keys`);
+    localized(row.action, `keyboard[${i}].action`);
+  }
+  for (const related of meta.related ?? []) {
+    if (!slugs.has(related) || related === slug) out.push(`${slug}: unknown related "${related}"`);
+  }
+  if (meta.anatomy !== undefined && !meta.anatomy.trim().startsWith("<"))
+    out.push(`${slug}: anatomy should be a template snippet`);
   if (!Array.isArray(meta.demos) || meta.demos.length === 0) out.push(`${slug}: no demos`);
   const stringsFile = join(dir, "strings.json");
   if (existsSync(stringsFile)) {
@@ -68,6 +83,14 @@ export function checkSlug(slug: string, options: { catalog?: boolean } = {}): st
       } catch (error) {
         out.push(`${slug}/${demo.file}: ${(error as Error).message}`);
       }
+    }
+  }
+  // Layout scaffolding uses ms-u-* utilities: readers copy the code, so no inline layout.
+  for (const f of readdirSync(dir).filter((f) => f.endsWith(".vue"))) {
+    const source = readFileSync(join(dir, f), "utf8");
+    for (const [, style] of source.matchAll(/\sstyle="([^"]*)"/g)) {
+      if (/(^|;)\s*(display|flex-wrap|align-items|justify-content|justify-items)\s*:/.test(style!))
+        out.push(`${slug}/${f}: inline layout style "${style}" (use ms-u-* utilities)`);
     }
   }
   const listed = new Set((meta.demos ?? []).map((d) => `${d.file}.vue`));

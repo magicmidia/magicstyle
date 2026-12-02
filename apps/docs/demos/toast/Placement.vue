@@ -20,7 +20,7 @@ function show(placement: MsToastPlacement) {
 </script>
 
 <template>
-  <div style="display: grid; grid-template-columns: repeat(3, auto); gap: 8px">
+  <div class="ms-u-grid ms-u-gap-2" style="grid-template-columns: repeat(3, auto)">
     <MsButton
       v-for="placement in placements"
       :key="placement"

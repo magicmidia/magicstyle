@@ -4,10 +4,41 @@
     "en-US": "Slider for picking a number within a range, when the approximate value matters more than precision.",
     "es-ES": "Control deslizante para elegir un número dentro de un rango, cuando el valor aproximado importa más que la precisión."
   },
+  "features": [
+    {
+      "pt-BR": "input range nativo com v-model numérico",
+      "en-US": "Native range input with a numeric v-model",
+      "es-ES": "input range nativo con v-model numérico"
+    },
+    {
+      "pt-BR": "min, max e step configuráveis",
+      "en-US": "Configurable min, max and step",
+      "es-ES": "min, max y step configurables"
+    },
+    {
+      "pt-BR": "Valor visível com show-value ou formatado pelo slot value",
+      "en-US": "Visible value with show-value or formatted through the value slot",
+      "es-ES": "Valor visible con show-value o formateado mediante el slot value"
+    },
+    {
+      "pt-BR": "Oito tons para a trilha preenchida e três tamanhos",
+      "en-US": "Eight tones for the filled track and three sizes",
+      "es-ES": "Ocho tonos para la pista rellena y tres tamaños"
+    },
+    {
+      "pt-BR": "Eventos contínuos de input e change ao soltar",
+      "en-US": "Continuous input events and change on release",
+      "es-ES": "Eventos input continuos y change al soltar"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`v-model` guarda o número e `show-value` exibe o valor atual ao lado.",
         "en-US": "`v-model` holds the number and `show-value` shows the current value alongside.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Step",
-      "title": { "pt-BR": "Intervalo e passo", "en-US": "Range and step", "es-ES": "Rango y paso" },
+      "title": {
+        "pt-BR": "Intervalo e passo",
+        "en-US": "Range and step",
+        "es-ES": "Rango y paso"
+      },
       "description": {
         "pt-BR": "`min`, `max` e `step` definem o intervalo; o slot `value` formata o número exibido.",
         "en-US": "`min`, `max` and `step` set the range; the `value` slot formats the displayed number.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "`tone` colore a trilha preenchida e o marcador.",
         "en-US": "`tone` colors the filled track and the thumb.",
@@ -34,7 +73,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` aceita `sm`, `md` e `lg`.",
         "en-US": "`size` accepts `sm`, `md` and `lg`.",
@@ -43,7 +86,11 @@
     },
     {
       "file": "Disabled",
-      "title": { "pt-BR": "Desabilitado", "en-US": "Disabled", "es-ES": "Deshabilitado" },
+      "title": {
+        "pt-BR": "Desabilitado",
+        "en-US": "Disabled",
+        "es-ES": "Deshabilitado"
+      },
       "description": {
         "pt-BR": "`disabled` mostra o valor sem permitir alteração.",
         "en-US": "`disabled` shows the value without allowing changes.",
@@ -51,9 +98,52 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o controle",
+        "en-US": "Moves focus to the slider",
+        "es-ES": "Mueve el foco al control"
+      }
+    },
+    {
+      "keys": ["←", "↓"],
+      "action": {
+        "pt-BR": "Diminui o valor em um step",
+        "en-US": "Decreases the value by one step",
+        "es-ES": "Disminuye el valor en un step"
+      }
+    },
+    {
+      "keys": ["→", "↑"],
+      "action": {
+        "pt-BR": "Aumenta o valor em um step",
+        "en-US": "Increases the value by one step",
+        "es-ES": "Aumenta el valor en un step"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Vai para min ou max",
+        "en-US": "Jumps to min or max",
+        "es-ES": "Va a min o max"
+      }
+    },
+    {
+      "keys": ["Page Up", "Page Down"],
+      "action": {
+        "pt-BR": "Dá saltos maiores, conforme o navegador",
+        "en-US": "Takes larger steps, depending on the browser",
+        "es-ES": "Da saltos mayores, según el navegador"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza um `input type=\"range\"` nativo, com todo o suporte de teclado do navegador.\n- `Tab`: move o foco para o controle.\n- `Setas`: diminuem ou aumentam um `step`.\n- `Home`/`End`: vão para `min` e `max`; `Page Up`/`Page Down` dão saltos maiores, conforme o navegador.\n- Dentro de `MsField`, recebe o rótulo e `aria-describedby`; fora dele, use `aria-label`.",
-    "en-US": "- Renders a native `input type=\"range\"`, with all of the browser keyboard support.\n- `Tab`: moves focus to the slider.\n- `Arrow keys`: decrease or increase by one `step`.\n- `Home`/`End`: jump to `min` and `max`; `Page Up`/`Page Down` take larger steps, depending on the browser.\n- Inside `MsField`, it gets the label and `aria-describedby`; outside of it, use `aria-label`.",
-    "es-ES": "- Renderiza un `input type=\"range\"` nativo, con todo el soporte de teclado del navegador.\n- `Tab`: mueve el foco al control.\n- `Flechas`: disminuyen o aumentan un `step`.\n- `Inicio`/`Fin`: van a `min` y `max`; `Re Pág`/`Av Pág` dan saltos mayores, según el navegador.\n- Dentro de `MsField`, recibe la etiqueta y `aria-describedby`; fuera de él, usa `aria-label`."
-  }
+    "pt-BR": "- Renderiza um `input type=\"range\"` nativo, com todo o suporte de teclado e leitor de tela do navegador; atributos extras vão para o input.\n- Dentro de `MsField`, recebe o rótulo, `aria-describedby` e `aria-invalid`; fora dele, use `aria-label`.\n- O leitor de tela anuncia o número cru: quando o slot `value` formatar o valor (moeda, porcentagem), passe também `aria-valuetext`.",
+    "en-US": "- Renders a native `input type=\"range\"`, with all of the browser keyboard and screen-reader support; extra attributes go to the input.\n- Inside `MsField`, it gets the label, `aria-describedby` and `aria-invalid`; outside of it, use `aria-label`.\n- Screen readers announce the raw number: when the `value` slot formats the value (currency, percentage), also pass `aria-valuetext`.",
+    "es-ES": "- Renderiza un `input type=\"range\"` nativo, con todo el soporte de teclado y lector de pantalla del navegador; los atributos extra van al input.\n- Dentro de `MsField`, recibe la etiqueta, `aria-describedby` y `aria-invalid`; fuera de él, usa `aria-label`.\n- El lector de pantalla anuncia el número sin formato: cuando el slot `value` formatee el valor (moneda, porcentaje), pasa también `aria-valuetext`."
+  },
+  "related": ["rating", "progress", "field", "split-pane"]
 }

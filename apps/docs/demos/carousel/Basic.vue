@@ -26,7 +26,7 @@ const slides = computed(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 640px">
+  <div class="ms-u-w-full ms-u-max-w-2xl">
     <MsCarousel v-model="active" :total-slides="slides.length">
       <MsCarouselSlide v-for="slide in slides" :key="slide.title">
         <div

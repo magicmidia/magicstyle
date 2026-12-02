@@ -4,6 +4,28 @@
     "en-US": "`MsThemeScope` applies a theme, color mode, density, contrast, radius or individual tokens to one part of the UI. Unlike `MsProvider`, it inherits from the parent scope everything it doesn't set and paints its own background.",
     "es-ES": "`MsThemeScope` aplica tema, modo de color, densidad, contraste, radio o tokens sueltos a una parte de la interfaz. A diferencia de `MsProvider`, hereda del ámbito padre todo lo que no define y pinta su propio fondo."
   },
+  "features": [
+    {
+      "pt-BR": "Sobrescreve tema, modo de cor, densidade, contraste, raio ou direção em uma seção",
+      "en-US": "Overrides theme, color mode, density, contrast, radius or direction for one section",
+      "es-ES": "Sobrescribe tema, modo de color, densidad, contraste, radio o dirección en una sección"
+    },
+    {
+      "pt-BR": "Herda do MsProvider ou do escopo mais próximo tudo o que não for definido",
+      "en-US": "Inherits anything left unset from the nearest MsProvider or scope",
+      "es-ES": "Hereda del MsProvider o del ámbito más cercano todo lo que no se defina"
+    },
+    {
+      "pt-BR": "overrides para valores do contrato de tema como variáveis CSS",
+      "en-US": "overrides for theme contract values as CSS variables",
+      "es-ES": "overrides para valores del contrato de tema como variables CSS"
+    },
+    {
+      "pt-BR": "Elemento raiz configurável com as",
+      "en-US": "Configurable root element with as",
+      "es-ES": "Elemento raíz configurable con as"
+    }
+  ],
   "demos": [
     {
       "file": "SideBySide",
@@ -20,7 +42,11 @@
     },
     {
       "file": "ColorMode",
-      "title": { "pt-BR": "Claro e escuro", "en-US": "Light and dark", "es-ES": "Claro y oscuro" },
+      "title": {
+        "pt-BR": "Claro e escuro",
+        "en-US": "Light and dark",
+        "es-ES": "Claro y oscuro"
+      },
       "description": {
         "pt-BR": "`color-mode` força `light` ou `dark` num trecho; os dois cards compartilham o mesmo estado.",
         "en-US": "`color-mode` forces `light` or `dark` on a section; both cards share the same state.",
@@ -42,12 +68,22 @@
     },
     {
       "file": "Overrides",
-      "title": { "pt-BR": "Tokens avulsos", "en-US": "Token overrides", "es-ES": "Tokens sueltos" },
+      "title": {
+        "pt-BR": "Tokens avulsos",
+        "en-US": "Token overrides",
+        "es-ES": "Tokens sueltos"
+      },
       "description": {
         "pt-BR": "`overrides` recebe variáveis do contrato do tema sem o prefixo `--ms-`, como `color-primary` e `radius-field`.",
         "en-US": "`overrides` takes theme contract variables without the `--ms-` prefix, such as `color-primary` and `radius-field`.",
         "es-ES": "`overrides` recibe variables del contrato del tema sin el prefijo `--ms-`, como `color-primary` y `radius-field`."
       }
     }
-  ]
+  ],
+  "a11y": {
+    "pt-BR": "- Renderiza um `<div>` (ou o elemento de `as`) sem papel nem atributos ARIA; só aplica os atributos `data-ms-*`, `dir` e as variáveis CSS do escopo.\n- `dir=\"rtl\"` muda a direção de leitura da seção e, nos componentes que suportam, o sentido das setas do teclado.\n- `contrast=\"high\"` reforça bordas e contraste de texto só dentro do escopo; ao forçar um modo de cor ou tema diferente do resto da página, confira o contraste da seção nos dois modos.\n- O escopo não define `lang` nem traduz os textos dos componentes: para trocar o idioma use `MsProvider` com `locale` e adicione `lang` ao elemento.",
+    "en-US": "- Renders a `<div>` (or the `as` element) with no role or ARIA attributes; it only applies the `data-ms-*` attributes, `dir` and the scope's CSS variables.\n- `dir=\"rtl\"` flips the section's reading direction and, in components that support it, the direction of arrow keys.\n- `contrast=\"high\"` strengthens borders and text contrast only inside the scope; when you force a color mode or theme that differs from the rest of the page, check the section's contrast in both modes.\n- The scope sets no `lang` and doesn't translate component strings: to change the language use `MsProvider` with `locale` and add `lang` to the element.",
+    "es-ES": "- Renderiza un `<div>` (o el elemento de `as`) sin rol ni atributos ARIA; solo aplica los atributos `data-ms-*`, `dir` y las variables CSS del ámbito.\n- `dir=\"rtl\"` cambia la dirección de lectura de la sección y, en los componentes que lo admiten, el sentido de las flechas del teclado.\n- `contrast=\"high\"` refuerza bordes y contraste del texto solo dentro del ámbito; al forzar un modo de color o un tema distinto del resto de la página, comprueba el contraste de la sección en ambos modos.\n- El ámbito no define `lang` ni traduce los textos de los componentes: para cambiar el idioma usa `MsProvider` con `locale` y añade `lang` al elemento."
+  },
+  "related": ["provider", "container"]
 }

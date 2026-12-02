@@ -54,6 +54,9 @@ if (process.argv.includes("--check")) {
     ["README.md", new RegExp(`\\b${tokens} (DTCG |design )?tokens\\b`, "i")],
     ["package.json", new RegExp(`${componentDirs} accessible components`)],
     ["package.json", new RegExp(`${tokens} DTCG tokens`)],
+    ["apps/docs/src/guide/introduction.md", new RegExp(`\\b${componentDirs} Vue 3 components\\b`)],
+    ["apps/docs/src/pt/guide/introduction.md", new RegExp(`\\b${componentDirs} componentes\\b`)],
+    ["apps/docs/src/es/guide/introduction.md", new RegExp(`\\b${componentDirs} componentes\\b`)],
   ];
   const drift = expectations.filter(([file, pattern]) => !pattern.test(read(file)));
   if (drift.length > 0) {

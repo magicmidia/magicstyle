@@ -20,8 +20,8 @@ function toggle() {
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 640px">
-    <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-2xl">
+    <div class="ms-u-flex ms-u-items-center ms-u-justify-between ms-u-gap-3">
       <MsBadge variant="soft" tone="neutral">
         {{ period === "week" ? t.lastWeek : t.lastMonth }}
       </MsBadge>
@@ -30,7 +30,8 @@ function toggle() {
       </MsButton>
     </div>
     <div
-      style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px"
+      class="ms-u-grid ms-u-gap-3"
+      style="grid-template-columns: repeat(auto-fit, minmax(160px, 1fr))"
     >
       <MsCard :title="t.orders">
         <MsAnimatedNumber :value="current.orders" style="font-size: 1.75rem; font-weight: 700" />

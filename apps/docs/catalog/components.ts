@@ -516,6 +516,7 @@ export const COMPONENTS: CatalogEntry[] = [
       "es-ES":
         "Selector con calendario para fecha, rango de fechas, hora o fecha y hora, con límites mínimo y máximo.",
     },
+    apg: "grid",
   },
   {
     slug: "emoji-picker",
@@ -922,7 +923,6 @@ export const COMPONENTS: CatalogEntry[] = [
       "es-ES":
         "Barra de iconos anclada a un borde de la pantalla, con etiquetas e indicador de elemento activo.",
     },
-    apg: "toolbar",
   },
   {
     slug: "link",

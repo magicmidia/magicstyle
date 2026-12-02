@@ -31,6 +31,7 @@ export interface MsTimelineItemProps {
    * Element for the title; pick the heading level that fits the page outline, or
    * "p"/"span" when milestones should not be headings.
    * @default 'h4'
+   * @since 0.2.0
    */
   titleTag?: MsTimelineTitleTag;
 
@@ -47,12 +48,14 @@ export interface MsTimelineItemProps {
   /**
    * Fills the indicator node with the tone color (e.g. for completed milestones).
    * @default false
+   * @since 0.2.0
    */
   solid?: boolean;
 
   /**
    * Marks the current milestone: a pulsing halo on the node and `aria-current="step"`.
    * @default false
+   * @since 0.2.0
    */
   active?: boolean;
 }

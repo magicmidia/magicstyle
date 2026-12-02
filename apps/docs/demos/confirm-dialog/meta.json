@@ -4,10 +4,42 @@
     "en-US": "Use it to confirm destructive or irreversible actions before running them. The component does not close itself on confirm: handle `@confirm` and close it through `v-model:open` once the operation finishes.",
     "es-ES": "Úsalo para confirmar acciones destructivas o irreversibles antes de ejecutarlas. El componente no se cierra solo al confirmar: maneja `@confirm` y ciérralo con `v-model:open` cuando termine la operación."
   },
+  "features": [
+    {
+      "pt-BR": "Alertdialog modal com o foco inicial no botão de cancelar",
+      "en-US": "Modal alertdialog with initial focus on the cancel button",
+      "es-ES": "Alertdialog modal con el foco inicial en el botón de cancelar"
+    },
+    {
+      "pt-BR": "Oito tons que mudam o ícone e o botão de confirmação",
+      "en-US": "Eight tones that change the icon and the confirm button",
+      "es-ES": "Ocho tonos que cambian el icono y el botón de confirmación"
+    },
+    {
+      "pt-BR": "Estado loading que mostra um spinner e bloqueia o cancelamento",
+      "en-US": "Loading state that shows a spinner and blocks cancelling",
+      "es-ES": "Estado loading que muestra un spinner y bloquea la cancelación"
+    },
+    {
+      "pt-BR": "Fica aberto após confirm até você fechar com v-model:open",
+      "en-US": "Stays open after confirm until you close it with v-model:open",
+      "es-ES": "Sigue abierto tras confirm hasta que lo cierres con v-model:open"
+    },
+    {
+      "pt-BR": "Slots para ícone, título, mensagem e rodapé",
+      "en-US": "Slots for icon, title, message and footer",
+      "es-ES": "Slots para icono, título, mensaje y pie"
+    }
+  ],
+  "anatomy": "<MsConfirmDialog v-model:open=\"open\">\n  <template #icon />\n  <template #title />\n  <!-- default slot: message -->\n  <template #footer />\n</MsConfirmDialog>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "O tom padrão é `danger`; `title`, `message` e os rótulos dos botões são props.",
         "en-US": "The default tone is `danger`; `title`, `message` and the button labels are props.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "`tone` muda o ícone e a cor do botão de confirmação; um único diálogo pode servir a várias ações.",
         "en-US": "`tone` changes the icon and the confirm button color; a single dialog can serve several actions.",
@@ -50,9 +86,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Percorre os botões do diálogo sem sair dele",
+        "en-US": "Cycles through the dialog buttons without leaving it",
+        "es-ES": "Recorre los botones del diálogo sin salir de él"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Aciona o botão focado",
+        "en-US": "Activates the focused button",
+        "es-ES": "Activa el botón enfocado"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Cancela e fecha o diálogo, exceto com close-on-escape desligado ou durante loading",
+        "en-US": "Cancels and closes the dialog, unless close-on-escape is off or loading is on",
+        "es-ES": "Cancela y cierra el diálogo, salvo con close-on-escape desactivado o durante loading"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza `role=\"alertdialog\"` com `aria-modal=\"true\"`, `aria-labelledby` apontando para o título e `aria-describedby` para a mensagem.\n- Ao abrir, o foco vai para o botão de cancelar (a ação menos destrutiva) e fica preso no diálogo.\n- `Tab` / `Shift+Tab`: circulam entre os botões do diálogo.\n- `Esc`: cancela e fecha (desative com `close-on-escape=\"false\"`); fica bloqueado enquanto `loading` estiver ativo.\n- Ao fechar, o foco volta ao elemento que abriu o diálogo.",
-    "en-US": "- Renders `role=\"alertdialog\"` with `aria-modal=\"true\"`, `aria-labelledby` pointing at the title and `aria-describedby` at the message.\n- On open, focus moves to the cancel button (the least destructive action) and is trapped inside the dialog.\n- `Tab` / `Shift+Tab`: cycle through the dialog buttons.\n- `Esc`: cancels and closes (disable with `close-on-escape=\"false\"`); blocked while `loading` is on.\n- On close, focus returns to the element that opened the dialog.",
-    "es-ES": "- Renderiza `role=\"alertdialog\"` con `aria-modal=\"true\"`, `aria-labelledby` apuntando al título y `aria-describedby` al mensaje.\n- Al abrirse, el foco va al botón de cancelar (la acción menos destructiva) y queda atrapado en el diálogo.\n- `Tab` / `Shift+Tab`: recorren los botones del diálogo.\n- `Esc`: cancela y cierra (desactívalo con `close-on-escape=\"false\"`); queda bloqueado mientras `loading` esté activo.\n- Al cerrarse, el foco vuelve al elemento que abrió el diálogo."
-  }
+    "pt-BR": "- Renderiza `role=\"alertdialog\"` com `aria-modal=\"true\"`, `aria-labelledby` apontando para o título e `aria-describedby` para a mensagem; o ícone de tom fica com `aria-hidden`.\n- Ao abrir, o foco vai para o botão de cancelar (a ação menos destrutiva), fica preso dentro do diálogo e a rolagem da página é bloqueada.\n- Durante `loading`, o botão de confirmar fica ocupado, o de cancelar é desabilitado e nem `Esc` nem o clique no fundo cancelam.\n- Ao fechar, o foco volta para o elemento que abriu o diálogo. Se substituir o slot `footer`, mantenha uma ação de cancelar clara.",
+    "en-US": "- Renders `role=\"alertdialog\"` with `aria-modal=\"true\"`, `aria-labelledby` pointing at the title and `aria-describedby` at the message; the tone icon is `aria-hidden`.\n- On open, focus moves to the cancel button (the least destructive action), is trapped inside the dialog and page scrolling is locked.\n- While `loading`, the confirm button is busy, the cancel button is disabled and neither `Esc` nor a backdrop click cancels.\n- On close, focus returns to the element that opened the dialog. If you replace the `footer` slot, keep a clear cancel action.",
+    "es-ES": "- Renderiza `role=\"alertdialog\"` con `aria-modal=\"true\"`, `aria-labelledby` apuntando al título y `aria-describedby` al mensaje; el icono de tono tiene `aria-hidden`.\n- Al abrir, el foco pasa al botón de cancelar (la acción menos destructiva), queda atrapado dentro del diálogo y el desplazamiento de la página se bloquea.\n- Durante `loading`, el botón de confirmar queda ocupado, el de cancelar se deshabilita y ni `Esc` ni el clic en el fondo cancelan.\n- Al cerrar, el foco vuelve al elemento que abrió el diálogo. Si reemplazas el slot `footer`, mantén una acción de cancelar clara."
+  },
+  "related": ["dialog", "alert", "button", "drawer"]
 }

@@ -9,9 +9,9 @@ const label = ref("#10b981");
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm">
     <MsCard variant="outline" padding="md">
-      <div style="display: flex; align-items: center; gap: 12px">
+      <div class="ms-u-flex ms-u-items-center ms-u-gap-3">
         <span
           :style="{ width: '12px', height: '12px', borderRadius: '999px', background: label }"
         />

@@ -7,12 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 16px;
-      width: 100%;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"
   >
     <MsEmptyState variant="dashed" size="sm" :title="t.dashed" :description="t.noFiles" />
     <MsEmptyState variant="card" size="sm" :title="t.card" :description="t.noFiles" />

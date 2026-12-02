@@ -4,10 +4,41 @@
     "en-US": "Formats text as people type, for documents, phone numbers, dates and cards. The presets cover Brazilian formats; any other pattern can be written with `9` for each digit.",
     "es-ES": "Da formato al texto mientras se escribe, para documentos, teléfonos, fechas y tarjetas. Los presets cubren formatos brasileños; cualquier otro patrón se escribe con `9` para cada dígito."
   },
+  "features": [
+    {
+      "pt-BR": "Presets cpf, cnpj, phone, cep, date e credit-card",
+      "en-US": "cpf, cnpj, phone, cep, date and credit-card presets",
+      "es-ES": "Presets cpf, cnpj, phone, cep, date y credit-card"
+    },
+    {
+      "pt-BR": "Padrões próprios com 9 para cada dígito",
+      "en-US": "Custom patterns with 9 for each digit",
+      "es-ES": "Patrones propios con 9 para cada dígito"
+    },
+    {
+      "pt-BR": "v-model:unmasked com apenas os dígitos",
+      "en-US": "v-model:unmasked with the digits only",
+      "es-ES": "v-model:unmasked solo con los dígitos"
+    },
+    {
+      "pt-BR": "Evento complete quando o padrão é preenchido",
+      "en-US": "complete event when the pattern is filled",
+      "es-ES": "Evento complete cuando se completa el patrón"
+    },
+    {
+      "pt-BR": "Botão de limpar opcional e três tamanhos",
+      "en-US": "Optional clear button and three sizes",
+      "es-ES": "Botón de borrar opcional y tres tamaños"
+    }
+  ],
   "demos": [
     {
       "file": "Presets",
-      "title": { "pt-BR": "Presets", "en-US": "Presets", "es-ES": "Presets" },
+      "title": {
+        "pt-BR": "Presets",
+        "en-US": "Presets",
+        "es-ES": "Presets"
+      },
       "description": {
         "pt-BR": "`mask` aceita `cpf`, `cnpj`, `phone`, `cep`, `date` e `credit-card`; o padrão vira o placeholder.",
         "en-US": "`mask` accepts `cpf`, `cnpj`, `phone`, `cep`, `date` and `credit-card`; the pattern becomes the placeholder.",
@@ -67,9 +98,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o campo e, com clearable, para o botão de limpar",
+        "en-US": "Moves focus to the field and, with clearable, to the clear button",
+        "es-ES": "Mueve el foco al campo y, con clearable, al botón de borrar"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "No botão de limpar, esvazia o campo",
+        "en-US": "On the clear button, empties the field",
+        "es-ES": "En el botón de borrar, vacía el campo"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza um `input type=\"text\"` nativo; atributos como `inputmode` e `autocomplete` são repassados a ele.\n- `Tab`: move o foco para o campo e, com `clearable`, para o botão de limpar (com `aria-label` localizado).\n- Dentro de `MsField`, recebe `aria-describedby` e `aria-invalid` do campo.\n- O placeholder com o padrão não substitui um rótulo: use `MsField` ou `aria-label`.",
-    "en-US": "- Renders a native `input type=\"text\"`; attributes such as `inputmode` and `autocomplete` are forwarded to it.\n- `Tab`: moves focus to the field and, with `clearable`, to the clear button (with a localized `aria-label`).\n- Inside `MsField`, it receives `aria-describedby` and `aria-invalid` from the field.\n- The pattern placeholder does not replace a label: use `MsField` or `aria-label`.",
-    "es-ES": "- Renderiza un `input type=\"text\"` nativo; atributos como `inputmode` y `autocomplete` se le reenvían.\n- `Tab`: mueve el foco al campo y, con `clearable`, al botón de borrar (con `aria-label` localizado).\n- Dentro de `MsField`, recibe `aria-describedby` y `aria-invalid` del campo.\n- El placeholder con el patrón no reemplaza una etiqueta: usa `MsField` o `aria-label`."
-  }
+    "pt-BR": "- Renderiza um `input type=\"text\"` nativo; atributos como `inputmode` e `autocomplete` são repassados a ele.\n- O botão de limpar é um `button` nativo com `aria-label` localizado.\n- Dentro de `MsField`, recebe o id do rótulo, `aria-describedby` e `aria-invalid` do campo; `invalid` também aplica `aria-invalid`.\n- O placeholder com o padrão não substitui um rótulo: use `MsField` ou `aria-label`.",
+    "en-US": "- Renders a native `input type=\"text\"`; attributes such as `inputmode` and `autocomplete` are forwarded to it.\n- The clear button is a native `button` with a localized `aria-label`.\n- Inside `MsField`, it receives the label id, `aria-describedby` and `aria-invalid` from the field; `invalid` also sets `aria-invalid`.\n- The pattern placeholder does not replace a label: use `MsField` or `aria-label`.",
+    "es-ES": "- Renderiza un `input type=\"text\"` nativo; atributos como `inputmode` y `autocomplete` se le reenvían.\n- El botón de borrar es un `button` nativo con `aria-label` localizado.\n- Dentro de `MsField`, recibe el id de la etiqueta, `aria-describedby` y `aria-invalid` del campo; `invalid` también aplica `aria-invalid`.\n- El placeholder con el patrón no reemplaza una etiqueta: usa `MsField` o `aria-label`."
+  },
+  "related": ["input", "pin-input", "field", "date-picker"]
 }

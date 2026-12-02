@@ -4,10 +4,42 @@
     "en-US": "Structured list of items with a title, description and leading and trailing content. Use it for members, features, settings and secondary navigation.",
     "es-ES": "Lista estructurada de elementos con título, descripción y contenido a la izquierda y a la derecha. Úsala para miembros, funciones, configuración y navegación secundaria."
   },
+  "features": [
+    {
+      "pt-BR": "Itens com título, descrição e slots de início e fim",
+      "en-US": "Items with title, description and leading and trailing slots",
+      "es-ES": "Elementos con título, descripción y slots inicial y final"
+    },
+    {
+      "pt-BR": "Quatro variantes (default, bordered, divided e separated) e três tamanhos",
+      "en-US": "Four variants (default, bordered, divided and separated) and three sizes",
+      "es-ES": "Cuatro variantes (default, bordered, divided y separated) y tres tamaños"
+    },
+    {
+      "pt-BR": "Grupos rotulados com MsListGroup",
+      "en-US": "Labelled groups with MsListGroup",
+      "es-ES": "Grupos etiquetados con MsListGroup"
+    },
+    {
+      "pt-BR": "Itens interativos focáveis, ativos ou desabilitados",
+      "en-US": "Focusable interactive, active or disabled items",
+      "es-ES": "Elementos interactivos enfocables, activos o deshabilitados"
+    },
+    {
+      "pt-BR": "Modo selectable com role=\"listbox\" e navegação por setas",
+      "en-US": "selectable mode with role=\"listbox\" and arrow-key navigation",
+      "es-ES": "Modo selectable con role=\"listbox\" y navegación con flechas"
+    }
+  ],
+  "anatomy": "<MsList>\n  <MsListItem title=\"…\" description=\"…\">\n    <template #leading />\n    <template #trailing />\n  </MsListItem>\n  <MsListGroup title=\"…\">\n    <MsListItem />\n  </MsListGroup>\n</MsList>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Cada `MsListItem` recebe `title` e `description`.",
         "en-US": "Each `MsListItem` takes a `title` and a `description`.",
@@ -42,7 +74,11 @@
     },
     {
       "file": "Separated",
-      "title": { "pt-BR": "Separada", "en-US": "Separated", "es-ES": "Separada" },
+      "title": {
+        "pt-BR": "Separada",
+        "en-US": "Separated",
+        "es-ES": "Separada"
+      },
       "description": {
         "pt-BR": "`variant=\"separated\"` transforma cada item em um cartão próprio, com espaço entre eles.",
         "en-US": "`variant=\"separated\"` turns each item into its own card, with space between them.",
@@ -76,9 +112,44 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Entra na lista selectable pela opção selecionada (ou a primeira habilitada) e foca itens interactive",
+        "en-US": "Enters a selectable list at the selected option (or the first enabled one) and focuses interactive items",
+        "es-ES": "Entra en la lista selectable por la opción seleccionada (o la primera habilitada) y enfoca los elementos interactive"
+      }
+    },
+    {
+      "keys": ["↑", "↓"],
+      "action": {
+        "pt-BR": "Move o foco para a opção habilitada anterior ou seguinte (selectable)",
+        "en-US": "Moves focus to the previous or next enabled option (selectable)",
+        "es-ES": "Mueve el foco a la opción habilitada anterior o siguiente (selectable)"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Move o foco para a primeira ou a última opção habilitada (selectable)",
+        "en-US": "Moves focus to the first or last enabled option (selectable)",
+        "es-ES": "Mueve el foco a la primera o la última opción habilitada (selectable)"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Ativa o item ou a opção focada, disparando click",
+        "en-US": "Activates the focused item or option, firing click",
+        "es-ES": "Activa el elemento o la opción enfocada y dispara click"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- `MsList` renderiza `<ul role=\"list\">` e cada item um `<li>`.\n- Itens `interactive` recebem `tabindex=\"0\"`; `Enter` e `Espaço` disparam `click`. `active` vira `aria-current=\"true\"` e `disabled` vira `aria-disabled=\"true\"`.\n- `MsListGroup` é um `<li>` com uma lista aninhada `role=\"group\"`, rotulada pelo cabeçalho via `aria-labelledby`.\n- Com `selectable`, a lista vira `role=\"listbox\"` e os itens `role=\"option\"` com `aria-selected`:\n- `Tab`: entra na opção selecionada (ou na lista, que passa o foco para a primeira opção).\n- `↑` / `↓`: movem o foco entre as opções habilitadas; `Home` / `End` vão para a primeira e a última.\n- `Enter` / `Espaço`: ativam a opção focada.",
-    "en-US": "- `MsList` renders `<ul role=\"list\">` and each item an `<li>`.\n- `interactive` items get `tabindex=\"0\"`; `Enter` and `Space` fire `click`. `active` becomes `aria-current=\"true\"` and `disabled` becomes `aria-disabled=\"true\"`.\n- `MsListGroup` is an `<li>` holding a nested `role=\"group\"` list, labeled by its header through `aria-labelledby`.\n- With `selectable`, the list becomes a `role=\"listbox\"` and items become `role=\"option\"` with `aria-selected`:\n- `Tab`: moves to the selected option (or to the list, which forwards focus to the first option).\n- `↑` / `↓`: move focus between enabled options; `Home` / `End` jump to the first and last.\n- `Enter` / `Space`: activate the focused option.",
-    "es-ES": "- `MsList` renderiza `<ul role=\"list\">` y cada elemento un `<li>`.\n- Los elementos `interactive` reciben `tabindex=\"0\"`; `Enter` y `Espacio` disparan `click`. `active` pasa a `aria-current=\"true\"` y `disabled` a `aria-disabled=\"true\"`.\n- `MsListGroup` es un `<li>` con una lista anidada `role=\"group\"`, etiquetada por su encabezado mediante `aria-labelledby`.\n- Con `selectable`, la lista pasa a `role=\"listbox\"` y los elementos a `role=\"option\"` con `aria-selected`:\n- `Tab`: va a la opción seleccionada (o a la lista, que pasa el foco a la primera opción).\n- `↑` / `↓`: mueven el foco entre las opciones habilitadas; `Home` / `End` saltan a la primera y la última.\n- `Enter` / `Espacio`: activan la opción enfocada."
-  }
+    "pt-BR": "- `MsList` renderiza `<ul role=\"list\">` e cada item um `<li>`.\n- Itens `interactive` recebem `tabindex=\"0\"`. `active` vira `aria-current=\"true\"` e `disabled` vira `aria-disabled=\"true\"` (o item sai da ordem de foco).\n- `MsListGroup` é um `<li>` com uma lista aninhada `role=\"group\"`, rotulada pelo cabeçalho via `aria-labelledby`.\n- Com `selectable`, a lista vira `role=\"listbox\"` com um único ponto de parada de `Tab`, e os itens viram `role=\"option\"` com `aria-selected` (a partir de `active`). A seleção é controlada por você: atualize `active` no `@click`.\n- A navegação por setas não dá a volta: para na primeira e na última opção. Dê um nome à lista (`aria-label` ou `aria-labelledby`) quando ela for `selectable`.",
+    "en-US": "- `MsList` renders `<ul role=\"list\">` and each item an `<li>`.\n- `interactive` items get `tabindex=\"0\"`. `active` becomes `aria-current=\"true\"` and `disabled` becomes `aria-disabled=\"true\"` (the item leaves the focus order).\n- `MsListGroup` is an `<li>` holding a nested `role=\"group\"` list, labeled by its header through `aria-labelledby`.\n- With `selectable`, the list becomes a `role=\"listbox\"` with a single `Tab` stop, and items become `role=\"option\"` with `aria-selected` (from `active`). You control the selection: update `active` in `@click`.\n- Arrow-key navigation doesn't wrap: it stops at the first and last option. Give the list a name (`aria-label` or `aria-labelledby`) when it is `selectable`.",
+    "es-ES": "- `MsList` renderiza `<ul role=\"list\">` y cada elemento un `<li>`.\n- Los elementos `interactive` reciben `tabindex=\"0\"`. `active` pasa a `aria-current=\"true\"` y `disabled` a `aria-disabled=\"true\"` (el elemento sale del orden de foco).\n- `MsListGroup` es un `<li>` con una lista anidada `role=\"group\"`, etiquetada por su encabezado mediante `aria-labelledby`.\n- Con `selectable`, la lista pasa a `role=\"listbox\"` con una única parada de `Tab`, y los elementos a `role=\"option\"` con `aria-selected` (a partir de `active`). Tú controlas la selección: actualiza `active` en `@click`.\n- La navegación con flechas no da la vuelta: se detiene en la primera y la última opción. Da un nombre a la lista (`aria-label` o `aria-labelledby`) cuando sea `selectable`."
+  },
+  "related": ["table", "tree", "sidebar-menu"]
 }

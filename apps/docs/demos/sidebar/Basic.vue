@@ -31,9 +31,8 @@ const activeLabel = computed(
 
 <template>
   <div
+    class="ms-u-flex ms-u-w-full"
     style="
-      display: flex;
-      width: 100%;
       max-width: 760px;
       height: 400px;
       overflow: hidden;
@@ -50,16 +49,16 @@ const activeLabel = computed(
       <template #footer>
         <div class="ms-u-flex ms-u-items-center ms-u-gap-2">
           <MsAvatar size="sm" :name="t.userName" status="online" />
-          <div style="display: grid; font-size: var(--ms-typography-size-sm)">
+          <div class="ms-u-grid ms-u-text-sm">
             <span class="ms-u-font-medium">{{ t.userName }}</span>
             <span class="ms-u-text-muted">{{ t.userEmail }}</span>
           </div>
         </div>
       </template>
     </MsSidebar>
-    <main style="flex: 1; padding: 24px">
-      <h3 style="margin: 0 0 8px">{{ activeLabel }}</h3>
-      <p class="ms-u-text-muted" style="margin: 0">{{ t.contentHint }}</p>
+    <main class="ms-u-flex-1" style="padding: 24px">
+      <h3 class="ms-u-m-0 ms-u-mb-2">{{ activeLabel }}</h3>
+      <p class="ms-u-text-muted ms-u-m-0">{{ t.contentHint }}</p>
     </main>
   </div>
 </template>

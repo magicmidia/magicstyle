@@ -4,10 +4,41 @@
     "en-US": "Shortens long text with an ellipsis at the end, after several lines or in the middle, while keeping the full text accessible.",
     "es-ES": "Acorta textos largos con puntos suspensivos al final, después de varias líneas o en el medio, manteniendo accesible el texto completo."
   },
+  "features": [
+    {
+      "pt-BR": "Reticências no fim de uma linha ou após várias linhas",
+      "en-US": "Ellipsis at the end of one line or after several lines",
+      "es-ES": "Puntos suspensivos al final de una línea o tras varias líneas"
+    },
+    {
+      "pt-BR": "Corte no meio que mantém visíveis os últimos caracteres",
+      "en-US": "Middle truncation that keeps the last characters visible",
+      "es-ES": "Recorte en el medio que mantiene visibles los últimos caracteres"
+    },
+    {
+      "pt-BR": "Botão ver mais/ver menos com v-model:expanded, só quando o texto transborda",
+      "en-US": "Show more/less toggle with v-model:expanded, only when the text overflows",
+      "es-ES": "Botón ver más/ver menos con v-model:expanded, solo cuando el texto desborda"
+    },
+    {
+      "pt-BR": "Texto completo como dica nativa (title) enquanto recolhido",
+      "en-US": "Full text as a native title tooltip while collapsed",
+      "es-ES": "Texto completo como sugerencia nativa (title) mientras está plegado"
+    },
+    {
+      "pt-BR": "Rótulos do botão personalizáveis ou traduzidos",
+      "en-US": "Custom or translated toggle labels",
+      "es-ES": "Etiquetas del botón personalizables o traducidas"
+    }
+  ],
   "demos": [
     {
       "file": "SingleLine",
-      "title": { "pt-BR": "Uma linha", "en-US": "Single line", "es-ES": "Una línea" },
+      "title": {
+        "pt-BR": "Uma linha",
+        "en-US": "Single line",
+        "es-ES": "Una línea"
+      },
       "description": {
         "pt-BR": "Por padrão, `text` fica em uma linha com reticências no fim e o texto completo aparece no `title` nativo ao passar o cursor (`show-tooltip`).",
         "en-US": "By default, `text` stays on one line with an ending ellipsis, and the full text shows in the native `title` on hover (`show-tooltip`).",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Middle",
-      "title": { "pt-BR": "No meio", "en-US": "Middle", "es-ES": "En el medio" },
+      "title": {
+        "pt-BR": "No meio",
+        "en-US": "Middle",
+        "es-ES": "En el medio"
+      },
       "description": {
         "pt-BR": "`position=\"middle\"` preserva o final do texto (`middle-chars` caracteres), ideal para nomes de arquivo, caminhos e hashes.",
         "en-US": "`position=\"middle\"` keeps the end of the text (`middle-chars` characters), ideal for file names, paths and hashes.",
@@ -37,9 +72,20 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Expande ou recolhe o texto quando o botão ver mais/ver menos está focado",
+        "en-US": "Expands or collapses the text when the show more/less button has focus",
+        "es-ES": "Expande o pliega el texto cuando el botón ver más/ver menos tiene el foco"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O corte é feito só com CSS: o texto completo continua no DOM e é lido integralmente por leitores de tela.\n- O `title` nativo usado como dica não aparece com foco do teclado nem em telas de toque; não dependa dele para informação essencial.\n- Com `expandable`, o botão é um `<button>` nativo (`Tab` para focar, `Enter` / `Espaço` para alternar), mas não expõe `aria-expanded`, e aparece mesmo quando o texto não chega a ser cortado.",
-    "en-US": "- Truncation is CSS-only: the full text stays in the DOM and is read in full by screen readers.\n- The native `title` used as a tooltip doesn't show on keyboard focus or on touch screens; don't rely on it for essential information.\n- With `expandable`, the toggle is a native `<button>` (`Tab` to focus, `Enter` / `Space` to toggle), but it doesn't expose `aria-expanded`, and it shows even when the text isn't actually truncated.",
-    "es-ES": "- El recorte se hace solo con CSS: el texto completo sigue en el DOM y los lectores de pantalla lo leen entero.\n- El `title` nativo usado como sugerencia no aparece con el foco del teclado ni en pantallas táctiles; no dependas de él para información esencial.\n- Con `expandable`, el botón es un `<button>` nativo (`Tab` para enfocar, `Enter` / `Espacio` para alternar), pero no expone `aria-expanded` y aparece aunque el texto no llegue a recortarse."
-  }
+    "pt-BR": "- O corte é feito só com CSS: o texto completo continua no DOM e é lido integralmente por leitores de tela.\n- O `title` nativo usado como dica não aparece com foco do teclado nem em telas de toque; não dependa dele para informação essencial.\n- Com `expandable`, o botão é um `<button>` nativo com `aria-expanded` e `aria-controls`. Ele só aparece depois da montagem e quando o texto realmente é cortado, então não existe no HTML do servidor.",
+    "en-US": "- Truncation is CSS-only: the full text stays in the DOM and is read in full by screen readers.\n- The native `title` used as a tooltip doesn't show on keyboard focus or on touch screens; don't rely on it for essential information.\n- With `expandable`, the toggle is a native `<button>` with `aria-expanded` and `aria-controls`. It only appears after mount and when the text is actually truncated, so it isn't in the server-rendered HTML.",
+    "es-ES": "- El recorte se hace solo con CSS: el texto completo sigue en el DOM y los lectores de pantalla lo leen entero.\n- El `title` nativo usado como sugerencia no aparece con el foco del teclado ni en pantallas táctiles; no dependas de él para información esencial.\n- Con `expandable`, el botón es un `<button>` nativo con `aria-expanded` y `aria-controls`. Solo aparece después del montaje y cuando el texto realmente se recorta, así que no está en el HTML del servidor."
+  },
+  "related": ["collapse", "tooltip", "code"]
 }

@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <p style="max-width: 520px; line-height: 2">
+  <p class="ms-u-max-w-lg" style="line-height: 2">
     {{ t.pressBefore }} <MsKbd>⌘</MsKbd> <MsKbd>K</MsKbd> {{ t.pressMiddle }} <MsKbd>Esc</MsKbd>
     {{ t.pressAfter }}
   </p>

@@ -19,11 +19,15 @@ export interface MsCardProps {
    * @default false
    */
   interactive?: boolean;
-  /** Renders the card as an `<a href>` link card (hover/focus styling, no button semantics). */
+  /**
+   * Renders the card as an `<a href>` link card (hover/focus styling, no button semantics).
+   * @since 0.2.0
+   */
   href?: string;
   /**
    * Root element tag or component (e.g. `"article"`, `"section"`, `RouterLink` with `to`).
    * Ignored when `href` is set. @default "div"
+   * @since 0.2.0
    */
   as?: string | Component;
   /** Subtle lift and elevation on hover. @default false */

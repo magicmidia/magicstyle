@@ -15,7 +15,7 @@ const steps = computed(() => [
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 560px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-xl">
     <MsCarousel
       v-model="step"
       :total-slides="steps.length"
@@ -24,13 +24,13 @@ const steps = computed(() => [
       :show-indicators="false"
     >
       <MsCarouselSlide v-for="item in steps" :key="item.title">
-        <div style="display: grid; gap: 8px; padding: 32px; max-width: 420px; text-align: center">
+        <div class="ms-u-grid ms-u-gap-2 ms-u-max-w-md ms-u-text-center" style="padding: 32px">
           <strong style="font-size: 1.25rem">{{ item.title }}</strong>
           <span style="opacity: 0.75">{{ item.text }}</span>
         </div>
       </MsCarouselSlide>
     </MsCarousel>
-    <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+    <div class="ms-u-flex ms-u-items-center ms-u-justify-between ms-u-gap-3">
       <MsButton variant="outline" tone="neutral" :disabled="step === 0" @click="step--">
         {{ t.back }}
       </MsButton>

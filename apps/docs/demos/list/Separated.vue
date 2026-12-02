@@ -11,7 +11,7 @@ const support = ref(true);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 480px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsList variant="separated">
       <MsListItem :title="t.feature1" :description="t.feature1Desc">
         <template #trailing>

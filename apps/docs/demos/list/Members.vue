@@ -16,7 +16,7 @@ const members = computed<{ name: string; email: string; role: string; tone: Tone
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 480px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsList variant="bordered">
       <MsListItem
         v-for="member in members"

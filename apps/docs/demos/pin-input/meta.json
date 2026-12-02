@@ -4,10 +4,41 @@
     "en-US": "Use it for short fixed-length codes, such as two-step verification, PINs or vouchers. Focus advances automatically and pasting the whole code fills every box.",
     "es-ES": "Úsalo para códigos cortos de longitud fija, como verificación en dos pasos, PIN o cupones. El foco avanza solo y pegar el código completo llena todas las casillas."
   },
+  "features": [
+    {
+      "pt-BR": "Número de caixas configurável com o código completo no v-model",
+      "en-US": "Configurable number of boxes with the full code in v-model",
+      "es-ES": "Número de casillas configurable con el código completo en v-model"
+    },
+    {
+      "pt-BR": "Foco avança sozinho e colar preenche todas as caixas",
+      "en-US": "Focus advances automatically and pasting fills every box",
+      "es-ES": "El foco avanza solo y pegar llena todas las casillas"
+    },
+    {
+      "pt-BR": "Modos numérico ou alfanumérico",
+      "en-US": "Numeric or alphanumeric modes",
+      "es-ES": "Modos numérico o alfanumérico"
+    },
+    {
+      "pt-BR": "Caracteres ocultos com mask e separador entre caixas",
+      "en-US": "Hidden characters with mask and a separator between boxes",
+      "es-ES": "Caracteres ocultos con mask y separador entre casillas"
+    },
+    {
+      "pt-BR": "Evento complete quando todas as caixas estão preenchidas",
+      "en-US": "complete event once every box is filled",
+      "es-ES": "Evento complete cuando todas las casillas están llenas"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Quatro caixas numéricas por padrão, com o código combinado em `v-model`.",
         "en-US": "Four numeric boxes by default, with the combined code in `v-model`.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Masked",
-      "title": { "pt-BR": "Mascarado", "en-US": "Masked", "es-ES": "Enmascarado" },
+      "title": {
+        "pt-BR": "Mascarado",
+        "en-US": "Masked",
+        "es-ES": "Enmascarado"
+      },
       "description": {
         "pt-BR": "`mask` esconde os caracteres digitados, como em um campo de senha.",
         "en-US": "`mask` hides the typed characters, like a password field.",
@@ -63,9 +98,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Percorre as caixas",
+        "en-US": "Moves through the boxes",
+        "es-ES": "Recorre las casillas"
+      }
+    },
+    {
+      "keys": ["←", "→"],
+      "action": {
+        "pt-BR": "Move o foco para a caixa vizinha",
+        "en-US": "Moves focus to the neighboring box",
+        "es-ES": "Mueve el foco a la casilla vecina"
+      }
+    },
+    {
+      "keys": ["Backspace"],
+      "action": {
+        "pt-BR": "Apaga a caixa atual ou, se estiver vazia, volta para a anterior e a apaga",
+        "en-US": "Clears the current box or, if it is empty, moves back to the previous one and clears it",
+        "es-ES": "Borra la casilla actual o, si está vacía, vuelve a la anterior y la borra"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O contêiner tem `role=\"group\"` e, dentro de `MsField`, recebe `aria-labelledby` com o rótulo do campo.\n- Cada caixa é um `input` com `aria-label` localizado indicando a posição (por exemplo, dígito 2 de 6).\n- `Tab`: percorre as caixas.\n- `Seta para esquerda`/`Seta para direita`: movem o foco entre caixas vizinhas.\n- `Backspace`: apaga a caixa atual ou, se estiver vazia, volta para a anterior e a apaga.\n- Colar um código preenche as caixas a partir da primeira.",
-    "en-US": "- The container has `role=\"group\"` and, inside `MsField`, gets `aria-labelledby` with the field label.\n- Each box is an `input` with a localized `aria-label` giving its position (for example, digit 2 of 6).\n- `Tab`: moves through the boxes.\n- `Arrow Left`/`Arrow Right`: move focus to the neighboring box.\n- `Backspace`: clears the current box or, if it is empty, moves back to the previous one and clears it.\n- Pasting a code fills the boxes starting from the first one.",
-    "es-ES": "- El contenedor tiene `role=\"group\"` y, dentro de `MsField`, recibe `aria-labelledby` con la etiqueta del campo.\n- Cada casilla es un `input` con `aria-label` localizado que indica su posición (por ejemplo, dígito 2 de 6).\n- `Tab`: recorre las casillas.\n- `Flecha izquierda`/`Flecha derecha`: mueven el foco a la casilla vecina.\n- `Retroceso`: borra la casilla actual o, si está vacía, vuelve a la anterior y la borra.\n- Pegar un código llena las casillas a partir de la primera."
-  }
+    "pt-BR": "- O contêiner tem `role=\"group\"` e, dentro de `MsField`, recebe `aria-labelledby` com o rótulo do campo e `aria-describedby`.\n- Cada caixa é um `input` com `aria-label` localizado indicando a posição (por exemplo, dígito 2 de 6) e `inputmode` numérico no modo `numeric`.\n- Digitar um caractere válido leva o foco à próxima caixa; colar um código preenche as caixas a partir da primeira.\n- O separador é decorativo (`aria-hidden`); com `mask`, as caixas usam `type=\"password\"`.",
+    "en-US": "- The container has `role=\"group\"` and, inside `MsField`, gets `aria-labelledby` with the field label and `aria-describedby`.\n- Each box is an `input` with a localized `aria-label` giving its position (for example, digit 2 of 6) and a numeric `inputmode` in `numeric` mode.\n- Typing a valid character moves focus to the next box; pasting a code fills the boxes starting from the first one.\n- The separator is decorative (`aria-hidden`); with `mask`, the boxes use `type=\"password\"`.",
+    "es-ES": "- El contenedor tiene `role=\"group\"` y, dentro de `MsField`, recibe `aria-labelledby` con la etiqueta del campo y `aria-describedby`.\n- Cada casilla es un `input` con `aria-label` localizado que indica su posición (por ejemplo, dígito 2 de 6) e `inputmode` numérico en el modo `numeric`.\n- Escribir un carácter válido lleva el foco a la siguiente casilla; pegar un código llena las casillas a partir de la primera.\n- El separador es decorativo (`aria-hidden`); con `mask`, las casillas usan `type=\"password\"`."
+  },
+  "related": ["masked-input", "input", "password-input", "field"]
 }

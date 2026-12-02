@@ -9,7 +9,7 @@ const terms = ref(t.termsValue);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 420px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-md">
     <MsField :label="t.reason" :error="reason.trim().length < 20 ? t.reasonError : undefined">
       <MsTextarea v-model="reason" :placeholder="t.reasonPlaceholder" />
     </MsField>

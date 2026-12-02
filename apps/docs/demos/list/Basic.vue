@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 480px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsList>
       <MsListItem :title="t.feature1" :description="t.feature1Desc" />
       <MsListItem :title="t.feature2" :description="t.feature2Desc" />

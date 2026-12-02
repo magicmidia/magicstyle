@@ -72,7 +72,7 @@ const variant = { paid: "soft", pending: "outline", failed: "soft" } as const;
         :description="props.copy.signUpHint"
       >
         <form class="landing-stack" @submit.prevent>
-          <MsField label="E-mail">
+          <MsField :label="props.copy.emailLabel">
             <MsInput v-model="email" type="email" :placeholder="props.copy.email" />
           </MsField>
           <MsField :label="props.copy.password">
@@ -105,7 +105,9 @@ const variant = { paid: "soft", pending: "outline", failed: "soft" } as const;
         <MsCard :title="props.copy.team" :description="props.copy.teamHint">
           <div class="landing-preview__team">
             <MsAvatarGroup :items="team" :max="4" size="md" bordered />
-            <MsButton size="sm" variant="outline" tone="neutral">+</MsButton>
+            <MsButton size="sm" variant="outline" tone="neutral" :aria-label="props.copy.invite"
+              >+</MsButton
+            >
           </div>
         </MsCard>
 
@@ -123,9 +125,9 @@ const variant = { paid: "soft", pending: "outline", failed: "soft" } as const;
         <MsTable hoverable>
           <MsTableHead>
             <MsTableRow>
-              <MsTableHeaderCell>E-mail</MsTableHeaderCell>
-              <MsTableHeaderCell>Status</MsTableHeaderCell>
-              <MsTableHeaderCell align="right">Total</MsTableHeaderCell>
+              <MsTableHeaderCell>{{ props.copy.columns.email }}</MsTableHeaderCell>
+              <MsTableHeaderCell>{{ props.copy.columns.status }}</MsTableHeaderCell>
+              <MsTableHeaderCell align="right">{{ props.copy.columns.total }}</MsTableHeaderCell>
             </MsTableRow>
           </MsTableHead>
           <MsTableBody>

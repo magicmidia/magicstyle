@@ -14,20 +14,12 @@ const nodes = computed(() => [
 
 <template>
   <MsCanvas pattern="dots" :size="16" interactive style="max-width: 760px; min-height: 320px">
-    <div
-      style="
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: center;
-        gap: 12px;
-      "
-    >
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-justify-center ms-u-gap-3">
       <template v-for="(node, index) in nodes" :key="node.id">
         <MsCard variant="raised" padding="sm" style="width: 180px">
           <MsTag size="sm" tone="primary">{{ node.tag }}</MsTag>
           <div class="ms-u-font-semibold ms-u-mt-2">{{ node.title }}</div>
-          <div class="ms-u-text-muted" style="font-size: var(--ms-typography-size-sm)">
+          <div class="ms-u-text-muted ms-u-text-sm">
             {{ node.detail }}
           </div>
         </MsCard>

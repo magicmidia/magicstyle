@@ -6,8 +6,8 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-4">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
       <MsIconButton size="xs" variant="outline" tone="neutral" :label="t.add">
         <svg
           width="12"
@@ -74,7 +74,7 @@ const t = useDemoStrings(strings);
         </svg>
       </MsIconButton>
     </div>
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
       <MsIconButton shape="square" :label="t.add">
         <svg
           width="16"

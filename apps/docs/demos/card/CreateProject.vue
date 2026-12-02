@@ -16,8 +16,8 @@ const frameworks = computed(() => [
 </script>
 
 <template>
-  <MsCard :title="t.createTitle" :description="t.createDesc" style="width: 100%; max-width: 360px">
-    <form style="display: grid; gap: 16px" @submit.prevent>
+  <MsCard :title="t.createTitle" :description="t.createDesc" class="ms-u-w-full ms-u-max-w-sm">
+    <form class="ms-u-grid ms-u-gap-4" @submit.prevent>
       <MsField :label="t.name">
         <MsInput v-model="name" :placeholder="t.namePlaceholder" />
       </MsField>

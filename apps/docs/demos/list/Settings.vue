@@ -8,7 +8,7 @@ const current = ref("profile");
 </script>
 
 <template>
-  <nav :aria-label="t.settingsNav" style="width: 100%; max-width: 320px">
+  <nav :aria-label="t.settingsNav" class="ms-u-w-full ms-u-max-w-xs">
     <MsList size="sm">
       <MsListGroup :title="t.accountGroup">
         <MsListItem

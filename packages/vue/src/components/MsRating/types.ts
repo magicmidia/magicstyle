@@ -7,6 +7,7 @@ export interface MsRatingProps {
   /**
    * Semantic tone.
    * @default 'warning'
+   * @since 0.2.0
    */
   tone?: MsRatingTone;
 

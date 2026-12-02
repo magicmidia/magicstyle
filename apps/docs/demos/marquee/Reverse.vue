@@ -9,7 +9,7 @@ const topics = computed(() => [t.topic1, t.topic2, t.topic3, t.topic4, t.topic5,
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full">
     <MsMarquee :speed="30" gap="0.75rem">
       <MsTag v-for="topic in topics" :key="topic" tone="primary" shape="pill">{{ topic }}</MsTag>
     </MsMarquee>

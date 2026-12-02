@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="max-width: 560px">
+  <div class="ms-u-max-w-xl">
     <MsBlockquote
       variant="card"
       tone="primary"

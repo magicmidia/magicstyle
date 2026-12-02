@@ -17,8 +17,8 @@ function send() {
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 520px">
-    <div style="display: grid; gap: 12px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-lg">
+    <div class="ms-u-grid ms-u-gap-3">
       <MsChatBubble :name="t.botName" timestamp="14:02" tone="info">
         <template #avatar>
           <MsAvatar :name="t.botName" tone="primary" size="sm" />
@@ -36,12 +36,12 @@ function send() {
         {{ message }}
       </MsChatBubble>
     </div>
-    <form style="display: flex; gap: 8px" @submit.prevent="send">
+    <form class="ms-u-flex ms-u-gap-2" @submit.prevent="send">
       <MsInput
         v-model="draft"
         :placeholder="t.placeholder"
         :aria-label="t.placeholder"
-        style="flex: 1"
+        class="ms-u-flex-1"
       />
       <MsButton type="submit">{{ t.send }}</MsButton>
     </form>

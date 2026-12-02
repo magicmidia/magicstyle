@@ -15,20 +15,12 @@ const stats = computed(() => [
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 16px;
-      width: 100%;
-      max-width: 820px;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); max-width: 820px"
   >
     <MsCard v-for="stat in stats" :key="stat.label" variant="outline" padding="md">
       <template #title>
-        <span
-          class="ms-u-text-muted ms-u-font-medium"
-          style="font-size: var(--ms-typography-size-sm)"
-        >
+        <span class="ms-u-text-muted ms-u-font-medium ms-u-text-sm">
           {{ stat.label }}
         </span>
       </template>

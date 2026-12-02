@@ -4,10 +4,41 @@
     "en-US": "Use the FAB for the most important action on a screen, especially in mobile layouts. It stays fixed to a viewport corner; in the demos below, a container with `transform` keeps it inside the frame.",
     "es-ES": "Usa el FAB para la acción más importante de una pantalla, sobre todo en diseños móviles. Queda fijo en una esquina de la ventana; en las demos de abajo, un contenedor con `transform` lo mantiene dentro del marco."
   },
+  "features": [
+    {
+      "pt-BR": "Fixo em um de quatro cantos da viewport",
+      "en-US": "Fixed to one of four viewport corners",
+      "es-ES": "Fijo en una de las cuatro esquinas de la ventana"
+    },
+    {
+      "pt-BR": "FAB estendido com rótulo ao lado do ícone",
+      "en-US": "Extended FAB with a label next to the icon",
+      "es-ES": "FAB extendido con etiqueta junto al icono"
+    },
+    {
+      "pt-BR": "Speed dial com ações secundárias e evento action-click",
+      "en-US": "Speed dial with secondary actions and an action-click event",
+      "es-ES": "Speed dial con acciones secundarias y evento action-click"
+    },
+    {
+      "pt-BR": "Speed dial fecha com Esc ou clique fora",
+      "en-US": "Speed dial closes on Esc or outside click",
+      "es-ES": "El speed dial se cierra con Esc o al hacer clic fuera"
+    },
+    {
+      "pt-BR": "Ícone substituível pelo slot icon",
+      "en-US": "Icon replaceable through the icon slot",
+      "es-ES": "Icono reemplazable mediante el slot icon"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Substitua o ícone pelo slot `icon` e inclua um texto com `ms-visually-hidden` para dar nome acessível ao botão.",
         "en-US": "Replace the icon through the `icon` slot and include text with `ms-visually-hidden` to give the button an accessible name.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Extended",
-      "title": { "pt-BR": "Estendido", "en-US": "Extended", "es-ES": "Extendido" },
+      "title": {
+        "pt-BR": "Estendido",
+        "en-US": "Extended",
+        "es-ES": "Extendido"
+      },
       "description": {
         "pt-BR": "Com `label`, o FAB mostra o texto ao lado do ícone, o que deixa a ação mais clara.",
         "en-US": "With `label`, the FAB shows text next to the icon, which makes the action clearer.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "SpeedDial",
-      "title": { "pt-BR": "Speed dial", "en-US": "Speed dial", "es-ES": "Speed dial" },
+      "title": {
+        "pt-BR": "Speed dial",
+        "en-US": "Speed dial",
+        "es-ES": "Speed dial"
+      },
       "description": {
         "pt-BR": "Com `actions`, o clique abre ações secundárias; `action-click` informa qual foi escolhida e fecha o menu.",
         "en-US": "With `actions`, a click opens secondary actions; `action-click` reports which one was chosen and closes the dial.",
@@ -34,7 +73,11 @@
     },
     {
       "file": "Positions",
-      "title": { "pt-BR": "Posições", "en-US": "Positions", "es-ES": "Posiciones" },
+      "title": {
+        "pt-BR": "Posições",
+        "en-US": "Positions",
+        "es-ES": "Posiciones"
+      },
       "description": {
         "pt-BR": "`position` ancora o botão em `bottom-right` (padrão), `bottom-left`, `top-right` ou `top-left`.",
         "en-US": "`position` anchors the button to `bottom-right` (default), `bottom-left`, `top-right` or `top-left`.",
@@ -42,9 +85,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Move o foco entre o botão principal e as ações abertas",
+        "en-US": "Moves focus between the main button and the open actions",
+        "es-ES": "Mueve el foco entre el botón principal y las acciones abiertas"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Ativa o botão principal ou a ação focada; com ações, abre ou fecha o speed dial",
+        "en-US": "Activates the main button or the focused action; with actions, opens or closes the speed dial",
+        "es-ES": "Activa el botón principal o la acción enfocada; con acciones, abre o cierra el speed dial"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o speed dial e devolve o foco ao botão principal",
+        "en-US": "Closes the speed dial and returns focus to the main button",
+        "es-ES": "Cierra el speed dial y devuelve el foco al botón principal"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O FAB e as ações do speed dial são `<button>` nativos: `Tab` foca e `Enter`/`Espaço` ativam.\n- Com `actions`, o botão principal expõe `aria-expanded`; cada ação recebe `aria-label` e `title` a partir de `label`.\n- Atributos como `aria-label` passados ao `MsFab` vão para o contêiner, não para o botão: dê nome ao FAB com `label` ou com texto oculto no slot `icon`.\n- O speed dial não fecha com `Esc` nem ao clicar fora; clique de novo no botão principal para fechá-lo.",
-    "en-US": "- The FAB and the speed-dial actions are native `<button>` elements: `Tab` focuses and `Enter`/`Space` activate.\n- With `actions`, the main button exposes `aria-expanded`; each action gets `aria-label` and `title` from `label`.\n- Attributes such as `aria-label` passed to `MsFab` land on the container, not the button: name the FAB with `label` or with hidden text in the `icon` slot.\n- The speed dial doesn't close on `Esc` or on outside click; click the main button again to close it.",
-    "es-ES": "- El FAB y las acciones del speed dial son `<button>` nativos: `Tab` enfoca y `Enter`/`Espacio` activan.\n- Con `actions`, el botón principal expone `aria-expanded`; cada acción recibe `aria-label` y `title` a partir de `label`.\n- Los atributos como `aria-label` pasados a `MsFab` van al contenedor, no al botón: nombra el FAB con `label` o con texto oculto en el slot `icon`.\n- El speed dial no se cierra con `Esc` ni al hacer clic fuera; vuelve a hacer clic en el botón principal para cerrarlo."
-  }
+    "pt-BR": "- O FAB e as ações do speed dial são `<button>` nativos.\n- Com `actions`, o botão principal expõe `aria-expanded` e, aberto, `aria-controls` apontando para o speed dial; cada ação recebe `aria-label` e `title` a partir de `label`.\n- `class` e `style` ficam no contêiner posicionado; os demais atributos, como `aria-label`, vão para o botão principal. Sem `label`, dê um nome ao FAB com `aria-label` ou com texto oculto no slot `icon`, senão o leitor anuncia só o glifo.\n- Escolher uma ação fecha o speed dial e devolve o foco ao botão principal; clicar fora fecha sem mover o foco.",
+    "en-US": "- The FAB and the speed-dial actions are native `<button>` elements.\n- With `actions`, the main button exposes `aria-expanded` and, while open, `aria-controls` pointing to the speed dial; each action gets `aria-label` and `title` from `label`.\n- `class` and `style` stay on the positioned container; other attributes, such as `aria-label`, go to the main button. Without `label`, name the FAB with `aria-label` or with hidden text in the `icon` slot, otherwise screen readers only announce the glyph.\n- Choosing an action closes the speed dial and returns focus to the main button; clicking outside closes it without moving focus.",
+    "es-ES": "- El FAB y las acciones del speed dial son `<button>` nativos.\n- Con `actions`, el botón principal expone `aria-expanded` y, abierto, `aria-controls` apuntando al speed dial; cada acción recibe `aria-label` y `title` a partir de `label`.\n- `class` y `style` se quedan en el contenedor posicionado; los demás atributos, como `aria-label`, van al botón principal. Sin `label`, nombra el FAB con `aria-label` o con texto oculto en el slot `icon`; si no, el lector solo anuncia el glifo.\n- Elegir una acción cierra el speed dial y devuelve el foco al botón principal; hacer clic fuera lo cierra sin mover el foco."
+  },
+  "related": ["button", "icon-button", "dock", "dropdown-button"]
 }

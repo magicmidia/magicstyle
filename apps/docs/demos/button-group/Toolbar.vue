@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-3">
     <MsButtonGroup :aria-label="t.history">
       <MsIconButton variant="outline" tone="neutral" :label="t.undo">
         <svg

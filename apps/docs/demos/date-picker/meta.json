@@ -4,10 +4,41 @@
     "en-US": "Use the date picker when users need to choose a date, a range or a time from a calendar. Values are ISO-formatted strings (`YYYY-MM-DD`, `HH:mm`).",
     "es-ES": "Usa el selector de fecha cuando el usuario necesita elegir una fecha, un rango o una hora desde un calendario. Los valores son strings en formato ISO (`AAAA-MM-DD`, `HH:mm`)."
   },
+  "features": [
+    {
+      "pt-BR": "Quatro modos: data, intervalo, hora e data com hora",
+      "en-US": "Four modes: date, range, time and date-time",
+      "es-ES": "Cuatro modos: fecha, rango, hora y fecha con hora"
+    },
+    {
+      "pt-BR": "Valores em strings ISO como YYYY-MM-DD e HH:mm",
+      "en-US": "Values as ISO strings such as YYYY-MM-DD and HH:mm",
+      "es-ES": "Valores en cadenas ISO como YYYY-MM-DD y HH:mm"
+    },
+    {
+      "pt-BR": "Datas mínima e máxima que desabilitam dias e atalhos fora do limite",
+      "en-US": "Minimum and maximum dates that disable out-of-range days and presets",
+      "es-ES": "Fechas mínima y máxima que deshabilitan días y atajos fuera del límite"
+    },
+    {
+      "pt-BR": "Atalhos rápidos (hoje, amanhã, próximos 7 ou 30 dias)",
+      "en-US": "Quick presets (today, tomorrow, next 7 or 30 days)",
+      "es-ES": "Atajos rápidos (hoy, mañana, próximos 7 o 30 días)"
+    },
+    {
+      "pt-BR": "Formato de 12 ou 24 horas, passo de minutos e botão de limpar",
+      "en-US": "12- or 24-hour format, minute step and a clear button",
+      "es-ES": "Formato de 12 o 24 horas, paso de minutos y botón de borrar"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Data", "en-US": "Date", "es-ES": "Fecha" },
+      "title": {
+        "pt-BR": "Data",
+        "en-US": "Date",
+        "es-ES": "Fecha"
+      },
       "description": {
         "pt-BR": "No modo padrão `date`, o `v-model` recebe a data como `AAAA-MM-DD`; os atalhos Hoje e Amanhã ficam no rodapé.",
         "en-US": "In the default `date` mode, `v-model` gets the date as `YYYY-MM-DD`; Today and Tomorrow shortcuts sit in the footer.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Range",
-      "title": { "pt-BR": "Intervalo", "en-US": "Range", "es-ES": "Rango" },
+      "title": {
+        "pt-BR": "Intervalo",
+        "en-US": "Range",
+        "es-ES": "Rango"
+      },
       "description": {
         "pt-BR": "Com `mode=\"range\"`, dois cliques definem início e fim, e o `v-model` vira `[início, fim]`.",
         "en-US": "With `mode=\"range\"`, two clicks set the start and end, and `v-model` becomes `[start, end]`.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "DateTime",
-      "title": { "pt-BR": "Data e hora", "en-US": "Date and time", "es-ES": "Fecha y hora" },
+      "title": {
+        "pt-BR": "Data e hora",
+        "en-US": "Date and time",
+        "es-ES": "Fecha y hora"
+      },
       "description": {
         "pt-BR": "`mode=\"datetime\"` produz `AAAA-MM-DD HH:mm`; escolha a hora antes do dia ou reabra para ajustá-la. `minute-step` define o intervalo dos minutos.",
         "en-US": "`mode=\"datetime\"` produces `YYYY-MM-DD HH:mm`; pick the time before the day or reopen to adjust it. `minute-step` sets the minute interval.",
@@ -34,7 +73,11 @@
     },
     {
       "file": "Time",
-      "title": { "pt-BR": "Horário", "en-US": "Time", "es-ES": "Hora" },
+      "title": {
+        "pt-BR": "Horário",
+        "en-US": "Time",
+        "es-ES": "Hora"
+      },
       "description": {
         "pt-BR": "`mode=\"time\"` mostra só os seletores de hora; `:format24h=\"false\"` troca para AM/PM, mas o valor continua em 24 horas.",
         "en-US": "`mode=\"time\"` shows only the time selectors; `:format24h=\"false\"` switches to AM/PM, while the value stays in 24-hour format.",
@@ -68,9 +111,76 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "No campo, abre ou fecha o calendário; em um dia, escolhe a data",
+        "en-US": "On the field, opens or closes the calendar; on a day, chooses the date",
+        "es-ES": "En el campo, abre o cierra el calendario; en un día, elige la fecha"
+      }
+    },
+    {
+      "keys": ["↓"],
+      "action": {
+        "pt-BR": "No campo, abre o calendário",
+        "en-US": "On the field, opens the calendar",
+        "es-ES": "En el campo, abre el calendario"
+      }
+    },
+    {
+      "keys": ["←", "→"],
+      "action": {
+        "pt-BR": "Move o foco um dia para trás ou para frente",
+        "en-US": "Moves focus one day back or forward",
+        "es-ES": "Mueve el foco un día atrás o adelante"
+      }
+    },
+    {
+      "keys": ["↑", "↓"],
+      "action": {
+        "pt-BR": "No calendário, move o foco uma semana para trás ou para frente",
+        "en-US": "In the calendar, moves focus one week back or forward",
+        "es-ES": "En el calendario, mueve el foco una semana atrás o adelante"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Move o foco para o início ou o fim da semana",
+        "en-US": "Moves focus to the start or end of the week",
+        "es-ES": "Mueve el foco al inicio o al final de la semana"
+      }
+    },
+    {
+      "keys": ["Page Up", "Page Down"],
+      "action": {
+        "pt-BR": "Mostra o mês anterior ou o próximo",
+        "en-US": "Shows the previous or next month",
+        "es-ES": "Muestra el mes anterior o el siguiente"
+      }
+    },
+    {
+      "keys": ["Shift+Page Up", "Shift+Page Down"],
+      "action": {
+        "pt-BR": "Mostra o ano anterior ou o próximo",
+        "en-US": "Shows the previous or next year",
+        "es-ES": "Muestra el año anterior o el siguiente"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o calendário e devolve o foco ao campo",
+        "en-US": "Closes the calendar and returns focus to the field",
+        "es-ES": "Cierra el calendario y devuelve el foco al campo"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O campo é somente leitura, com `aria-haspopup=\"dialog\"`, `aria-expanded` e `aria-controls`; `Enter`, `Espaço` ou `↓` abrem o calendário.\n- Ao abrir, o foco vai para o dia selecionado (ou hoje). A grade usa `role=\"grid\"`, e cada dia tem `aria-label` com a data por extenso, `aria-selected` e `aria-current=\"date\"` para hoje.\n- `←`/`→` movem um dia, `↑`/`↓` uma semana, `Home`/`End` vão ao início/fim da semana, `PageUp`/`PageDown` mudam o mês e, com `Shift`, o ano. `Enter` ou `Espaço` escolhem o dia.\n- `Esc` fecha e devolve o foco ao campo; sair do componente com `Tab` também fecha.\n- O `<input>` não recebe `id` de um `MsField` nem `aria-label`: o placeholder é a única pista do campo.",
-    "en-US": "- The field is read-only, with `aria-haspopup=\"dialog\"`, `aria-expanded` and `aria-controls`; `Enter`, `Space` or `↓` open the calendar.\n- On open, focus moves to the selected day (or today). The grid uses `role=\"grid\"`, and each day has an `aria-label` with the full date, `aria-selected` and `aria-current=\"date\"` for today.\n- `←`/`→` move one day, `↑`/`↓` one week, `Home`/`End` go to the start/end of the week, `PageUp`/`PageDown` change the month and, with `Shift`, the year. `Enter` or `Space` choose the day.\n- `Esc` closes and returns focus to the field; tabbing out of the component also closes it.\n- The `<input>` gets neither an `MsField` `id` nor an `aria-label`: the placeholder is the only hint for the field.",
-    "es-ES": "- El campo es de solo lectura, con `aria-haspopup=\"dialog\"`, `aria-expanded` y `aria-controls`; `Enter`, `Espacio` o `↓` abren el calendario.\n- Al abrir, el foco va al día seleccionado (o a hoy). La cuadrícula usa `role=\"grid\"`, y cada día tiene un `aria-label` con la fecha completa, `aria-selected` y `aria-current=\"date\"` para hoy.\n- `←`/`→` mueven un día, `↑`/`↓` una semana, `Home`/`End` van al inicio/fin de la semana, `PageUp`/`PageDown` cambian el mes y, con `Shift`, el año. `Enter` o `Espacio` eligen el día.\n- `Esc` cierra y devuelve el foco al campo; salir del componente con `Tab` también lo cierra.\n- El `<input>` no recibe el `id` de un `MsField` ni un `aria-label`: el placeholder es la única pista del campo."
-  }
+    "pt-BR": "- O campo é somente leitura, com `aria-haspopup=\"dialog\"`, `aria-expanded` e `aria-controls`; o painel é um `role=\"dialog\"` não modal com nome conforme o modo.\n- Ao abrir, o foco vai para o dia selecionado (ou hoje). A grade usa `role=\"grid\"` com tabindex móvel, rotulada pelo título do mês (`aria-live=\"polite\"`); cada dia tem `aria-label` com a data completa, `aria-selected`, `aria-current=\"date\"` para hoje e `aria-disabled` fora dos limites.\n- As setas horizontais respeitam a direção RTL. Escolher um dia fecha o painel e devolve o foco ao campo (no modo data com hora, ele continua aberto para ajustar a hora).\n- Os selects de hora e minutos e os botões de mês têm `aria-label` próprio. Sair do componente com `Tab` ou clicar fora também fecha o painel.\n- Dentro de um `MsField`, o campo recebe o `id` e a descrição do campo; fora dele não há `aria-label`, então forneça um rótulo associado.",
+    "en-US": "- The field is read-only, with `aria-haspopup=\"dialog\"`, `aria-expanded` and `aria-controls`; the panel is a non-modal `role=\"dialog\"` named after the mode.\n- On open, focus moves to the selected day (or today). The grid uses `role=\"grid\"` with a roving tabindex, labelled by the month title (`aria-live=\"polite\"`); each day has an `aria-label` with the full date, `aria-selected`, `aria-current=\"date\"` for today and `aria-disabled` when out of range.\n- The horizontal arrows follow RTL direction. Choosing a day closes the panel and returns focus to the field (in date-time mode it stays open so the time can be adjusted).\n- The hour and minute selects and the month buttons have their own `aria-label`. Tabbing out of the component or clicking outside also closes the panel.\n- Inside an `MsField`, the field gets the field's `id` and description; outside one there is no `aria-label`, so provide an associated label.",
+    "es-ES": "- El campo es de solo lectura, con `aria-haspopup=\"dialog\"`, `aria-expanded` y `aria-controls`; el panel es un `role=\"dialog\"` no modal con nombre según el modo.\n- Al abrir, el foco pasa al día seleccionado (o a hoy). La cuadrícula usa `role=\"grid\"` con tabindex móvil, etiquetada por el título del mes (`aria-live=\"polite\"`); cada día tiene un `aria-label` con la fecha completa, `aria-selected`, `aria-current=\"date\"` para hoy y `aria-disabled` fuera de los límites.\n- Las flechas horizontales respetan la dirección RTL. Elegir un día cierra el panel y devuelve el foco al campo (en el modo fecha con hora sigue abierto para ajustar la hora).\n- Los selects de hora y minutos y los botones de mes tienen su propio `aria-label`. Salir del componente con `Tab` o hacer clic fuera también cierra el panel.\n- Dentro de un `MsField`, el campo recibe el `id` y la descripción del campo; fuera de él no hay `aria-label`, así que proporciona una etiqueta asociada."
+  },
+  "related": ["input", "masked-input", "field", "popover"]
 }

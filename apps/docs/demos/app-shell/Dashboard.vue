@@ -36,8 +36,8 @@ const stats = computed(() => [
 
 <template>
   <div
+    class="ms-u-w-full"
     style="
-      width: 100%;
       max-width: 880px;
       height: 420px;
       overflow: hidden;
@@ -90,16 +90,13 @@ const stats = computed(() => [
       </template>
 
       <MsContent>
-        <h3 style="margin: 0 0 16px">{{ t.overview }}</h3>
+        <h3 class="ms-u-m-0 ms-u-mb-4">{{ t.overview }}</h3>
         <div
-          style="
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-            gap: 12px;
-          "
+          class="ms-u-grid ms-u-gap-3"
+          style="grid-template-columns: repeat(auto-fit, minmax(160px, 1fr))"
         >
           <MsCard v-for="stat in stats" :key="stat.label" variant="outline" padding="sm">
-            <div class="ms-u-text-muted" style="font-size: var(--ms-typography-size-sm)">
+            <div class="ms-u-text-muted ms-u-text-sm">
               {{ stat.label }}
             </div>
             <div
@@ -108,7 +105,7 @@ const stats = computed(() => [
             >
               {{ stat.value }}
             </div>
-            <div class="ms-u-text-success" style="font-size: var(--ms-typography-size-sm)">
+            <div class="ms-u-text-success ms-u-text-sm">
               {{ stat.delta }}
             </div>
           </MsCard>

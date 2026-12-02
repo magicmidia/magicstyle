@@ -8,7 +8,7 @@ const summary = ref(t.summaryValue);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 420px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsField :label="t.summary">
       <MsTextarea v-model="summary" :max-length="160" show-count :rows="4" />
     </MsField>

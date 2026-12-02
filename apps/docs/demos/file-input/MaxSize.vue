@@ -13,7 +13,7 @@ function onReject(_file: File, reason: "maxSize" | "accept"): void {
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 440px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsField :label="t.avatar" :error="error">
       <MsFileInput
         v-model="avatar"

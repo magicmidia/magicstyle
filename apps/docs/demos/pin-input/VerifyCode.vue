@@ -21,10 +21,10 @@ function reset(): void {
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; justify-items: center; text-align: center">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-justify-items-center ms-u-text-center">
     <div>
       <strong>{{ t.verifyTitle }}</strong>
-      <p style="margin: 4px 0 0">{{ t.verifyText }}</p>
+      <p class="ms-u-m-0 ms-u-mt-1">{{ t.verifyText }}</p>
     </div>
     <MsField
       :label="t.code"

@@ -11,8 +11,8 @@ const open = ref(false);
   <MsButton variant="outline" tone="neutral" @click="open = true">{{ t.resetWorkspace }}</MsButton>
   <MsConfirmDialog v-model:open="open" tone="warning" :title="t.resetTitle">
     <template #icon>↺</template>
-    <p style="margin: 0 0 8px">{{ t.resetIntro }}</p>
-    <ul style="margin: 0; padding-inline-start: 20px">
+    <p class="ms-u-m-0 ms-u-mb-2">{{ t.resetIntro }}</p>
+    <ul class="ms-u-m-0" style="padding-inline-start: 20px">
       <li>{{ t.resetItem1 }}</li>
       <li>{{ t.resetItem2 }}</li>
       <li>{{ t.resetItem3 }}</li>

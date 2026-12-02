@@ -20,16 +20,16 @@ const tones = computed<{ tone: Tone; label: string }[]>(() => [
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px">
-    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-3">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
       <MsBadge v-for="item in tones" :key="item.tone" :tone="item.tone">{{ item.label }}</MsBadge>
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
       <MsBadge v-for="item in tones" :key="item.tone" :tone="item.tone" variant="soft">
         {{ item.label }}
       </MsBadge>
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
       <MsBadge v-for="item in tones" :key="item.tone" :tone="item.tone" variant="outline">
         {{ item.label }}
       </MsBadge>

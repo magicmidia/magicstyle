@@ -10,7 +10,7 @@ const query = ref(t.queryValue);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsInput v-model="subdomain" :aria-label="t.subdomain">
       <template #prefix>https://</template>
       <template #suffix>.magicstyle.app</template>

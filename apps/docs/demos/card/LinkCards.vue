@@ -7,13 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      width: 100%;
-      max-width: 720px;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); max-width: 720px"
   >
     <MsCard href="#installation" :title="t.linkInstallTitle" :description="t.linkInstallDesc" />
     <MsCard href="#theming" :title="t.linkThemingTitle" :description="t.linkThemingDesc" />

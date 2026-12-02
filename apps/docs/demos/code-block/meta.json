@@ -4,10 +4,41 @@
     "en-US": "Displays code snippets with built-in syntax highlighting, line numbers, a file name and a copy button.",
     "es-ES": "Muestra fragmentos de código con resaltado de sintaxis integrado, numeración de líneas, nombre de archivo y botón para copiar."
   },
+  "features": [
+    {
+      "pt-BR": "Realce de sintaxe embutido, com o código escapado antes de renderizar",
+      "en-US": "Built-in syntax highlighting, with the code escaped before rendering",
+      "es-ES": "Resaltado de sintaxis integrado, con el código escapado antes de renderizar"
+    },
+    {
+      "pt-BR": "Nome do arquivo, rótulo da linguagem e números de linha",
+      "en-US": "File name, language label and line numbers",
+      "es-ES": "Nombre de archivo, etiqueta del lenguaje y números de línea"
+    },
+    {
+      "pt-BR": "Botão de copiar e slot para ações extras no cabeçalho",
+      "en-US": "Copy button and a slot for extra header actions",
+      "es-ES": "Botón de copiar y slot para acciones extra en el encabezado"
+    },
+    {
+      "pt-BR": "Altura máxima com rolagem, quebra de linhas e modo recolhível",
+      "en-US": "Max height with scrolling, line wrapping and a collapsible mode",
+      "es-ES": "Altura máxima con desplazamiento, ajuste de líneas y modo plegable"
+    },
+    {
+      "pt-BR": "Variantes bordered, card e ghost",
+      "en-US": "bordered, card and ghost variants",
+      "es-ES": "Variantes bordered, card y ghost"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Passe o código em `code`; `language` e `filename` aparecem no cabeçalho junto ao botão de copiar.",
         "en-US": "Pass the source in `code`; `language` and `filename` show in the header next to the copy button.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`variant` aceita `bordered` (padrão), `card` e `ghost`; `:show-line-numbers=\"false\"` remove a numeração.",
         "en-US": "`variant` accepts `bordered` (default), `card` and `ghost`; `:show-line-numbers=\"false\"` hides the gutter.",
@@ -50,9 +85,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Move o foco entre o botão de copiar, a área do código e o botão de expandir",
+        "en-US": "Moves focus between the copy button, the code area and the expand button",
+        "es-ES": "Mueve el foco entre el botón de copiar, el área del código y el botón de expandir"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Aciona o botão focado: copiar, expandir ou recolher",
+        "en-US": "Activates the focused button: copy, expand or collapse",
+        "es-ES": "Activa el botón enfocado: copiar, expandir o plegar"
+      }
+    },
+    {
+      "keys": ["↑", "↓", "←", "→"],
+      "action": {
+        "pt-BR": "Rola o código quando a área do código está focada",
+        "en-US": "Scrolls the code when the code area has focus",
+        "es-ES": "Desplaza el código cuando el área del código tiene el foco"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O código fica em `<pre><code>`; a coluna de números de linha é `aria-hidden=\"true\"`.\n- O botão de copiar é um `<button>` com `aria-label` traduzido que muda após a cópia.\n- `Tab` alcança os botões de copiar e de expandir; `Enter` / `Espaço` os acionam.",
-    "en-US": "- The code is rendered in `<pre><code>`; the line-number column is `aria-hidden=\"true\"`.\n- The copy button is a `<button>` with a translated `aria-label` that changes after copying.\n- `Tab` reaches the copy and expand buttons; `Enter` / `Space` activate them.",
-    "es-ES": "- El código se renderiza en `<pre><code>`; la columna de números de línea es `aria-hidden=\"true\"`.\n- El botón para copiar es un `<button>` con un `aria-label` traducido que cambia después de copiar.\n- `Tab` llega a los botones para copiar y expandir; `Enter` / `Espacio` los activan."
-  }
+    "pt-BR": "- O código fica em `<pre><code>`; a coluna de números de linha é `aria-hidden=\"true\"`.\n- A área do código é uma `region` focável (`tabindex=\"0\"`) rotulada por `filename` ou pelo texto traduzido \"Código\", para que dê para rolá-la pelo teclado.\n- O botão de copiar é um `<button>` com `aria-label` traduzido que muda após a cópia.\n- O botão de expandir/recolher mostra o texto do estado, mas não expõe `aria-expanded`.",
+    "en-US": "- The code is rendered in `<pre><code>`; the line-number column is `aria-hidden=\"true\"`.\n- The code area is a focusable `region` (`tabindex=\"0\"`) labelled by `filename` or the translated text \"Code\", so it can be scrolled from the keyboard.\n- The copy button is a `<button>` with a translated `aria-label` that changes after copying.\n- The expand/collapse button shows the state in its text but doesn't expose `aria-expanded`.",
+    "es-ES": "- El código se renderiza en `<pre><code>`; la columna de números de línea es `aria-hidden=\"true\"`.\n- El área del código es una `region` enfocable (`tabindex=\"0\"`) etiquetada con `filename` o con el texto traducido \"Código\", para poder desplazarla con el teclado.\n- El botón para copiar es un `<button>` con un `aria-label` traducido que cambia después de copiar.\n- El botón para expandir/plegar muestra el estado en su texto, pero no expone `aria-expanded`."
+  },
+  "related": ["code", "snippet", "scrollbar"]
 }

@@ -4,10 +4,42 @@
     "en-US": "Modal window for short tasks that need attention without leaving the page, such as quick forms and notices. Control it with `v-model:open`.",
     "es-ES": "Ventana modal para tareas cortas que requieren atención sin salir de la página, como formularios rápidos y avisos. Contrólala con `v-model:open`."
   },
+  "features": [
+    {
+      "pt-BR": "Diálogo modal com foco preso, retorno do foco e rolagem bloqueada",
+      "en-US": "Modal dialog with focus trap, focus return and scroll lock",
+      "es-ES": "Diálogo modal con foco atrapado, retorno del foco y desplazamiento bloqueado"
+    },
+    {
+      "pt-BR": "Tamanhos sm a xl e tela cheia",
+      "en-US": "Sizes from sm to xl and full screen",
+      "es-ES": "Tamaños de sm a xl y pantalla completa"
+    },
+    {
+      "pt-BR": "Posição central, no topo ou como bottom sheet",
+      "en-US": "Center, top or bottom-sheet placement",
+      "es-ES": "Posición central, arriba o como bottom sheet"
+    },
+    {
+      "pt-BR": "Título e descrição ligados por aria-labelledby e aria-describedby",
+      "en-US": "Title and description wired to aria-labelledby and aria-describedby",
+      "es-ES": "Título y descripción vinculados con aria-labelledby y aria-describedby"
+    },
+    {
+      "pt-BR": "Fechamento por Esc e clique fora configurável, e papel alertdialog opcional",
+      "en-US": "Configurable Esc and outside-click closing, and an optional alertdialog role",
+      "es-ES": "Cierre con Esc y clic fuera configurable, y rol alertdialog opcional"
+    }
+  ],
+  "anatomy": "<MsDialog v-model:open=\"open\" title=\"…\" description=\"…\">\n  <template #close />\n  <template #header />\n  <!-- default slot: body -->\n  <template #footer />\n</MsDialog>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`title` e `description` montam o cabeçalho; as ações ficam no slot `footer`.",
         "en-US": "`title` and `description` build the header; actions go in the `footer` slot.",
@@ -42,7 +74,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` aceita `sm`, `md` (padrão), `lg`, `xl` e `full`.",
         "en-US": "`size` accepts `sm`, `md` (default), `lg`, `xl` and `full`.",
@@ -51,7 +87,11 @@
     },
     {
       "file": "Placement",
-      "title": { "pt-BR": "Posicionamento", "en-US": "Placement", "es-ES": "Posición" },
+      "title": {
+        "pt-BR": "Posicionamento",
+        "en-US": "Placement",
+        "es-ES": "Posición"
+      },
       "description": {
         "pt-BR": "`placement=\"bottom\"` transforma o diálogo em um painel inferior, útil em telas pequenas.",
         "en-US": "`placement=\"bottom\"` turns the dialog into a bottom sheet, handy on small screens.",
@@ -59,9 +99,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Percorre os elementos focáveis do diálogo sem sair dele",
+        "en-US": "Cycles through the dialog's focusable elements without leaving it",
+        "es-ES": "Recorre los elementos enfocables del diálogo sin salir de él"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o diálogo, exceto com close-on-escape desligado",
+        "en-US": "Closes the dialog, unless close-on-escape is off",
+        "es-ES": "Cierra el diálogo, salvo con close-on-escape desactivado"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza `role=\"dialog\"` (ou `alertdialog` via prop `role`) com `aria-modal=\"true\"`; `aria-labelledby` e `aria-describedby` apontam para `title` e `description` quando existem.\n- Ao abrir, o foco vai para o primeiro elemento focável e fica preso no diálogo; a rolagem da página é bloqueada.\n- `Tab` / `Shift+Tab`: circulam entre os elementos focáveis do diálogo.\n- `Esc`: fecha (desative com `close-on-escape=\"false\"`).\n- O botão de fechar tem rótulo acessível traduzido; ao fechar, o foco volta ao elemento que abriu o diálogo.",
-    "en-US": "- Renders `role=\"dialog\"` (or `alertdialog` via the `role` prop) with `aria-modal=\"true\"`; `aria-labelledby` and `aria-describedby` point at `title` and `description` when present.\n- On open, focus moves to the first focusable element and is trapped inside the dialog; page scrolling is locked.\n- `Tab` / `Shift+Tab`: cycle through the focusable elements of the dialog.\n- `Esc`: closes (disable with `close-on-escape=\"false\"`).\n- The close button has a translated accessible label; on close, focus returns to the element that opened the dialog.",
-    "es-ES": "- Renderiza `role=\"dialog\"` (o `alertdialog` con la prop `role`) con `aria-modal=\"true\"`; `aria-labelledby` y `aria-describedby` apuntan a `title` y `description` cuando existen.\n- Al abrirse, el foco va al primer elemento enfocable y queda atrapado en el diálogo; el desplazamiento de la página se bloquea.\n- `Tab` / `Shift+Tab`: recorren los elementos enfocables del diálogo.\n- `Esc`: cierra (desactívalo con `close-on-escape=\"false\"`).\n- El botón de cerrar tiene una etiqueta accesible traducida; al cerrarse, el foco vuelve al elemento que abrió el diálogo."
-  }
+    "pt-BR": "- Renderiza `role=\"dialog\"` (ou `alertdialog` pela prop `role`) com `aria-modal=\"true\"`; `aria-labelledby` e `aria-describedby` apontam para `title` e `description` quando existem. Se usar o slot `header` sem `title`, dê um nome ao diálogo de outra forma.\n- Ao abrir, o foco vai para o primeiro elemento com `autofocus` ou o primeiro focável (o botão de fechar, quando visível) e fica preso dentro do diálogo; a rolagem da página é bloqueada.\n- O botão de fechar tem rótulo acessível traduzido e ícone com `aria-hidden`.\n- Ao fechar, o foco volta para o elemento que abriu o diálogo. Diálogos empilhados fecham um de cada vez.",
+    "en-US": "- Renders `role=\"dialog\"` (or `alertdialog` via the `role` prop) with `aria-modal=\"true\"`; `aria-labelledby` and `aria-describedby` point at `title` and `description` when present. If you use the `header` slot without `title`, name the dialog some other way.\n- On open, focus moves to the first element with `autofocus` or the first focusable one (the close button, when shown) and is trapped inside the dialog; page scrolling is locked.\n- The close button has a translated accessible label and an `aria-hidden` icon.\n- On close, focus returns to the element that opened the dialog. Stacked dialogs close one at a time.",
+    "es-ES": "- Renderiza `role=\"dialog\"` (o `alertdialog` mediante la prop `role`) con `aria-modal=\"true\"`; `aria-labelledby` y `aria-describedby` apuntan a `title` y `description` cuando existen. Si usas el slot `header` sin `title`, nombra el diálogo de otra forma.\n- Al abrir, el foco pasa al primer elemento con `autofocus` o al primero enfocable (el botón de cerrar, cuando se muestra) y queda atrapado dentro del diálogo; el desplazamiento de la página se bloquea.\n- El botón de cerrar tiene una etiqueta accesible traducida y un icono con `aria-hidden`.\n- Al cerrar, el foco vuelve al elemento que abrió el diálogo. Los diálogos apilados se cierran de uno en uno."
+  },
+  "related": ["confirm-dialog", "drawer", "popover", "lightbox"]
 }

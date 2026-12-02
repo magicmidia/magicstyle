@@ -14,7 +14,7 @@ const items = computed<BreadcrumbItemData[]>(() => [
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px">
+  <div class="ms-u-grid ms-u-gap-4">
     <MsBreadcrumbs :items="items" separator-type="chevron" />
     <MsBreadcrumbs :items="items" separator-type="slash" />
     <MsBreadcrumbs :items="items" separator-type="arrow" />

@@ -3,7 +3,7 @@ import { MsSkeleton } from "@magic-style/vue";
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsSkeleton width="60%" height="20px" />
     <MsSkeleton :count="3" />
   </div>

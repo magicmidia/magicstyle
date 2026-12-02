@@ -4,10 +4,41 @@
     "en-US": "Use the command palette to give fast keyboard access to app navigation and actions. Commands always come from the `items` prop.",
     "es-ES": "Usa la paleta de comandos para dar acceso rápido, con el teclado, a la navegación y las acciones de la app. Los comandos siempre vienen de la prop `items`."
   },
+  "features": [
+    {
+      "pt-BR": "Atalho global Ctrl/⌘+K para abrir e fechar, desativável com hotkey",
+      "en-US": "Global Ctrl/⌘+K shortcut to open and close, opt-out with hotkey",
+      "es-ES": "Atajo global Ctrl/⌘+K para abrir y cerrar, desactivable con hotkey"
+    },
+    {
+      "pt-BR": "Filtra os comandos pelo rótulo ou pelo grupo enquanto você digita",
+      "en-US": "Filters commands by label or group as you type",
+      "es-ES": "Filtra los comandos por etiqueta o grupo mientras escribes"
+    },
+    {
+      "pt-BR": "Comandos agrupados com ícone, atalho exibido e estado desabilitado",
+      "en-US": "Grouped commands with icon, displayed shortcut and disabled state",
+      "es-ES": "Comandos agrupados con icono, atajo visible y estado deshabilitado"
+    },
+    {
+      "pt-BR": "Diálogo modal com foco preso e rolagem da página bloqueada",
+      "en-US": "Modal dialog with focus trap and page scroll lock",
+      "es-ES": "Diálogo modal con foco atrapado y desplazamiento de la página bloqueado"
+    },
+    {
+      "pt-BR": "Evento select com o comando escolhido, depois fecha sozinha",
+      "en-US": "Emits select with the chosen command, then closes itself",
+      "es-ES": "Emite select con el comando elegido y luego se cierra sola"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Abra a paleta com `v-model` ou com o atalho global `Ctrl`/`⌘` + `K`, ativo por padrão (`hotkey`).",
         "en-US": "Open the palette with `v-model` or with the global `Ctrl`/`⌘` + `K` shortcut, enabled by default (`hotkey`).",
@@ -41,9 +72,52 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Ctrl+K", "⌘+K"],
+      "action": {
+        "pt-BR": "Abre ou fecha a paleta quando hotkey está ativo",
+        "en-US": "Opens or closes the palette when hotkey is on",
+        "es-ES": "Abre o cierra la paleta cuando hotkey está activo"
+      }
+    },
+    {
+      "keys": ["↓", "↑"],
+      "action": {
+        "pt-BR": "Move o item ativo para o próximo ou o anterior, pulando os desabilitados e voltando ao início",
+        "en-US": "Moves the active item to the next or previous one, skipping disabled ones and wrapping around",
+        "es-ES": "Mueve el elemento activo al siguiente o al anterior, omitiendo los deshabilitados y volviendo al inicio"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Ativa o primeiro ou o último comando habilitado",
+        "en-US": "Activates the first or last enabled command",
+        "es-ES": "Activa el primer o el último comando habilitado"
+      }
+    },
+    {
+      "keys": ["Enter"],
+      "action": {
+        "pt-BR": "Executa o comando ativo e fecha a paleta",
+        "en-US": "Runs the active command and closes the palette",
+        "es-ES": "Ejecuta el comando activo y cierra la paleta"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha a paleta",
+        "en-US": "Closes the palette",
+        "es-ES": "Cierra la paleta"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- A paleta é um `role=\"dialog\"` com `aria-modal=\"true\"`: o foco fica preso nela, a rolagem da página é bloqueada e o campo de busca recebe o foco ao abrir.\n- O campo de busca é um `role=\"combobox\"` ligado à lista (`role=\"listbox\"`) por `aria-controls` e `aria-activedescendant`.\n- `↓`/`↑` movem o item ativo pulando os desabilitados, `Home`/`End` vão ao primeiro/último e `Enter` executa o comando.\n- `Esc` fecha a paleta; `Ctrl`/`⌘` + `K` abre e fecha quando `hotkey` está ativo.",
-    "en-US": "- The palette is a `role=\"dialog\"` with `aria-modal=\"true\"`: focus is trapped inside, page scrolling is locked and the search field gets focus on open.\n- The search field is a `role=\"combobox\"` linked to the list (`role=\"listbox\"`) through `aria-controls` and `aria-activedescendant`.\n- `↓`/`↑` move the active item skipping disabled ones, `Home`/`End` go to the first/last one and `Enter` runs the command.\n- `Esc` closes the palette; `Ctrl`/`⌘` + `K` opens and closes it when `hotkey` is on.",
-    "es-ES": "- La paleta es un `role=\"dialog\"` con `aria-modal=\"true\"`: el foco queda atrapado dentro, el desplazamiento de la página se bloquea y el campo de búsqueda recibe el foco al abrir.\n- El campo de búsqueda es un `role=\"combobox\"` vinculado a la lista (`role=\"listbox\"`) mediante `aria-controls` y `aria-activedescendant`.\n- `↓`/`↑` mueven el ítem activo saltando los deshabilitados, `Home`/`End` van al primero/último y `Enter` ejecuta el comando.\n- `Esc` cierra la paleta; `Ctrl`/`⌘` + `K` la abre y la cierra cuando `hotkey` está activo."
-  }
+    "pt-BR": "- A paleta é um `role=\"dialog\"` com `aria-modal=\"true\"` e nome das mensagens da biblioteca: o foco fica preso dentro, a rolagem da página é bloqueada e o campo de busca recebe o foco ao abrir.\n- O campo de busca é um `role=\"combobox\"` ligado à lista (`role=\"listbox\"`) por `aria-controls` e `aria-activedescendant`; o foco nunca sai do campo.\n- Os grupos são `role=\"group\"` rotulados pelo título; comandos desabilitados têm `aria-disabled`.\n- Sem resultados, a mensagem vazia é anunciada em uma região `role=\"status\"`.\n- Use `:hotkey=\"false\"` em instâncias secundárias para não registrar o atalho duas vezes.",
+    "en-US": "- The palette is a `role=\"dialog\"` with `aria-modal=\"true\"` and a name from the library messages: focus is trapped inside, page scrolling is locked and the search field gets focus on open.\n- The search field is a `role=\"combobox\"` linked to the list (`role=\"listbox\"`) through `aria-controls` and `aria-activedescendant`; focus never leaves the field.\n- Groups are `role=\"group\"` labelled by their title; disabled commands have `aria-disabled`.\n- With no results, the empty message is announced in a `role=\"status\"` region.\n- Set `:hotkey=\"false\"` on secondary instances so the shortcut is not registered twice.",
+    "es-ES": "- La paleta es un `role=\"dialog\"` con `aria-modal=\"true\"` y nombre de los mensajes de la biblioteca: el foco queda atrapado dentro, el desplazamiento de la página se bloquea y el campo de búsqueda recibe el foco al abrir.\n- El campo de búsqueda es un `role=\"combobox\"` vinculado a la lista (`role=\"listbox\"`) mediante `aria-controls` y `aria-activedescendant`; el foco nunca sale del campo.\n- Los grupos son `role=\"group\"` etiquetados por su título; los comandos deshabilitados tienen `aria-disabled`.\n- Sin resultados, el mensaje vacío se anuncia en una región `role=\"status\"`.\n- Usa `:hotkey=\"false\"` en instancias secundarias para no registrar el atajo dos veces."
+  },
+  "related": ["dialog", "search-field", "kbd", "menu"]
 }

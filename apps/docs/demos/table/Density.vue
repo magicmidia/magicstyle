@@ -35,7 +35,7 @@ const percent = computed(
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full">
     <MsSegmentedControl
       v-model="density"
       :options="[

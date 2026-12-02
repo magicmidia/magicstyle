@@ -4,6 +4,34 @@
     "en-US": "Three layout systems: `MsRow`/`MsCol` (alias `MsGrid`) for the 12-column flex grid, `MsBentoGrid` for mosaics with cells of different sizes and `MsMasonryGrid` for columns of varying heights.",
     "es-ES": "Tres sistemas de diseño: `MsRow`/`MsCol` (alias `MsGrid`) para la cuadrícula flexible de 12 columnas, `MsBentoGrid` para mosaicos con celdas de distintos tamaños y `MsMasonryGrid` para columnas de alturas variables."
   },
+  "features": [
+    {
+      "pt-BR": "Grade de 12 colunas com MsRow e MsCol e spans por breakpoint (sm, md, lg, xl)",
+      "en-US": "12-column grid with MsRow and MsCol and per-breakpoint spans (sm, md, lg, xl)",
+      "es-ES": "Cuadrícula de 12 columnas con MsRow y MsCol y spans por breakpoint (sm, md, lg, xl)"
+    },
+    {
+      "pt-BR": "Gutter horizontal e vertical, offset, order, justify e align",
+      "en-US": "Horizontal and vertical gutter, offset, order, justify and align",
+      "es-ES": "Gutter horizontal y vertical, offset, order, justify y align"
+    },
+    {
+      "pt-BR": "Grade bento de até seis colunas, com células que ocupam várias colunas e linhas",
+      "en-US": "Bento grid of up to six columns, with cells spanning several columns and rows",
+      "es-ES": "Cuadrícula bento de hasta seis columnas, con celdas que ocupan varias columnas y filas"
+    },
+    {
+      "pt-BR": "Grade masonry que distribui os itens entre as colunas em rodízio",
+      "en-US": "Masonry grid that deals items across columns round-robin",
+      "es-ES": "Cuadrícula masonry que reparte los elementos entre las columnas por turnos"
+    },
+    {
+      "pt-BR": "Espaçamento por token (xs a xl) ou em pixels",
+      "en-US": "Spacing by token (xs to xl) or in pixels",
+      "es-ES": "Espaciado por token (xs a xl) o en píxeles"
+    }
+  ],
+  "anatomy": "<MsRow :gutter=\"16\">\n  <MsCol :span=\"12\" :md=\"6\" />\n</MsRow>\n\n<MsBentoGrid :cols=\"3\">\n  <MsBentoItem :col-span=\"2\" :row-span=\"2\" />\n</MsBentoGrid>\n\n<MsMasonryGrid :items=\"items\">\n  <template #default=\"{ item }\" />\n</MsMasonryGrid>",
   "demos": [
     {
       "file": "RowCol",
@@ -70,5 +98,11 @@
         "es-ES": "`MsMasonryGrid` reparte `items` entre `cols` columnas y renderiza cada uno con el slot por defecto; por debajo de 768px pasa a una columna."
       }
     }
-  ]
+  ],
+  "a11y": {
+    "pt-BR": "- Nenhuma das grades adiciona papéis ou atributos ARIA: são `<div>` de layout, e a estrutura semântica (listas, headings, landmarks) fica por conta do conteúdo.\n- A ordem de leitura e de foco segue o DOM, não a posição visual. `order` em `MsCol` e `dense` em `MsBentoGrid` mudam só a posição na tela; mantenha a ordem do código igual à ordem lógica.\n- `MsMasonryGrid` distribui os itens coluna a coluna: no DOM, a primeira coluna (itens 0, 3, 6…) vem antes da segunda, então leitores de tela e `Tab` percorrem os itens em uma ordem diferente da visual. Evite-o quando a sequência importa.\n- `interactive` em `MsBentoItem` é só estilo de hover; coloque um link ou botão dentro do item para a interação real.",
+    "en-US": "- None of the grids add roles or ARIA attributes: they are layout `<div>` elements, and the semantic structure (lists, headings, landmarks) comes from the content.\n- Reading and focus order follow the DOM, not the visual position. `order` on `MsCol` and `dense` on `MsBentoGrid` only change the on-screen position; keep the source order matching the logical order.\n- `MsMasonryGrid` deals items column by column: in the DOM the first column (items 0, 3, 6…) comes before the second, so screen readers and `Tab` go through the items in a different order than they appear. Avoid it when the sequence matters.\n- `interactive` on `MsBentoItem` is hover styling only; put a link or button inside the item for real interaction.",
+    "es-ES": "- Ninguna de las cuadrículas añade roles ni atributos ARIA: son `<div>` de diseño, y la estructura semántica (listas, encabezados, landmarks) la aporta el contenido.\n- El orden de lectura y de foco sigue el DOM, no la posición visual. `order` en `MsCol` y `dense` en `MsBentoGrid` solo cambian la posición en pantalla; mantén el orden del código igual al orden lógico.\n- `MsMasonryGrid` reparte los elementos columna a columna: en el DOM la primera columna (elementos 0, 3, 6…) va antes que la segunda, así que los lectores de pantalla y `Tab` recorren los elementos en un orden distinto al visual. Evítalo cuando la secuencia importe.\n- `interactive` en `MsBentoItem` es solo un estilo de hover; coloca un enlace o un botón dentro del elemento para la interacción real."
+  },
+  "related": ["container", "card", "page"]
 }

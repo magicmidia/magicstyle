@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 520px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-lg">
     <MsChatBubble placement="end" variant="solid" tone="primary" status="read">
       {{ t.statusRead }}
     </MsChatBubble>

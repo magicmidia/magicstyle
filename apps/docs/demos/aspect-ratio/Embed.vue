@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 560px">
+  <div class="ms-u-w-full ms-u-max-w-xl">
     <MsAspectRatio :ratio="4 / 3" class="ms-u-rounded-lg ms-u-border">
       <iframe
         :title="t.mapTitle"

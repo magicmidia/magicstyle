@@ -23,7 +23,7 @@ const next = ref("");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 420px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsTabs v-model="tab" fitted>
       <MsTabList :aria-label="t.settingsLabel">
         <MsTab value="account">{{ t.account }}</MsTab>
@@ -32,7 +32,7 @@ const next = ref("");
       <MsTabPanels>
         <MsTabPanel value="account">
           <MsCard :title="t.account" :description="t.accountDesc" variant="outline">
-            <div style="display: grid; gap: 12px">
+            <div class="ms-u-grid ms-u-gap-3">
               <MsField :label="t.name">
                 <MsInput v-model="name" />
               </MsField>
@@ -47,7 +47,7 @@ const next = ref("");
         </MsTabPanel>
         <MsTabPanel value="password">
           <MsCard :title="t.password" :description="t.passwordDesc" variant="outline">
-            <div style="display: grid; gap: 12px">
+            <div class="ms-u-grid ms-u-gap-3">
               <MsField :label="t.currentPassword">
                 <MsInput v-model="current" type="password" autocomplete="current-password" />
               </MsField>

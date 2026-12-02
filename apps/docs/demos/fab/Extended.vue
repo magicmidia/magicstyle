@@ -8,11 +8,10 @@ const t = useDemoStrings(strings);
 <template>
   <!-- In an app the FAB is fixed to the viewport; the transform keeps it inside this frame. -->
   <div
+    class="ms-u-w-full ms-u-max-w-sm"
     style="
       position: relative;
       transform: translateZ(0);
-      width: 100%;
-      max-width: 380px;
       height: 260px;
       overflow: hidden;
       border: 1px solid var(--ms-color-border-default);

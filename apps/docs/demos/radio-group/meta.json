@@ -4,10 +4,42 @@
     "en-US": "Use a radio group when people must pick exactly one option from a few visible choices. For long lists, prefer a select.",
     "es-ES": "Usa un grupo de radio cuando se debe elegir exactamente una opción entre pocas alternativas visibles. Para listas largas, prefiere un select."
   },
+  "features": [
+    {
+      "pt-BR": "v-model com o value da opção marcada",
+      "en-US": "v-model with the value of the checked option",
+      "es-ES": "v-model con el value de la opción marcada"
+    },
+    {
+      "pt-BR": "name compartilhado gerado automaticamente",
+      "en-US": "Shared name generated automatically",
+      "es-ES": "name compartido generado automáticamente"
+    },
+    {
+      "pt-BR": "Layout horizontal ou vertical",
+      "en-US": "Horizontal or vertical layout",
+      "es-ES": "Diseño horizontal o vertical"
+    },
+    {
+      "pt-BR": "Tamanho, tom e estilo de card aplicados a todas as opções",
+      "en-US": "Size, tone and card style applied to every option",
+      "es-ES": "Tamaño, tono y estilo de tarjeta aplicados a todas las opciones"
+    },
+    {
+      "pt-BR": "Integra com MsField para rótulo, descrição e erro",
+      "en-US": "Integrates with MsField for label, description and error",
+      "es-ES": "Se integra con MsField para etiqueta, descripción y error"
+    }
+  ],
+  "anatomy": "<MsRadioGroup v-model=\"plan\">\n  <MsRadio value=\"free\" label=\"Free\" />\n  <MsRadio value=\"pro\" label=\"Pro\" />\n</MsRadioGroup>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`v-model` guarda o `value` da opção marcada; o layout padrão é horizontal.",
         "en-US": "`v-model` holds the `value` of the checked option; the default layout is horizontal.",
@@ -29,7 +61,11 @@
     },
     {
       "file": "Plans",
-      "title": { "pt-BR": "Escolha de plano", "en-US": "Plan picker", "es-ES": "Selector de plan" },
+      "title": {
+        "pt-BR": "Escolha de plano",
+        "en-US": "Plan picker",
+        "es-ES": "Selector de plan"
+      },
       "description": {
         "pt-BR": "`card` no grupo aplica o estilo de cartão a todas as opções.",
         "en-US": "`card` on the group applies the card style to every option.",
@@ -51,7 +87,11 @@
     },
     {
       "file": "Validation",
-      "title": { "pt-BR": "Validação", "en-US": "Validation", "es-ES": "Validación" },
+      "title": {
+        "pt-BR": "Validação",
+        "en-US": "Validation",
+        "es-ES": "Validación"
+      },
       "description": {
         "pt-BR": "Um `error` no `MsField` marca o grupo com `aria-invalid` e mostra a mensagem abaixo das opções.",
         "en-US": "An `error` on `MsField` marks the group with `aria-invalid` and shows the message below the options.",
@@ -60,7 +100,11 @@
     },
     {
       "file": "Disabled",
-      "title": { "pt-BR": "Desabilitado", "en-US": "Disabled", "es-ES": "Deshabilitado" },
+      "title": {
+        "pt-BR": "Desabilitado",
+        "en-US": "Disabled",
+        "es-ES": "Deshabilitado"
+      },
       "description": {
         "pt-BR": "`disabled` no grupo bloqueia todas as opções de uma vez.",
         "en-US": "`disabled` on the group locks every option at once.",
@@ -68,9 +112,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Entra e sai do grupo, focando a opção marcada",
+        "en-US": "Moves into and out of the group, focusing the checked option",
+        "es-ES": "Entra y sale del grupo, enfocando la opción marcada"
+      }
+    },
+    {
+      "keys": ["↑", "↓", "←", "→"],
+      "action": {
+        "pt-BR": "Move a seleção para a opção anterior ou seguinte",
+        "en-US": "Moves the selection to the previous or next option",
+        "es-ES": "Mueve la selección a la opción anterior o siguiente"
+      }
+    },
+    {
+      "keys": ["Space"],
+      "action": {
+        "pt-BR": "Marca a opção focada",
+        "en-US": "Checks the focused option",
+        "es-ES": "Marca la opción enfocada"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O contêiner tem `role=\"radiogroup\"`; dentro de `MsField`, recebe `aria-labelledby`, `aria-describedby` e `aria-invalid` do campo. Fora dele, use `aria-label`.\n- As opções são `input type=\"radio\"` nativos com o mesmo `name`.\n- `Tab`: entra e sai do grupo, focando a opção marcada.\n- `Setas`: movem a seleção entre as opções (comportamento nativo do navegador).\n- `Espaço`: marca a opção focada.",
-    "en-US": "- The container has `role=\"radiogroup\"`; inside `MsField`, it gets `aria-labelledby`, `aria-describedby` and `aria-invalid` from the field. Outside of it, use `aria-label`.\n- The options are native `input type=\"radio\"` elements sharing the same `name`.\n- `Tab`: moves into and out of the group, focusing the checked option.\n- `Arrow keys`: move the selection between options (native browser behavior).\n- `Space`: checks the focused option.",
-    "es-ES": "- El contenedor tiene `role=\"radiogroup\"`; dentro de `MsField`, recibe `aria-labelledby`, `aria-describedby` y `aria-invalid` del campo. Fuera de él, usa `aria-label`.\n- Las opciones son `input type=\"radio\"` nativos con el mismo `name`.\n- `Tab`: entra y sale del grupo, enfocando la opción marcada.\n- `Flechas`: mueven la selección entre las opciones (comportamiento nativo del navegador).\n- `Espacio`: marca la opción enfocada."
-  }
+    "pt-BR": "- O contêiner tem `role=\"radiogroup\"`; dentro de `MsField`, recebe `aria-labelledby`, `aria-describedby` e `aria-invalid` do campo. Fora dele, use `aria-label`.\n- As opções são `input type=\"radio\"` nativos com o mesmo `name`, então a navegação por setas é a nativa do navegador.\n- `disabled` no grupo desabilita todos os inputs.",
+    "en-US": "- The container has `role=\"radiogroup\"`; inside `MsField`, it gets `aria-labelledby`, `aria-describedby` and `aria-invalid` from the field. Outside of it, use `aria-label`.\n- The options are native `input type=\"radio\"` elements sharing the same `name`, so arrow-key navigation is the browser's native one.\n- `disabled` on the group disables every input.",
+    "es-ES": "- El contenedor tiene `role=\"radiogroup\"`; dentro de `MsField`, recibe `aria-labelledby`, `aria-describedby` y `aria-invalid` del campo. Fuera de él, usa `aria-label`.\n- Las opciones son `input type=\"radio\"` nativos con el mismo `name`, así que la navegación con flechas es la nativa del navegador.\n- `disabled` en el grupo deshabilita todos los inputs."
+  },
+  "related": ["radio", "segmented-control", "choicebox", "native-select"]
 }

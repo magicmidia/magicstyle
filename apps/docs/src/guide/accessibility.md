@@ -46,7 +46,6 @@ Interactive components follow the [WAI-ARIA Authoring Practices Guide](https://w
 | Slider             | [Range](/components/range), [Rating](/components/rating)                                                                       |
 | Switch             | [Switch](/components/switch)                                                                                                   |
 | Tabs               | [Tabs](/components/tabs)                                                                                                       |
-| Toolbar            | [Dock](/components/dock)                                                                                                       |
 | Tooltip            | [Tooltip](/components/tooltip)                                                                                                 |
 | Tree View          | [Tree](/components/tree)                                                                                                       |
 | Window Splitter    | [Split Pane](/components/split-pane)                                                                                           |

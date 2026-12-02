@@ -10,8 +10,8 @@ const color = ref("#0f766e");
 </script>
 
 <template>
-  <div style="display: grid; gap: 8px">
-    <p style="margin: 0">{{ t.brandPalette }}</p>
+  <div class="ms-u-grid ms-u-gap-2">
+    <p class="ms-u-m-0">{{ t.brandPalette }}</p>
     <MsColorPicker v-model="color" :swatches="brand" :show-input="false" />
   </div>
 </template>

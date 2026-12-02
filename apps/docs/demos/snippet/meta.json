@@ -4,6 +4,33 @@
     "en-US": "Displays one-line terminal commands with a copy button, with optional tabs to switch between package managers.",
     "es-ES": "Muestra comandos de terminal de una línea con botón para copiar y pestañas opcionales para alternar entre gestores de paquetes."
   },
+  "features": [
+    {
+      "pt-BR": "Comando único ou abas por gerenciador de pacotes com v-model:activeTab",
+      "en-US": "Single command or per-package-manager tabs with v-model:activeTab",
+      "es-ES": "Comando único o pestañas por gestor de paquetes con v-model:activeTab"
+    },
+    {
+      "pt-BR": "Prompt configurável por snippet ou por aba, copiado só com copyPrompt",
+      "en-US": "Configurable prompt per snippet or tab, copied only with copyPrompt",
+      "es-ES": "Prompt configurable por fragmento o por pestaña, copiado solo con copyPrompt"
+    },
+    {
+      "pt-BR": "Botão de copiar com tempo de confirmação configurável",
+      "en-US": "Copy button with a configurable confirmation timeout",
+      "es-ES": "Botón de copiar con tiempo de confirmación configurable"
+    },
+    {
+      "pt-BR": "Variantes default, bordered e flat, três tamanhos e tons",
+      "en-US": "default, bordered and flat variants, three sizes and tones",
+      "es-ES": "Variantes default, bordered y flat, tres tamaños y tonos"
+    },
+    {
+      "pt-BR": "Abas com o padrão tablist e tabindex móvel",
+      "en-US": "Tabs following the tablist pattern with a roving tabindex",
+      "es-ES": "Pestañas con el patrón tablist y tabindex móvil"
+    }
+  ],
   "demos": [
     {
       "file": "Install",
@@ -20,7 +47,11 @@
     },
     {
       "file": "Basic",
-      "title": { "pt-BR": "Comando único", "en-US": "Single command", "es-ES": "Comando único" },
+      "title": {
+        "pt-BR": "Comando único",
+        "en-US": "Single command",
+        "es-ES": "Comando único"
+      },
       "description": {
         "pt-BR": "Com `code`, o snippet mostra o prompt `$ ` e copia apenas o comando.",
         "en-US": "With `code`, the snippet shows the `$ ` prompt and copies only the command.",
@@ -54,9 +85,44 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para a aba ativa e depois para o botão de copiar",
+        "en-US": "Moves focus to the active tab, then to the copy button",
+        "es-ES": "Mueve el foco a la pestaña activa y luego al botón de copiar"
+      }
+    },
+    {
+      "keys": ["←", "→"],
+      "action": {
+        "pt-BR": "Seleciona e foca a aba anterior ou a seguinte, em loop",
+        "en-US": "Selects and focuses the previous or next tab, wrapping around",
+        "es-ES": "Selecciona y enfoca la pestaña anterior o la siguiente, en bucle"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Seleciona e foca a primeira ou a última aba",
+        "en-US": "Selects and focuses the first or last tab",
+        "es-ES": "Selecciona y enfoca la primera o la última pestaña"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Copia o comando quando o botão de copiar está focado",
+        "en-US": "Copies the command when the copy button has focus",
+        "es-ES": "Copia el comando cuando el botón de copiar tiene el foco"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- As abas seguem o padrão `tablist`/`tab`/`tabpanel`, com `aria-selected` e tabindex móvel: só a aba ativa está na ordem de `Tab`.\n- `←` / `→`: ativam a aba anterior ou a seguinte (em loop). Atenção: o foco do teclado permanece no botão da aba anterior.\n- O prompt é `aria-hidden=\"true\"`, então leitores de tela leem só o comando.\n- O botão de copiar é um `<button>` com `aria-label` traduzido que muda após a cópia.",
-    "en-US": "- Tabs follow the `tablist`/`tab`/`tabpanel` pattern, with `aria-selected` and a roving tabindex: only the active tab is in the `Tab` order.\n- `←` / `→`: activate the previous or next tab (wrapping around). Note: keyboard focus stays on the previous tab button.\n- The prompt is `aria-hidden=\"true\"`, so screen readers read only the command.\n- The copy button is a `<button>` with a translated `aria-label` that changes after copying.",
-    "es-ES": "- Las pestañas siguen el patrón `tablist`/`tab`/`tabpanel`, con `aria-selected` y tabindex móvil: solo la pestaña activa está en el orden de `Tab`.\n- `←` / `→`: activan la pestaña anterior o la siguiente (en bucle). Atención: el foco del teclado permanece en el botón de la pestaña anterior.\n- El prompt es `aria-hidden=\"true\"`, así que los lectores de pantalla leen solo el comando.\n- El botón para copiar es un `<button>` con un `aria-label` traducido que cambia después de copiar."
-  }
+    "pt-BR": "- As abas seguem o padrão `tablist`/`tab`/`tabpanel`, com `aria-selected`, `aria-controls` e tabindex móvel: só a aba ativa está na ordem de `Tab`, e as setas movem o foco junto com a seleção.\n- O prompt é `aria-hidden=\"true\"`, então leitores de tela leem só o comando.\n- O botão de copiar é um `<button>` com `aria-label` traduzido que muda após a cópia.",
+    "en-US": "- Tabs follow the `tablist`/`tab`/`tabpanel` pattern, with `aria-selected`, `aria-controls` and a roving tabindex: only the active tab is in the `Tab` order, and the arrow keys move focus along with the selection.\n- The prompt is `aria-hidden=\"true\"`, so screen readers read only the command.\n- The copy button is a `<button>` with a translated `aria-label` that changes after copying.",
+    "es-ES": "- Las pestañas siguen el patrón `tablist`/`tab`/`tabpanel`, con `aria-selected`, `aria-controls` y tabindex móvil: solo la pestaña activa está en el orden de `Tab`, y las flechas mueven el foco junto con la selección.\n- El prompt es `aria-hidden=\"true\"`, así que los lectores de pantalla leen solo el comando.\n- El botón para copiar es un `<button>` con un `aria-label` traducido que cambia después de copiar."
+  },
+  "related": ["code-block", "code", "tabs"]
 }

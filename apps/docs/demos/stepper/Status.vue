@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 640px">
+  <div class="ms-u-w-full ms-u-max-w-2xl">
     <MsStepper :model-value="2">
       <MsStep :index="0" :title="t.build" :subtitle="t.buildTime" />
       <MsStep :index="1" :title="t.tests" :subtitle="t.testsTime" />

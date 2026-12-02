@@ -52,6 +52,8 @@ interface ApiProp {
   default?: string;
   description: string;
   deprecated?: string;
+  /** Version that introduced the prop (JSDoc `@since`), when newer than the component. */
+  since?: string;
 }
 interface ApiDoc {
   name: string;
@@ -143,6 +145,8 @@ for (const { name, file } of exports) {
         if (def !== undefined && def !== "undefined") prop.default = clean(def);
         const deprecated = p.tags.find((t) => t.name === "deprecated");
         if (deprecated) prop.deprecated = deprecated.text ?? "";
+        const since = p.tags.find((t) => t.name === "since")?.text?.trim();
+        if (since) prop.since = since;
         if (!prop.description) missing.push(`${name}.${p.name}`);
         return prop;
       })

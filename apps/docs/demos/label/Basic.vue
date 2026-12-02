@@ -8,7 +8,7 @@ const email = ref("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 6px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-w-full ms-u-max-w-sm" style="gap: 6px">
     <MsLabel for="label-demo-email">{{ t.email }}</MsLabel>
     <MsInput id="label-demo-email" v-model="email" type="email" :placeholder="t.emailPlaceholder" />
   </div>

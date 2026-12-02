@@ -4,10 +4,42 @@
     "en-US": "Data table composed of `MsTableHead`, `MsTableBody`, `MsTableFooter`, rows and cells, with sorting, stripes, borders, density and a sticky header.",
     "es-ES": "Tabla de datos compuesta por `MsTableHead`, `MsTableBody`, `MsTableFooter`, filas y celdas, con ordenación, filas alternas, bordes, densidad y encabezado fijo."
   },
+  "features": [
+    {
+      "pt-BR": "Tabela nativa com cabeçalho, corpo, rodapé e caption",
+      "en-US": "Native table with head, body, footer and caption",
+      "es-ES": "Tabla nativa con encabezado, cuerpo, pie y caption"
+    },
+    {
+      "pt-BR": "Linhas zebradas, bordas, destaque ao passar o mouse e cinco densidades",
+      "en-US": "Striped rows, borders, row hover and five densities",
+      "es-ES": "Filas alternas, bordes, resaltado al pasar el ratón y cinco densidades"
+    },
+    {
+      "pt-BR": "Cabeçalho fixo durante a rolagem vertical",
+      "en-US": "Sticky header during vertical scrolling",
+      "es-ES": "Encabezado fijo durante el desplazamiento vertical"
+    },
+    {
+      "pt-BR": "Colunas ordenáveis com botão nativo e aria-sort",
+      "en-US": "Sortable columns with a native button and aria-sort",
+      "es-ES": "Columnas ordenables con botón nativo y aria-sort"
+    },
+    {
+      "pt-BR": "Container com rolagem vira uma região focável e rotulada",
+      "en-US": "A scrolling container becomes a focusable, labelled region",
+      "es-ES": "Un contenedor con desplazamiento pasa a ser una región enfocable y etiquetada"
+    }
+  ],
+  "anatomy": "<MsTable caption=\"…\">\n  <MsTableHead>\n    <MsTableRow>\n      <MsTableHeaderCell sortable />\n    </MsTableRow>\n  </MsTableHead>\n  <MsTableBody>\n    <MsTableRow>\n      <MsTableCell />\n    </MsTableRow>\n  </MsTableBody>\n  <MsTableFooter />\n</MsTable>",
   "demos": [
     {
       "file": "Invoices",
-      "title": { "pt-BR": "Faturas", "en-US": "Invoices", "es-ES": "Facturas" },
+      "title": {
+        "pt-BR": "Faturas",
+        "en-US": "Invoices",
+        "es-ES": "Facturas"
+      },
       "description": {
         "pt-BR": "Colunas com `sortable` exibem o indicador de `sort-direction` e emitem `click`; você ordena os dados. `MsTableFooter` traz o total e `caption` descreve a tabela.",
         "en-US": "Columns with `sortable` show the `sort-direction` indicator and emit `click`; you sort the data. `MsTableFooter` holds the total and `caption` describes the table.",
@@ -42,7 +74,11 @@
     },
     {
       "file": "StickyHeader",
-      "title": { "pt-BR": "Cabeçalho fixo", "en-US": "Sticky header", "es-ES": "Encabezado fijo" },
+      "title": {
+        "pt-BR": "Cabeçalho fixo",
+        "en-US": "Sticky header",
+        "es-ES": "Encabezado fijo"
+      },
       "description": {
         "pt-BR": "Com `sticky-header` e uma altura máxima no contêiner, o cabeçalho continua visível durante a rolagem.",
         "en-US": "With `sticky-header` and a max height on the container, the header stays visible while scrolling.",
@@ -50,9 +86,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Aciona o cabeçalho ordenável focado, emitindo click",
+        "en-US": "Activates the focused sortable header, emitting click",
+        "es-ES": "Activa el encabezado ordenable enfocado y emite click"
+      }
+    },
+    {
+      "keys": ["↑", "↓", "←", "→"],
+      "action": {
+        "pt-BR": "Rola a tabela quando o container com rolagem está focado",
+        "en-US": "Scrolls the table when its scrolling container has focus",
+        "es-ES": "Desplaza la tabla cuando el contenedor con desplazamiento tiene el foco"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza uma `<table>` nativa com `<thead>`, `<tbody>`, `<tfoot>`, `<th>` e `<td>`; `caption` gera um `<caption>` que nomeia a tabela.\n- Colunas `sortable` recebem `aria-sort` (`ascending`, `descending` ou `none`).\n- O cabeçalho ordenável responde apenas ao clique: o `<th>` não é focável nem reage a `Enter`/`Espaço`, então ofereça outra forma de ordenar para quem usa teclado.\n- `selected` e `clickable` são apenas visuais; exponha a seleção com um controle real, como um `MsCheckbox` com `aria-label`.",
-    "en-US": "- Renders a native `<table>` with `<thead>`, `<tbody>`, `<tfoot>`, `<th>` and `<td>`; `caption` renders a `<caption>` that names the table.\n- `sortable` columns get `aria-sort` (`ascending`, `descending` or `none`).\n- The sortable header only responds to clicks: the `<th>` isn't focusable and doesn't react to `Enter`/`Space`, so offer another way to sort for keyboard users.\n- `selected` and `clickable` are visual only; expose selection through a real control, such as an `MsCheckbox` with an `aria-label`.",
-    "es-ES": "- Renderiza una `<table>` nativa con `<thead>`, `<tbody>`, `<tfoot>`, `<th>` y `<td>`; `caption` genera un `<caption>` que nombra la tabla.\n- Las columnas `sortable` reciben `aria-sort` (`ascending`, `descending` o `none`).\n- El encabezado ordenable solo responde al clic: el `<th>` no es enfocable ni reacciona a `Enter`/`Espacio`, así que ofrece otra forma de ordenar para quienes usan teclado.\n- `selected` y `clickable` son solo visuales; expón la selección con un control real, como un `MsCheckbox` con `aria-label`."
-  }
+    "pt-BR": "- Renderiza uma `<table>` nativa com `<thead>`, `<tbody>`, `<tfoot>`, `<th>` e `<td>`; `caption` gera um `<caption>` que nomeia a tabela.\n- Colunas `sortable` recebem `aria-sort` (`ascending`, `descending` ou `none`) e um `<button>` nativo dentro do `<th>`; atualize `sort-direction` em resposta ao `click`.\n- Quando o conteúdo transborda, o container vira uma `region` focável (`tabindex=\"0\"`), rotulada pelo `caption` ou pelo texto traduzido \"Tabela\".\n- `selected` e `clickable` são apenas visuais; exponha a seleção com um controle real, como um `MsCheckbox` com `aria-label`.",
+    "en-US": "- Renders a native `<table>` with `<thead>`, `<tbody>`, `<tfoot>`, `<th>` and `<td>`; `caption` renders a `<caption>` that names the table.\n- `sortable` columns get `aria-sort` (`ascending`, `descending` or `none`) and a native `<button>` inside the `<th>`; update `sort-direction` in response to `click`.\n- When the content overflows, the container becomes a focusable `region` (`tabindex=\"0\"`) labelled by the `caption` or the translated text \"Table\".\n- `selected` and `clickable` are visual only; expose selection through a real control, such as an `MsCheckbox` with an `aria-label`.",
+    "es-ES": "- Renderiza una `<table>` nativa con `<thead>`, `<tbody>`, `<tfoot>`, `<th>` y `<td>`; `caption` genera un `<caption>` que nombra la tabla.\n- Las columnas `sortable` reciben `aria-sort` (`ascending`, `descending` o `none`) y un `<button>` nativo dentro del `<th>`; actualiza `sort-direction` en respuesta al `click`.\n- Cuando el contenido desborda, el contenedor pasa a ser una `region` enfocable (`tabindex=\"0\"`), etiquetada por el `caption` o por el texto traducido \"Tabla\".\n- `selected` y `clickable` son solo visuales; expón la selección con un control real, como un `MsCheckbox` con `aria-label`."
+  },
+  "related": ["list", "pagination", "checkbox"]
 }

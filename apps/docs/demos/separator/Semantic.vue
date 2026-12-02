@@ -6,9 +6,9 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <article style="width: 100%; max-width: 460px; line-height: 1.7">
-    <p style="margin: 0">{{ t.chapterEnd }}</p>
+  <article class="ms-u-w-full ms-u-max-w-md" style="line-height: 1.7">
+    <p class="ms-u-m-0">{{ t.chapterEnd }}</p>
     <MsSeparator :decorative="false" variant="dotted" spacing="lg" />
-    <p style="margin: 0">{{ t.chapterStart }}</p>
+    <p class="ms-u-m-0">{{ t.chapterStart }}</p>
   </article>
 </template>

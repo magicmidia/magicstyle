@@ -4,10 +4,42 @@
     "en-US": "`MsSplitPane` splits an area into two panels resizable by dragging or keyboard. It takes 100% of its parent's height, so give the container a height.",
     "es-ES": "`MsSplitPane` divide un área en dos paneles redimensionables arrastrando o con el teclado. Ocupa el 100 % de la altura del padre, así que da una altura al contenedor."
   },
+  "features": [
+    {
+      "pt-BR": "Painéis lado a lado ou empilhados com direction",
+      "en-US": "Side-by-side or stacked panes with direction",
+      "es-ES": "Paneles lado a lado o apilados con direction"
+    },
+    {
+      "pt-BR": "Tamanho do primeiro painel em porcentagem com v-model:split",
+      "en-US": "First-pane size as a percentage with v-model:split",
+      "es-ES": "Tamaño del primer panel en porcentaje con v-model:split"
+    },
+    {
+      "pt-BR": "Limites min e max, em porcentagem",
+      "en-US": "min and max limits, in percent",
+      "es-ES": "Límites min y max, en porcentaje"
+    },
+    {
+      "pt-BR": "Arraste com mouse, toque ou caneta via pointer events",
+      "en-US": "Drag with mouse, touch or pen through pointer events",
+      "es-ES": "Arrastre con ratón, táctil o lápiz mediante pointer events"
+    },
+    {
+      "pt-BR": "Divisor focável que segue o padrão APG de separador de janela",
+      "en-US": "Focusable divider following the APG window splitter pattern",
+      "es-ES": "Divisor enfocable que sigue el patrón APG de separador de ventana"
+    }
+  ],
+  "anatomy": "<MsSplitPane v-model:split=\"split\">\n  <template #first />\n  <template #second />\n</MsSplitPane>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Os slots `first` e `second` recebem os painéis; arraste o divisor para redimensionar.",
         "en-US": "The `first` and `second` slots hold the panels; drag the divider to resize.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "Vertical",
-      "title": { "pt-BR": "Vertical", "en-US": "Vertical", "es-ES": "Vertical" },
+      "title": {
+        "pt-BR": "Vertical",
+        "en-US": "Vertical",
+        "es-ES": "Vertical"
+      },
       "description": {
         "pt-BR": "`direction=\"vertical\"` empilha os painéis; `split` define a porcentagem inicial do primeiro.",
         "en-US": "`direction=\"vertical\"` stacks the panels; `split` sets the first panel's initial percentage.",
@@ -38,7 +74,11 @@
     },
     {
       "file": "Nested",
-      "title": { "pt-BR": "Aninhado", "en-US": "Nested", "es-ES": "Anidado" },
+      "title": {
+        "pt-BR": "Aninhado",
+        "en-US": "Nested",
+        "es-ES": "Anidado"
+      },
       "description": {
         "pt-BR": "Um split vertical dentro do segundo painel monta o layout clássico de IDE: arquivos, editor e terminal.",
         "en-US": "A vertical split inside the second panel builds the classic IDE layout: files, editor and terminal.",
@@ -46,9 +86,52 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["←", "→"],
+      "action": {
+        "pt-BR": "Move o divisor 1% em uma divisão horizontal (invertido em RTL)",
+        "en-US": "Moves the divider by 1% in a horizontal split (reversed in RTL)",
+        "es-ES": "Mueve el divisor un 1 % en una división horizontal (invertido en RTL)"
+      }
+    },
+    {
+      "keys": ["↑", "↓"],
+      "action": {
+        "pt-BR": "Move o divisor 1% em uma divisão vertical",
+        "en-US": "Moves the divider by 1% in a vertical split",
+        "es-ES": "Mueve el divisor un 1 % en una división vertical"
+      }
+    },
+    {
+      "keys": ["Shift+←", "Shift+→", "Shift+↑", "Shift+↓"],
+      "action": {
+        "pt-BR": "Move o divisor 10%",
+        "en-US": "Moves the divider by 10%",
+        "es-ES": "Mueve el divisor un 10 %"
+      }
+    },
+    {
+      "keys": ["Home"],
+      "action": {
+        "pt-BR": "Reduz o primeiro painel ao tamanho min",
+        "en-US": "Shrinks the first pane to min",
+        "es-ES": "Reduce el primer panel al tamaño min"
+      }
+    },
+    {
+      "keys": ["End"],
+      "action": {
+        "pt-BR": "Aumenta o primeiro painel até o tamanho max",
+        "en-US": "Grows the first pane to max",
+        "es-ES": "Amplía el primer panel hasta el tamaño max"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O divisor segue o padrão APG de separador de janela: `role=\"separator\"`, `tabindex=\"0\"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, `aria-orientation` e `aria-label` vindo das mensagens da biblioteca.\n- `Seta esquerda` / `Seta direita` (horizontal) ou `Seta para cima` / `Seta para baixo` (vertical): move 1%; com `Shift`, 10%. Em RTL, as setas horizontais se invertem.\n- `Home` / `End`: vai para `min` ou `max`.",
-    "en-US": "- The divider follows the APG window splitter pattern: `role=\"separator\"`, `tabindex=\"0\"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, `aria-orientation` and an `aria-label` from the library messages.\n- `ArrowLeft` / `ArrowRight` (horizontal) or `ArrowUp` / `ArrowDown` (vertical): move 1%; with `Shift`, 10%. In RTL, horizontal arrows are reversed.\n- `Home` / `End`: jump to `min` or `max`.",
-    "es-ES": "- El divisor sigue el patrón APG de separador de ventana: `role=\"separator\"`, `tabindex=\"0\"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, `aria-orientation` y un `aria-label` de los mensajes de la biblioteca.\n- `Flecha izquierda` / `Flecha derecha` (horizontal) o `Flecha arriba` / `Flecha abajo` (vertical): mueve un 1 %; con `Shift`, un 10 %. En RTL, las flechas horizontales se invierten.\n- `Inicio` / `Fin`: salta a `min` o `max`."
-  }
+    "pt-BR": "- O divisor segue o padrão APG de separador de janela: `role=\"separator\"`, `tabindex=\"0\"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, `aria-orientation` e `aria-label` vindo das mensagens da biblioteca.\n- `aria-valuenow` acompanha o tamanho do primeiro painel em porcentagem, tanto no arraste quanto no teclado.\n- O divisor não tem `aria-controls`; se os painéis tiverem nomes, deixe claro no conteúdo qual painel é redimensionado.",
+    "en-US": "- The divider follows the APG window splitter pattern: `role=\"separator\"`, `tabindex=\"0\"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, `aria-orientation` and an `aria-label` from the library messages.\n- `aria-valuenow` tracks the first pane's size in percent, whether it changes by dragging or from the keyboard.\n- The divider has no `aria-controls`; if the panes have names, make it clear in the content which pane is being resized.",
+    "es-ES": "- El divisor sigue el patrón APG de separador de ventana: `role=\"separator\"`, `tabindex=\"0\"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, `aria-orientation` y un `aria-label` de los mensajes de la biblioteca.\n- `aria-valuenow` sigue el tamaño del primer panel en porcentaje, tanto al arrastrar como con el teclado.\n- El divisor no tiene `aria-controls`; si los paneles tienen nombre, deja claro en el contenido qué panel se redimensiona."
+  },
+  "related": ["separator", "scrollbar", "app-shell"]
 }

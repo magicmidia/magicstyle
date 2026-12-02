@@ -13,7 +13,7 @@ const promos = computed(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 640px">
+  <div class="ms-u-w-full ms-u-max-w-2xl">
     <MsCarousel autoplay :interval="5000" :total-slides="promos.length">
       <MsCarouselSlide v-for="promo in promos" :key="promo.title">
         <div

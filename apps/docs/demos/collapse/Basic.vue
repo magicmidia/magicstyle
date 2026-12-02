@@ -8,7 +8,7 @@ const open = ref(true);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 520px">
+  <div class="ms-u-w-full ms-u-max-w-lg">
     <MsCollapse v-model="open" :title="t.basicTitle">
       <p>{{ t.basicBody }}</p>
     </MsCollapse>

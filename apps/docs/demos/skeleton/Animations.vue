@@ -7,15 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: auto 1fr;
-      align-items: center;
-      gap: 12px 16px;
-      width: 100%;
-      max-width: 420px;
-      font-size: 14px;
-    "
+    class="ms-u-grid ms-u-items-center ms-u-w-full ms-u-max-w-md"
+    style="grid-template-columns: auto 1fr; gap: 12px 16px; font-size: 14px"
   >
     <span>{{ t.pulse }}</span>
     <MsSkeleton animation="pulse" />

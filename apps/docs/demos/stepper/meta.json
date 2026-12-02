@@ -4,10 +4,42 @@
     "en-US": "The stepper shows progress through a process with numbered steps, such as checkout, onboarding or a deploy pipeline.",
     "es-ES": "El stepper muestra el progreso en un proceso con pasos numerados, como un checkout, un onboarding o un pipeline de despliegue."
   },
+  "features": [
+    {
+      "pt-BR": "Passos numerados em layout horizontal ou vertical",
+      "en-US": "Numbered steps in a horizontal or vertical layout",
+      "es-ES": "Pasos numerados en disposición horizontal o vertical"
+    },
+    {
+      "pt-BR": "Status concluído, atual, próximo ou erro, derivado ou explícito",
+      "en-US": "Complete, current, upcoming or error status, derived or explicit",
+      "es-ES": "Estado completado, actual, próximo o error, derivado o explícito"
+    },
+    {
+      "pt-BR": "Passos clicáveis opcionais com v-model",
+      "en-US": "Optional clickable steps with v-model",
+      "es-ES": "Pasos clicables opcionales con v-model"
+    },
+    {
+      "pt-BR": "Título, subtítulo e conteúdo por passo",
+      "en-US": "Title, subtitle and content per step",
+      "es-ES": "Título, subtítulo y contenido por paso"
+    },
+    {
+      "pt-BR": "Slot indicator para trocar o número ou o visto",
+      "en-US": "Indicator slot to replace the number or check mark",
+      "es-ES": "Slot indicator para reemplazar el número o la marca"
+    }
+  ],
+  "anatomy": "<MsStepper v-model=\"step\" clickable>\n  <MsStep :index=\"0\" title=\"Cart\">\n    <template #indicator />\n    <template #subtitle />\n    <!-- default slot: step content -->\n  </MsStep>\n  <MsStep :index=\"1\" title=\"Payment\" />\n</MsStepper>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`v-model` guarda o índice da etapa atual; etapas anteriores ficam concluídas e as seguintes, pendentes.",
         "en-US": "`v-model` holds the current step index; earlier steps show as complete and later ones as upcoming.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "Vertical",
-      "title": { "pt-BR": "Vertical", "en-US": "Vertical", "es-ES": "Vertical" },
+      "title": {
+        "pt-BR": "Vertical",
+        "en-US": "Vertical",
+        "es-ES": "Vertical"
+      },
       "description": {
         "pt-BR": "`direction=\"vertical\"` com `subtitle` funciona bem para rastrear um pedido.",
         "en-US": "`direction=\"vertical\"` with `subtitle` works well for order tracking.",
@@ -50,9 +86,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Com clickable, passa pelos passos habilitados",
+        "en-US": "With clickable, moves through the enabled steps",
+        "es-ES": "Con clickable, recorre los pasos habilitados"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Com clickable, vai para o passo focado",
+        "en-US": "With clickable, goes to the focused step",
+        "es-ES": "Con clickable, va al paso enfocado"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza `<nav>` com `aria-label` vindo das mensagens da biblioteca e uma lista ordenada `<ol>`.\n- A etapa atual recebe `aria-current=\"step\"`; o indicador numérico tem `aria-hidden=\"true\"`.\n- Cada etapa é um `<button>`, desabilitado quando o stepper não é `clickable`.\n- Com `clickable`: `Tab` percorre as etapas e `Enter` ou `Espaço` ativa a etapa focada.",
-    "en-US": "- Renders a `<nav>` with an `aria-label` from the library messages and an ordered `<ol>` list.\n- The current step gets `aria-current=\"step\"`; the number indicator is `aria-hidden=\"true\"`.\n- Each step is a `<button>`, disabled when the stepper is not `clickable`.\n- With `clickable`: `Tab` moves through steps and `Enter` or `Space` activates the focused step.",
-    "es-ES": "- Renderiza un `<nav>` con un `aria-label` de los mensajes de la biblioteca y una lista ordenada `<ol>`.\n- El paso actual recibe `aria-current=\"step\"`; el indicador numérico es `aria-hidden=\"true\"`.\n- Cada paso es un `<button>`, deshabilitado cuando el stepper no es `clickable`.\n- Con `clickable`: `Tab` recorre los pasos y `Enter` o `Espacio` activa el paso enfocado."
-  }
+    "pt-BR": "- Renderiza um `<nav>` com `aria-label` das mensagens da biblioteca e uma lista ordenada `<ol>`.\n- O passo atual recebe `aria-current=\"step\"`; o indicador (número ou visto) e o conector têm `aria-hidden=\"true\"`.\n- Cada passo é um `<button>`, desabilitado (e fora da ordem de tabulação) quando o stepper não é `clickable` ou o passo tem `disabled`.\n- Os status concluído e erro são só visuais: se forem importantes, informe-os no `subtitle` ou em texto `ms-visually-hidden`.",
+    "en-US": "- Renders a `<nav>` with an `aria-label` from the library messages and an ordered `<ol>` list.\n- The current step gets `aria-current=\"step\"`; the indicator (number or check mark) and the connector are `aria-hidden=\"true\"`.\n- Each step is a `<button>`, disabled (and out of the tab order) when the stepper is not `clickable` or the step has `disabled`.\n- Complete and error statuses are visual only: if they matter, state them in the `subtitle` or in `ms-visually-hidden` text.",
+    "es-ES": "- Renderiza un `<nav>` con un `aria-label` de los mensajes de la biblioteca y una lista ordenada `<ol>`.\n- El paso actual recibe `aria-current=\"step\"`; el indicador (número o marca) y el conector tienen `aria-hidden=\"true\"`.\n- Cada paso es un `<button>`, deshabilitado (y fuera del orden de tabulación) cuando el stepper no es `clickable` o el paso tiene `disabled`.\n- Los estados completado y error son solo visuales: si importan, indícalos en el `subtitle` o en texto `ms-visually-hidden`."
+  },
+  "related": ["form-wizard", "progress", "tabs", "timeline"]
 }

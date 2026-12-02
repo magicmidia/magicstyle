@@ -4,10 +4,41 @@
     "en-US": "Use the color picker to customize themes, labels and brands. It combines the browser's native picker, a hex field and a palette of swatches.",
     "es-ES": "Usa el selector de color para personalizar temas, etiquetas y marcas. Combina el selector nativo del navegador, un campo hexadecimal y una paleta de muestras."
   },
+  "features": [
+    {
+      "pt-BR": "Seletor de cor nativo com pré-visualização da cor",
+      "en-US": "Native color input with a live color preview",
+      "es-ES": "Selector nativo de color con vista previa del color"
+    },
+    {
+      "pt-BR": "Campo hexadecimal opcional, aplicado ao confirmar",
+      "en-US": "Optional hex text field, applied on change",
+      "es-ES": "Campo hexadecimal opcional, aplicado al confirmar"
+    },
+    {
+      "pt-BR": "Paleta de 12 amostras padrão, substituível por swatches",
+      "en-US": "Palette of 12 default swatches, replaceable with swatches",
+      "es-ES": "Paleta de 12 muestras por defecto, reemplazable con swatches"
+    },
+    {
+      "pt-BR": "Integra com MsField para rótulo e descrição",
+      "en-US": "Integrates with MsField for label and description",
+      "es-ES": "Se integra con MsField para etiqueta y descripción"
+    },
+    {
+      "pt-BR": "Estado desabilitado que bloqueia todos os controles",
+      "en-US": "Disabled state that locks every control",
+      "es-ES": "Estado deshabilitado que bloquea todos los controles"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "O `v-model` recebe a cor em hexadecimal; o padrão é `#6366f1`.",
         "en-US": "`v-model` holds the color as a hex string; the default is `#6366f1`.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "CustomSwatches",
-      "title": { "pt-BR": "Paleta própria", "en-US": "Custom palette", "es-ES": "Paleta propia" },
+      "title": {
+        "pt-BR": "Paleta própria",
+        "en-US": "Custom palette",
+        "es-ES": "Paleta propia"
+      },
       "description": {
         "pt-BR": "Troque as amostras com `swatches` e esconda o campo de texto com `:show-input=\"false\"`.",
         "en-US": "Replace the swatches with `swatches` and hide the text field with `:show-input=\"false\"`.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "WithField",
-      "title": { "pt-BR": "Com MsField", "en-US": "With MsField", "es-ES": "Con MsField" },
+      "title": {
+        "pt-BR": "Com MsField",
+        "en-US": "With MsField",
+        "es-ES": "Con MsField"
+      },
       "description": {
         "pt-BR": "Dentro de um `MsField`, o rótulo e a descrição ficam ligados ao seletor nativo.",
         "en-US": "Inside an `MsField`, the label and description are linked to the native picker.",
@@ -34,7 +73,11 @@
     },
     {
       "file": "LivePreview",
-      "title": { "pt-BR": "Pré-visualização", "en-US": "Live preview", "es-ES": "Vista previa" },
+      "title": {
+        "pt-BR": "Pré-visualização",
+        "en-US": "Live preview",
+        "es-ES": "Vista previa"
+      },
       "description": {
         "pt-BR": "Use o valor do `v-model` para atualizar a interface enquanto a cor muda, como na cor de uma etiqueta.",
         "en-US": "Use the `v-model` value to update the UI as the color changes, like the color of a label.",
@@ -43,7 +86,11 @@
     },
     {
       "file": "Disabled",
-      "title": { "pt-BR": "Desabilitado", "en-US": "Disabled", "es-ES": "Deshabilitado" },
+      "title": {
+        "pt-BR": "Desabilitado",
+        "en-US": "Disabled",
+        "es-ES": "Deshabilitado"
+      },
       "description": {
         "pt-BR": "`disabled` bloqueia o seletor nativo, o campo hexadecimal e as amostras.",
         "en-US": "`disabled` locks the native picker, the hex field and the swatches.",
@@ -51,9 +98,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Passa pelo seletor nativo, pelo campo hexadecimal e por cada amostra",
+        "en-US": "Moves through the native picker, the hex field and each swatch",
+        "es-ES": "Recorre el selector nativo, el campo hexadecimal y cada muestra"
+      }
+    },
+    {
+      "keys": ["Enter"],
+      "action": {
+        "pt-BR": "No campo hexadecimal, aplica o valor digitado",
+        "en-US": "In the hex field, applies the typed value",
+        "es-ES": "En el campo hexadecimal, aplica el valor escrito"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Em uma amostra, aplica a cor",
+        "en-US": "On a swatch, applies the color",
+        "es-ES": "En una muestra, aplica el color"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O seletor é um `<input type=\"color\">` nativo; fora de um `MsField`, recebe um `aria-label` padrão das mensagens da biblioteca.\n- O campo hexadecimal tem `aria-label` próprio e aplica o valor no evento `change` (ao sair do campo ou pressionar `Enter`).\n- Cada amostra é um `<button>` com `aria-label` que inclui o código da cor: `Tab` percorre as amostras e `Enter`/`Espaço` aplicam a cor.\n- A amostra ativa só é indicada visualmente; não há `aria-pressed`.",
-    "en-US": "- The picker is a native `<input type=\"color\">`; outside an `MsField`, it gets a default `aria-label` from the library messages.\n- The hex field has its own `aria-label` and applies the value on `change` (when leaving the field or pressing `Enter`).\n- Each swatch is a `<button>` with an `aria-label` that includes the color code: `Tab` moves through the swatches and `Enter`/`Space` apply the color.\n- The active swatch is only indicated visually; there is no `aria-pressed`.",
-    "es-ES": "- El selector es un `<input type=\"color\">` nativo; fuera de un `MsField`, recibe un `aria-label` por defecto de los mensajes de la biblioteca.\n- El campo hexadecimal tiene su propio `aria-label` y aplica el valor en el evento `change` (al salir del campo o pulsar `Enter`).\n- Cada muestra es un `<button>` con un `aria-label` que incluye el código del color: `Tab` recorre las muestras y `Enter`/`Espacio` aplican el color.\n- La muestra activa solo se indica visualmente; no hay `aria-pressed`."
-  }
+    "pt-BR": "- O seletor é um `<input type=\"color\">` nativo; fora de um `MsField`, recebe um `aria-label` padrão das mensagens da biblioteca.\n- O campo hexadecimal tem `aria-label` próprio e aplica o valor no evento `change` (ao sair do campo ou confirmar).\n- Cada amostra é um `<button>` com `aria-label` que inclui o código da cor e `aria-pressed` na amostra ativa.\n- Com `disabled`, os três controles ficam desabilitados de forma nativa.",
+    "en-US": "- The picker is a native `<input type=\"color\">`; outside an `MsField`, it gets a default `aria-label` from the library messages.\n- The hex field has its own `aria-label` and applies the value on `change` (when leaving the field or committing).\n- Each swatch is a `<button>` with an `aria-label` that includes the color code, and the active swatch has `aria-pressed`.\n- With `disabled`, the three controls are natively disabled.",
+    "es-ES": "- El selector es un `<input type=\"color\">` nativo; fuera de un `MsField`, recibe un `aria-label` por defecto de los mensajes de la biblioteca.\n- El campo hexadecimal tiene su propio `aria-label` y aplica el valor en el evento `change` (al salir del campo o confirmar).\n- Cada muestra es un `<button>` con un `aria-label` que incluye el código del color, y la muestra activa tiene `aria-pressed`.\n- Con `disabled`, los tres controles quedan deshabilitados de forma nativa."
+  },
+  "related": ["input", "field", "icon-picker", "emoji-picker"]
 }

@@ -9,7 +9,7 @@ const readonlyCpf = ref("123.456.789-09");
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.cep" :error="t.cepError">
       <MsMaskedInput v-model="invalidCep" mask="cep" invalid />
     </MsField>

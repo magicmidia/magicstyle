@@ -8,16 +8,14 @@ const t = useDemoStrings(strings);
 <template>
   <MsThemeScope
     theme="nord"
-    class="ms-u-p-4 ms-u-rounded-lg ms-u-border"
-    style="display: grid; gap: 12px; width: 100%; max-width: 520px"
+    class="ms-u-p-4 ms-u-rounded-lg ms-u-border ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-lg"
   >
     <strong>{{ t.outerTitle }}</strong>
     <MsButton size="sm" style="justify-self: start">{{ t.primaryAction }}</MsButton>
     <MsThemeScope
       density="compact"
       radius="sharp"
-      class="ms-u-p-3 ms-u-rounded-md ms-u-border"
-      style="display: grid; gap: 8px"
+      class="ms-u-p-3 ms-u-rounded-md ms-u-border ms-u-grid ms-u-gap-2"
     >
       <span>{{ t.innerTitle }}</span>
       <MsButton size="sm" variant="soft" style="justify-self: start">{{

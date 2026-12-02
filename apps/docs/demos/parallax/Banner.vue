@@ -6,14 +6,15 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; border-radius: 12px; overflow: hidden">
+  <div class="ms-u-w-full" style="border-radius: 12px; overflow: hidden">
     <MsParallax :height="180">
       <template #background>
         <svg
           viewBox="0 0 400 300"
           preserveAspectRatio="xMidYMid slice"
           aria-hidden="true"
-          style="position: absolute; inset: -30% 0; width: 100%; height: 160%"
+          class="ms-u-w-full"
+          style="position: absolute; inset: -30% 0; height: 160%"
         >
           <rect width="400" height="300" fill="#064e3b" />
           <circle cx="60" cy="80" r="70" fill="#10b981" opacity="0.5" />
@@ -22,18 +23,10 @@ const t = useDemoStrings(strings);
         </svg>
       </template>
       <div
-        style="
-          display: flex;
-          flex-wrap: wrap;
-          align-items: center;
-          justify-content: space-between;
-          gap: 12px;
-          height: 180px;
-          padding: 24px 32px;
-          color: #fff;
-        "
+        class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-justify-between ms-u-gap-3"
+        style="height: 180px; padding: 24px 32px; color: #fff"
       >
-        <div style="display: grid; gap: 4px">
+        <div class="ms-u-grid ms-u-gap-1">
           <strong style="font-size: 1.25rem">{{ t.bannerTitle }}</strong>
           <span style="opacity: 0.85">{{ t.bannerText }}</span>
         </div>

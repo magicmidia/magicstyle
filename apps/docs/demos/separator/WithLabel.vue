@@ -8,7 +8,7 @@ const email = ref("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 340px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-xs">
     <MsButton variant="outline" tone="neutral" block>{{ t.continueGoogle }}</MsButton>
     <MsButton variant="outline" tone="neutral" block>{{ t.continueGithub }}</MsButton>
     <MsSeparator :label="t.or" spacing="sm" />

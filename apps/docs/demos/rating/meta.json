@@ -4,6 +4,33 @@
     "en-US": "Star rating for collecting or displaying scores, as in product reviews and satisfaction surveys.",
     "es-ES": "Calificación con estrellas para recoger o mostrar puntuaciones, como en reseñas de productos y encuestas de satisfacción."
   },
+  "features": [
+    {
+      "pt-BR": "Um único controle role=\"slider\" para teclado e leitor de tela",
+      "en-US": "A single role=\"slider\" control for keyboard and screen readers",
+      "es-ES": "Un único control role=\"slider\" para teclado y lector de pantalla"
+    },
+    {
+      "pt-BR": "Valor anunciado como texto localizado, por exemplo 3 de 5 estrelas",
+      "en-US": "Value announced as localized text, for example 3 of 5 stars",
+      "es-ES": "Valor anunciado como texto localizado, por ejemplo 3 de 5 estrellas"
+    },
+    {
+      "pt-BR": "Pré-visualização ao passar o mouse e clique em qualquer estrela",
+      "en-US": "Hover preview and click on any star",
+      "es-ES": "Vista previa al pasar el ratón y clic en cualquier estrella"
+    },
+    {
+      "pt-BR": "Modos somente leitura e desabilitado",
+      "en-US": "Read-only and disabled modes",
+      "es-ES": "Modos de solo lectura y deshabilitado"
+    },
+    {
+      "pt-BR": "Número de estrelas, tamanho e tom configuráveis",
+      "en-US": "Configurable number of stars, size and tone",
+      "es-ES": "Número de estrellas, tamaño y tono configurables"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
@@ -84,9 +111,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Foca o componente inteiro",
+        "en-US": "Focuses the whole component",
+        "es-ES": "Enfoca el componente completo"
+      }
+    },
+    {
+      "keys": ["→", "↑"],
+      "action": {
+        "pt-BR": "Aumenta uma estrela, até max",
+        "en-US": "Adds one star, up to max",
+        "es-ES": "Suma una estrella, hasta max"
+      }
+    },
+    {
+      "keys": ["←", "↓"],
+      "action": {
+        "pt-BR": "Diminui uma estrela, até zero",
+        "en-US": "Removes one star, down to zero",
+        "es-ES": "Resta una estrella, hasta cero"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O contêiner tem `role=\"slider\"`, `tabindex=\"0\"` e `aria-valuenow`, `aria-valuemin` e `aria-valuemax`; passe um `aria-label`.\n- `Tab`: foca o componente inteiro (as estrelas individuais ficam fora da ordem de tabulação).\n- `Seta para direita`/`Seta para cima`: aumentam uma estrela.\n- `Seta para esquerda`/`Seta para baixo`: diminuem uma estrela, até zero.\n- `readonly` e `disabled` ignoram o teclado e o clique, e são expostos com `aria-readonly` e `aria-disabled`.",
-    "en-US": "- The container has `role=\"slider\"`, `tabindex=\"0\"` and `aria-valuenow`, `aria-valuemin` and `aria-valuemax`; pass an `aria-label`.\n- `Tab`: focuses the whole component (individual stars are left out of the tab order).\n- `Arrow Right`/`Arrow Up`: add one star.\n- `Arrow Left`/`Arrow Down`: remove one star, down to zero.\n- `readonly` and `disabled` ignore keyboard and clicks, and are exposed via `aria-readonly` and `aria-disabled`.",
-    "es-ES": "- El contenedor tiene `role=\"slider\"`, `tabindex=\"0\"` y `aria-valuenow`, `aria-valuemin` y `aria-valuemax`; pasa un `aria-label`.\n- `Tab`: enfoca el componente completo (las estrellas individuales quedan fuera del orden de tabulación).\n- `Flecha derecha`/`Flecha arriba`: suman una estrella.\n- `Flecha izquierda`/`Flecha abajo`: restan una estrella, hasta cero.\n- `readonly` y `disabled` ignoran el teclado y los clics, y se exponen con `aria-readonly` y `aria-disabled`."
-  }
+    "pt-BR": "- O contêiner é o único controle: tem `role=\"slider\"`, `tabindex=\"0\"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax` e `aria-valuetext` localizado (por exemplo, 3 de 5 estrelas).\n- As estrelas são `span` com `aria-hidden=\"true\"`, só para clique e mouse; não entram na ordem de tabulação nem na árvore de acessibilidade.\n- Dentro de `MsField`, recebe `aria-labelledby`, `aria-describedby` e `aria-invalid`; fora dele, passe um `aria-label` descrevendo o que está sendo avaliado.\n- `readonly` e `disabled` ignoram o teclado e o clique, e são expostos com `aria-readonly` e `aria-disabled`; o componente continua focável.",
+    "en-US": "- The container is the only control: it has `role=\"slider\"`, `tabindex=\"0\"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax` and a localized `aria-valuetext` (for example, 3 of 5 stars).\n- The stars are `span` elements with `aria-hidden=\"true\"`, for clicks and hover only; they are neither in the tab order nor in the accessibility tree.\n- Inside `MsField`, it gets `aria-labelledby`, `aria-describedby` and `aria-invalid`; outside of it, pass an `aria-label` describing what is being rated.\n- `readonly` and `disabled` ignore keyboard and clicks, and are exposed via `aria-readonly` and `aria-disabled`; the component stays focusable.",
+    "es-ES": "- El contenedor es el único control: tiene `role=\"slider\"`, `tabindex=\"0\"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax` y un `aria-valuetext` localizado (por ejemplo, 3 de 5 estrellas).\n- Las estrellas son `span` con `aria-hidden=\"true\"`, solo para clic y ratón; no están en el orden de tabulación ni en el árbol de accesibilidad.\n- Dentro de `MsField`, recibe `aria-labelledby`, `aria-describedby` y `aria-invalid`; fuera de él, pasa un `aria-label` que describa lo que se califica.\n- `readonly` y `disabled` ignoran el teclado y los clics, y se exponen con `aria-readonly` y `aria-disabled`; el componente sigue siendo enfocable."
+  },
+  "related": ["range", "radio-group", "field"]
 }

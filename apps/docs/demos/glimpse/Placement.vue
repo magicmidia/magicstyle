@@ -8,9 +8,7 @@ const placements: NonNullable<MsGlimpseProps["placement"]>[] = ["top", "right", 
 </script>
 
 <template>
-  <div
-    style="display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; padding: 180px 16px"
-  >
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-justify-center ms-u-gap-8" style="padding: 180px 16px">
     <MsGlimpse
       v-for="placement in placements"
       :key="placement"

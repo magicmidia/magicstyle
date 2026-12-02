@@ -20,5 +20,5 @@
     "scripts/**/*.ts",
     "tests/**/*.ts"
   ],
-  "exclude": [".vitepress/cache", ".vitepress/dist"]
+  "exclude": [".vitepress/cache", ".vitepress/dist", ".vitepress/generated/demo-js"]
 }

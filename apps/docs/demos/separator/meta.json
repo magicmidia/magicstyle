@@ -4,10 +4,41 @@
     "en-US": "Use the separator to visually divide groups of content, horizontally or vertically, with an optional label in the middle.",
     "es-ES": "Usa el separador para dividir visualmente grupos de contenido, en horizontal o en vertical, con una etiqueta opcional en el centro."
   },
+  "features": [
+    {
+      "pt-BR": "Orientação horizontal ou vertical",
+      "en-US": "Horizontal or vertical orientation",
+      "es-ES": "Orientación horizontal o vertical"
+    },
+    {
+      "pt-BR": "Seis estilos de linha, de subtle a dashed, dotted e gradient, e oito tons",
+      "en-US": "Six line styles, from subtle to dashed, dotted and gradient, and eight tones",
+      "es-ES": "Seis estilos de línea, de subtle a dashed, dotted y gradient, y ocho tonos"
+    },
+    {
+      "pt-BR": "Rótulo embutido alinhado ao início, centro ou fim",
+      "en-US": "Embedded label aligned at the start, center or end",
+      "es-ES": "Etiqueta integrada alineada al inicio, al centro o al final"
+    },
+    {
+      "pt-BR": "Espessura de 1, 2 ou 4 px e espaçamento sm, md ou lg",
+      "en-US": "1, 2 or 4 px thickness and sm, md or lg spacing",
+      "es-ES": "Grosor de 1, 2 o 4 px y espaciado sm, md o lg"
+    },
+    {
+      "pt-BR": "Decorativo por padrão; role=\"separator\" com :decorative=\"false\"",
+      "en-US": "Decorative by default; role=\"separator\" with :decorative=\"false\"",
+      "es-ES": "Decorativo por defecto; role=\"separator\" con :decorative=\"false\""
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Horizontal com `spacing` para a margem e `orientation=\"vertical\"` entre links; o vertical ocupa a altura do contêiner.",
         "en-US": "Horizontal with `spacing` for the margin and `orientation=\"vertical\"` between links; the vertical one takes the container height.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "WithLabel",
-      "title": { "pt-BR": "Com rótulo", "en-US": "With label", "es-ES": "Con etiqueta" },
+      "title": {
+        "pt-BR": "Com rótulo",
+        "en-US": "With label",
+        "es-ES": "Con etiqueta"
+      },
       "description": {
         "pt-BR": "`label` coloca um texto entre as linhas, como o \"ou\" entre login social e por e-mail.",
         "en-US": "`label` places text between the lines, like the \"or\" between social and email sign-in.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`variant`: `default`, `subtle`, `strong`, `dashed`, `dotted` e `gradient`; `align` move o rótulo para `start`, `center` ou `end`.",
         "en-US": "`variant`: `default`, `subtle`, `strong`, `dashed`, `dotted` and `gradient`; `align` moves the label to `start`, `center` or `end`.",
@@ -63,5 +102,6 @@
     "pt-BR": "- Por padrão (`decorative`), o separador tem `role=\"none\"` e `aria-hidden=\"true\"`: é ignorado por leitores de tela.\n- Com `:decorative=\"false\"`, recebe `role=\"separator\"` e, na vertical, `aria-orientation=\"vertical\"`.\n- O `label` também fica oculto no modo decorativo; se o texto importar (como \"ou\"), garanta que o contexto ao redor já o comunique.\n- Não é focável.",
     "en-US": "- By default (`decorative`), the separator has `role=\"none\"` and `aria-hidden=\"true\"`: screen readers skip it.\n- With `:decorative=\"false\"`, it gets `role=\"separator\"` and, when vertical, `aria-orientation=\"vertical\"`.\n- The `label` is hidden too in decorative mode; if the text matters (like \"or\"), make sure the surrounding context conveys it.\n- It is not focusable.",
     "es-ES": "- Por defecto (`decorative`), el separador tiene `role=\"none\"` y `aria-hidden=\"true\"`: los lectores de pantalla lo omiten.\n- Con `:decorative=\"false\"`, recibe `role=\"separator\"` y, en vertical, `aria-orientation=\"vertical\"`.\n- La `label` también queda oculta en modo decorativo; si el texto importa (como \"o\"), asegúrate de que el contexto lo comunique.\n- No es enfocable."
-  }
+  },
+  "related": ["split-pane", "list"]
 }

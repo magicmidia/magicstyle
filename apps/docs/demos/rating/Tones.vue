@@ -18,12 +18,8 @@ const values = ref<Record<Tone, number>>({
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: max-content max-content;
-      gap: 12px 24px;
-      align-items: center;
-    "
+    class="ms-u-grid ms-u-items-center"
+    style="grid-template-columns: max-content max-content; gap: 12px 24px"
   >
     <template v-for="tone in tones" :key="tone">
       <code :id="`rating-tone-${tone}`">{{ tone }}</code>

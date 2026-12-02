@@ -4,10 +4,41 @@
     "en-US": "A label for categories, keywords and filters that can be removable or clickable. For read-only statuses, `MsBadge` is usually a better fit.",
     "es-ES": "Etiqueta para categorías, palabras clave y filtros, que puede ser removible o clicable. Para estados de solo lectura, `MsBadge` suele ser más adecuado."
   },
+  "features": [
+    {
+      "pt-BR": "Variantes soft, solid e outline em oito tons",
+      "en-US": "soft, solid and outline variants in eight tones",
+      "es-ES": "Variantes soft, solid y outline en ocho tonos"
+    },
+    {
+      "pt-BR": "Três tamanhos e formatos rounded, pill ou square",
+      "en-US": "Three sizes and rounded, pill or square shapes",
+      "es-ES": "Tres tamaños y formas rounded, pill o square"
+    },
+    {
+      "pt-BR": "Botão de remover com rótulo que inclui o texto da tag",
+      "en-US": "Remove button whose label includes the tag's text",
+      "es-ES": "Botón de quitar con una etiqueta que incluye el texto de la etiqueta"
+    },
+    {
+      "pt-BR": "Tag clicável com role=\"button\", sem controles aninhados quando também removível",
+      "en-US": "Clickable tag with role=\"button\", with no nested controls when also removable",
+      "es-ES": "Etiqueta clicable con role=\"button\", sin controles anidados cuando también se puede quitar"
+    },
+    {
+      "pt-BR": "Slots de ícone, prefixo e sufixo e indicador dot",
+      "en-US": "Icon, prefix and suffix slots and a dot indicator",
+      "es-ES": "Slots de icono, prefijo y sufijo e indicador dot"
+    }
+  ],
   "demos": [
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "A variante padrão é `soft` com `tone=\"neutral\"`; os demais tons ajudam a categorizar.",
         "en-US": "The default variant is `soft` with `tone=\"neutral\"`; the other tones help categorize.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Removable",
-      "title": { "pt-BR": "Removível", "en-US": "Removable", "es-ES": "Removible" },
+      "title": {
+        "pt-BR": "Removível",
+        "en-US": "Removable",
+        "es-ES": "Removible"
+      },
       "description": {
         "pt-BR": "`closable` adiciona o botão de remover, que emite `close`; `disabled` bloqueia a interação.",
         "en-US": "`closable` adds a remove button that emits `close`; `disabled` blocks interaction.",
@@ -50,9 +85,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Ativa uma tag clickable, emitindo click",
+        "en-US": "Activates a clickable tag, emitting click",
+        "es-ES": "Activa una etiqueta clickable y emite click"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Emite close quando o botão de remover está focado",
+        "en-US": "Emits close when the remove button has focus",
+        "es-ES": "Emite close cuando el botón de quitar tiene el foco"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Com `clickable`, a tag recebe `role=\"button\"` e `tabindex=\"0\"`; `Enter` e `Espaço` emitem `click`. Para filtros liga/desliga, informe `aria-pressed`.\n- O botão de remover tem `aria-label` traduzido genérico (\"Remover\"), sem o nome da tag.\n- Limitação atual: a tag intercepta `Enter` e `Espaço` com `preventDefault` em todos os casos, o que impede acionar o botão de remover pelo teclado.\n- O ponto de `dot` é decorativo (`aria-hidden=\"true\"`).",
-    "en-US": "- With `clickable`, the tag gets `role=\"button\"` and `tabindex=\"0\"`; `Enter` and `Space` emit `click`. For on/off filters, set `aria-pressed`.\n- The remove button has a generic translated `aria-label` (\"Remove\"), without the tag's name.\n- Current limitation: the tag intercepts `Enter` and `Space` with `preventDefault` in every case, which prevents activating the remove button from the keyboard.\n- The `dot` indicator is decorative (`aria-hidden=\"true\"`).",
-    "es-ES": "- Con `clickable`, la etiqueta recibe `role=\"button\"` y `tabindex=\"0\"`; `Enter` y `Espacio` emiten `click`. Para filtros de activar/desactivar, indica `aria-pressed`.\n- El botón para quitar tiene un `aria-label` traducido genérico (\"Quitar\"), sin el nombre de la etiqueta.\n- Limitación actual: la etiqueta intercepta `Enter` y `Espacio` con `preventDefault` en todos los casos, lo que impide activar el botón para quitar con el teclado.\n- El punto de `dot` es decorativo (`aria-hidden=\"true\"`)."
-  }
+    "pt-BR": "- Com `clickable`, a tag recebe `role=\"button\"` e `tabindex=\"0\"`. Com `clickable` e `closable` juntos, só o conteúdo vira o botão e o botão de remover fica ao lado, sem controles aninhados. Para filtros liga/desliga, informe `aria-pressed`.\n- O botão de remover é um `<button>` nativo com `aria-label` traduzido que inclui o texto da tag (\"Remover React\"); antes da montagem (SSR) o rótulo é o genérico \"Remover\". A tag não se remove sozinha: trate o evento `close`.\n- Com `disabled`, a tag sai da ordem de foco e o botão de remover fica desabilitado.\n- O ponto de `dot` é decorativo (`aria-hidden=\"true\"`).",
+    "en-US": "- With `clickable`, the tag gets `role=\"button\"` and `tabindex=\"0\"`. With both `clickable` and `closable`, only the content becomes the button and the remove button sits next to it, so controls are never nested. For on/off filters, set `aria-pressed`.\n- The remove button is a native `<button>` with a translated `aria-label` that includes the tag's text (\"Remove React\"); before mount (SSR) the label is the generic \"Remove\". The tag doesn't remove itself: handle the `close` event.\n- With `disabled`, the tag leaves the focus order and the remove button is disabled.\n- The `dot` indicator is decorative (`aria-hidden=\"true\"`).",
+    "es-ES": "- Con `clickable`, la etiqueta recibe `role=\"button\"` y `tabindex=\"0\"`. Con `clickable` y `closable` a la vez, solo el contenido pasa a ser el botón y el botón para quitar queda al lado, sin controles anidados. Para filtros de activar/desactivar, indica `aria-pressed`.\n- El botón para quitar es un `<button>` nativo con un `aria-label` traducido que incluye el texto de la etiqueta (\"Quitar React\"); antes del montaje (SSR) la etiqueta es la genérica \"Quitar\". La etiqueta no se quita sola: gestiona el evento `close`.\n- Con `disabled`, la etiqueta sale del orden de foco y el botón para quitar queda deshabilitado.\n- El punto de `dot` es decorativo (`aria-hidden=\"true\"`)."
+  },
+  "related": ["badge", "toggle-group", "chat-bubble"]
 }

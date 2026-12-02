@@ -4,6 +4,34 @@
     "en-US": "Use an accordion to split long content into sections the reader opens on demand, such as FAQs and settings pages.",
     "es-ES": "Usa el acordeón para dividir contenido extenso en secciones que el lector abre cuando lo necesita, como preguntas frecuentes y páginas de configuración."
   },
+  "features": [
+    {
+      "pt-BR": "Uma ou várias seções abertas ao mesmo tempo com v-model e multiple",
+      "en-US": "One or several open sections at a time with v-model and multiple",
+      "es-ES": "Una o varias secciones abiertas a la vez con v-model y multiple"
+    },
+    {
+      "pt-BR": "Quatro variantes (default, bordered, separated e flush) e três tamanhos",
+      "en-US": "Four variants (default, bordered, separated and flush) and three sizes",
+      "es-ES": "Cuatro variantes (default, bordered, separated y flush) y tres tamaños"
+    },
+    {
+      "pt-BR": "Slots de título, subtítulo, ícone e conteúdo final em cada cabeçalho",
+      "en-US": "Title, subtitle, icon and trailing slots in each header",
+      "es-ES": "Slots de título, subtítulo, icono y contenido final en cada encabezado"
+    },
+    {
+      "pt-BR": "Cabeçalhos com button nativo, aria-expanded e painéis com role=\"region\"",
+      "en-US": "Native button headers with aria-expanded and role=\"region\" panels",
+      "es-ES": "Encabezados con button nativo, aria-expanded y paneles con role=\"region\""
+    },
+    {
+      "pt-BR": "Itens desabilitados que não podem ser abertos",
+      "en-US": "Disabled items that can't be toggled",
+      "es-ES": "Elementos deshabilitados que no se pueden abrir"
+    }
+  ],
+  "anatomy": "<MsAccordion v-model=\"open\">\n  <MsAccordionItem value=\"a\" title=\"…\">\n    <template #icon />\n    <template #trailing />\n    <!-- panel content -->\n  </MsAccordionItem>\n</MsAccordion>",
   "demos": [
     {
       "file": "Basic",
@@ -58,9 +86,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o cabeçalho seguinte ou anterior",
+        "en-US": "Moves focus to the next or previous header",
+        "es-ES": "Mueve el foco al encabezado siguiente o anterior"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Abre ou fecha a seção focada",
+        "en-US": "Opens or closes the focused section",
+        "es-ES": "Abre o cierra la sección enfocada"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Cada cabeçalho é um `<button>` nativo com `aria-expanded` e `aria-controls` apontando para o painel.\n- O painel tem `role=\"region\"` e `aria-labelledby` ligado ao botão.\n- `Tab` / `Shift+Tab`: movem o foco entre os cabeçalhos.\n- `Enter` / `Espaço`: abrem ou fecham a seção focada.\n- Itens `disabled` usam o atributo `disabled` do botão e saem da ordem de foco.\n- Não há navegação por setas entre cabeçalhos.",
-    "en-US": "- Each header is a native `<button>` with `aria-expanded` and `aria-controls` pointing to its panel.\n- The panel has `role=\"region\"` and `aria-labelledby` linked to the button.\n- `Tab` / `Shift+Tab`: move focus between headers.\n- `Enter` / `Space`: open or close the focused section.\n- `disabled` items use the button's `disabled` attribute and leave the focus order.\n- Arrow-key navigation between headers is not provided.",
-    "es-ES": "- Cada encabezado es un `<button>` nativo con `aria-expanded` y `aria-controls` que apunta a su panel.\n- El panel tiene `role=\"region\"` y `aria-labelledby` vinculado al botón.\n- `Tab` / `Shift+Tab`: mueven el foco entre encabezados.\n- `Enter` / `Espacio`: abren o cierran la sección enfocada.\n- Los elementos `disabled` usan el atributo `disabled` del botón y salen del orden de foco.\n- No hay navegación con flechas entre encabezados."
-  }
+    "pt-BR": "- Cada cabeçalho é um `<button>` nativo com `aria-expanded` e `aria-controls` apontando para o painel.\n- O painel tem `role=\"region\"` e `aria-labelledby` ligado ao botão; fechado, fica oculto e sai da leitura.\n- Itens `disabled` usam o atributo `disabled` do botão e saem da ordem de foco.\n- O ícone do slot `icon` é decorativo (`aria-hidden`). Como o cabeçalho inteiro é um botão, evite elementos interativos nos slots `title` e `trailing`.\n- Não há navegação por setas entre cabeçalhos.",
+    "en-US": "- Each header is a native `<button>` with `aria-expanded` and `aria-controls` pointing to its panel.\n- The panel has `role=\"region\"` and `aria-labelledby` linked to the button; when closed, it is hidden and left out of the reading order.\n- `disabled` items use the button's `disabled` attribute and leave the focus order.\n- The `icon` slot is decorative (`aria-hidden`). Since the whole header is a button, avoid interactive elements in the `title` and `trailing` slots.\n- Arrow-key navigation between headers is not provided.",
+    "es-ES": "- Cada encabezado es un `<button>` nativo con `aria-expanded` y `aria-controls` que apunta a su panel.\n- El panel tiene `role=\"region\"` y `aria-labelledby` vinculado al botón; cerrado, queda oculto y fuera de la lectura.\n- Los elementos `disabled` usan el atributo `disabled` del botón y salen del orden de foco.\n- El slot `icon` es decorativo (`aria-hidden`). Como todo el encabezado es un botón, evita elementos interactivos en los slots `title` y `trailing`.\n- No hay navegación con flechas entre encabezados."
+  },
+  "related": ["collapse", "tabs", "list"]
 }

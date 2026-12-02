@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; align-items: center; gap: 4px; margin: 0; font-size: 14px">
+  <div class="ms-u-flex ms-u-items-center ms-u-gap-1 ms-u-m-0" style="font-size: 14px">
     {{ t.feeLabel }}
     <MsTooltip :max-width="240" tone="dark" placement="bottom" :content="t.feeExplanation">
       <MsButton variant="text" size="xs" :aria-label="t.feeHelp">ⓘ</MsButton>

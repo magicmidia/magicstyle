@@ -6,8 +6,8 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px">
-    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-3">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
       <MsButton tone="primary">{{ t.publish }}</MsButton>
       <MsButton tone="secondary">{{ t.share }}</MsButton>
       <MsButton tone="accent">{{ t.upgrade }}</MsButton>
@@ -15,7 +15,7 @@ const t = useDemoStrings(strings);
       <MsButton tone="warning">{{ t.review }}</MsButton>
       <MsButton tone="danger">{{ t.danger }}</MsButton>
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-2">
       <MsButton variant="soft" tone="primary">{{ t.publish }}</MsButton>
       <MsButton variant="soft" tone="secondary">{{ t.share }}</MsButton>
       <MsButton variant="soft" tone="accent">{{ t.upgrade }}</MsButton>

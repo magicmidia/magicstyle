@@ -14,12 +14,12 @@ const reviews = computed(() => [
 </script>
 
 <template>
-  <div style="width: 100%">
+  <div class="ms-u-w-full">
     <MsMarquee :speed="45" gap="1rem" :fade="false">
       <MsCard v-for="review in reviews" :key="review.name" style="width: 280px">
-        <div style="display: grid; gap: 12px">
-          <p style="margin: 0">{{ review.quote }}</p>
-          <div style="display: flex; align-items: center; gap: 8px">
+        <div class="ms-u-grid ms-u-gap-3">
+          <p class="ms-u-m-0">{{ review.quote }}</p>
+          <div class="ms-u-flex ms-u-items-center ms-u-gap-2">
             <MsAvatar :name="review.name" size="xs" tone="primary" />
             <strong style="font-size: 0.875rem">{{ review.name }}</strong>
           </div>

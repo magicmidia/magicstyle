@@ -4,10 +4,41 @@
     "en-US": "Use pagination to split long lists into pages. The component is controlled: keep the page in `v-model:current-page`.",
     "es-ES": "Usa la paginación para dividir listas largas en páginas. El componente es controlado: guarda la página en `v-model:current-page`."
   },
+  "features": [
+    {
+      "pt-BR": "Calcula as páginas a partir de total e pageSize",
+      "en-US": "Computes pages from total and pageSize",
+      "es-ES": "Calcula las páginas a partir de total y pageSize"
+    },
+    {
+      "pt-BR": "Vizinhos configuráveis com reticências nas lacunas",
+      "en-US": "Configurable siblings with ellipses in the gaps",
+      "es-ES": "Vecinos configurables con puntos suspensivos en los huecos"
+    },
+    {
+      "pt-BR": "Botões de primeira e última página opcionais",
+      "en-US": "Optional first and last page buttons",
+      "es-ES": "Botones de primera y última página opcionales"
+    },
+    {
+      "pt-BR": "Campo para ir direto a uma página",
+      "en-US": "Jump-to-page field",
+      "es-ES": "Campo para ir directamente a una página"
+    },
+    {
+      "pt-BR": "Contagem total por slot, três tamanhos e estado desabilitado",
+      "en-US": "Total count with a slot, three sizes and a disabled state",
+      "es-ES": "Recuento total con slot, tres tamaños y estado deshabilitado"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Informe `total` de itens; o número de páginas sai de `page-size` (10 por padrão) e o total aparece à esquerda.",
         "en-US": "Pass the item `total`; the page count comes from `page-size` (10 by default) and the total shows on the left.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Jumper",
-      "title": { "pt-BR": "Ir para página", "en-US": "Jump to page", "es-ES": "Ir a la página" },
+      "title": {
+        "pt-BR": "Ir para página",
+        "en-US": "Jump to page",
+        "es-ES": "Ir a la página"
+      },
       "description": {
         "pt-BR": "`show-jumper` adiciona um campo numérico; digite a página e pressione `Enter`.",
         "en-US": "`show-jumper` adds a number field; type a page and press `Enter`.",
@@ -38,7 +73,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` aceita `sm`, `md` e `lg`.",
         "en-US": "`size` accepts `sm`, `md` and `lg`.",
@@ -47,7 +86,11 @@
     },
     {
       "file": "Disabled",
-      "title": { "pt-BR": "Desabilitado", "en-US": "Disabled", "es-ES": "Deshabilitado" },
+      "title": {
+        "pt-BR": "Desabilitado",
+        "en-US": "Disabled",
+        "es-ES": "Deshabilitado"
+      },
       "description": {
         "pt-BR": "`disabled` bloqueia a navegação, por exemplo enquanto a próxima página carrega.",
         "en-US": "`disabled` blocks navigation, for example while the next page is loading.",
@@ -68,9 +111,36 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Passa pelos botões de página e pelo campo de salto",
+        "en-US": "Moves through the page buttons and the jump field",
+        "es-ES": "Recorre los botones de página y el campo de salto"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Vai para a página do botão focado",
+        "en-US": "Goes to the focused button's page",
+        "es-ES": "Va a la página del botón enfocado"
+      }
+    },
+    {
+      "keys": ["Enter"],
+      "action": {
+        "pt-BR": "No campo de salto, confirma a página digitada",
+        "en-US": "In the jump field, confirms the typed page",
+        "es-ES": "En el campo de salto, confirma la página escrita"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza `<nav>` com `aria-label` vindo das mensagens da biblioteca; a página atual recebe `aria-current=\"page\"`.\n- Os botões de primeira, anterior, próxima e última página têm `aria-label` e `title`.\n- As reticências têm `aria-hidden=\"true\"`.\n- `Tab`: percorre os botões; `Enter` ou `Espaço` muda de página.\n- No campo de ir para página, `Enter` confirma.",
-    "en-US": "- Renders a `<nav>` with an `aria-label` from the library messages; the current page gets `aria-current=\"page\"`.\n- First, previous, next and last buttons have `aria-label` and `title`.\n- Ellipses are `aria-hidden=\"true\"`.\n- `Tab`: moves through the buttons; `Enter` or `Space` changes page.\n- In the jump field, `Enter` confirms.",
-    "es-ES": "- Renderiza un `<nav>` con un `aria-label` de los mensajes de la biblioteca; la página actual recibe `aria-current=\"page\"`.\n- Los botones de primera, anterior, siguiente y última página tienen `aria-label` y `title`.\n- Los puntos suspensivos son `aria-hidden=\"true\"`.\n- `Tab`: recorre los botones; `Enter` o `Espacio` cambia de página.\n- En el campo de ir a página, `Enter` confirma."
-  }
+    "pt-BR": "- Renderiza um `<nav>` com `aria-label` das mensagens da biblioteca; a página atual recebe `aria-current=\"page\"`.\n- Os botões de primeira, anterior, próxima e última página têm `aria-label` e `title` e ficam desabilitados nos limites; os ícones são decorativos.\n- As reticências têm `aria-hidden=\"true\"`.\n- O campo de salto é um `<input type=\"number\">` sem rótulo associado (o texto ao lado é só visual).\n- Ao mudar de página, o foco fica no botão clicado; leve-o ao início da lista atualizada se fizer sentido.",
+    "en-US": "- Renders a `<nav>` with an `aria-label` from the library messages; the current page gets `aria-current=\"page\"`.\n- First, previous, next and last buttons have `aria-label` and `title` and are disabled at the bounds; their icons are decorative.\n- Ellipses are `aria-hidden=\"true\"`.\n- The jump field is an `<input type=\"number\">` with no associated label (the text next to it is visual only).\n- After a page change, focus stays on the clicked button; move it to the start of the updated list if that helps.",
+    "es-ES": "- Renderiza un `<nav>` con un `aria-label` de los mensajes de la biblioteca; la página actual recibe `aria-current=\"page\"`.\n- Los botones de primera, anterior, siguiente y última página tienen `aria-label` y `title` y se deshabilitan en los límites; sus iconos son decorativos.\n- Los puntos suspensivos tienen `aria-hidden=\"true\"`.\n- El campo de salto es un `<input type=\"number\">` sin etiqueta asociada (el texto junto a él es solo visual).\n- Tras cambiar de página, el foco se queda en el botón pulsado; llévalo al inicio de la lista actualizada si ayuda."
+  },
+  "related": ["table", "breadcrumbs", "stepper"]
 }

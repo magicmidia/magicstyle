@@ -28,7 +28,8 @@ interface Copy {
   edit: string;
   notFound: string;
   home: string;
-  footer: string;
+  releases: string;
+  overview: string;
 }
 
 const COPY: Record<Locale, Copy> = {
@@ -56,7 +57,8 @@ const COPY: Record<Locale, Copy> = {
     edit: "Editar esta página no GitHub",
     notFound: "Página não encontrada",
     home: "Voltar ao início",
-    footer: "Distribuído sob a licença MIT.",
+    releases: "Versões no GitHub",
+    overview: "Visão geral",
   },
   "en-US": {
     description:
@@ -82,7 +84,8 @@ const COPY: Record<Locale, Copy> = {
     edit: "Edit this page on GitHub",
     notFound: "Page not found",
     home: "Take me home",
-    footer: "Released under the MIT License.",
+    releases: "GitHub releases",
+    overview: "Overview",
   },
   "es-ES": {
     description:
@@ -108,7 +111,8 @@ const COPY: Record<Locale, Copy> = {
     edit: "Editar esta página en GitHub",
     notFound: "Página no encontrada",
     home: "Volver al inicio",
-    footer: "Publicado bajo la licencia MIT.",
+    releases: "Versiones en GitHub",
+    overview: "Visión general",
   },
 };
 
@@ -125,10 +129,13 @@ function sidebar(locale: Locale, base: string): DefaultTheme.SidebarItem[] {
     ...guide("foundations"),
     { text: c.gallery, link: `${base}themes` },
     { text: c.tokens, link: `${base}tokens` },
+    { text: c.blocks, link: `${base}blocks` },
   ];
+  // Collapsed groups: VitePress expands the one holding the current page.
   const categories = CATEGORIES.map((category) => ({
     text: category.title[locale],
-    collapsed: false,
+    link: `${base}components/category/${category.id}`,
+    collapsed: true,
     items: COMPONENTS.filter((entry) => entry.category === category.id)
       .sort((a, b) => collator(locale).compare(a.title[locale], b.title[locale]))
       .map((entry) => ({ text: entry.title[locale], link: `${base}components/${entry.slug}` })),
@@ -136,6 +143,7 @@ function sidebar(locale: Locale, base: string): DefaultTheme.SidebarItem[] {
   return [
     { text: c.start, items: guide("start") },
     { text: c.foundations, items: foundations },
+    { text: c.components, items: [{ text: c.overview, link: `${base}components/` }] },
     ...categories,
   ];
 }
@@ -146,7 +154,6 @@ export function localeConfig(
 ): LocaleSpecificConfig<DefaultTheme.Config> & { label: string; lang: string } {
   const c = COPY[locale];
   const base = `/${prefix}`;
-  const firstComponent = COMPONENTS[0]?.slug ?? "button";
   const items = sidebar(locale, base);
   return {
     label: locale === "pt-BR" ? "Português" : locale === "en-US" ? "English" : "Español",
@@ -157,7 +164,7 @@ export function localeConfig(
         { text: c.docs, link: `${base}guide/introduction`, activeMatch: `^${base}guide/` },
         {
           text: c.components,
-          link: `${base}components/${firstComponent}`,
+          link: `${base}components/`,
           activeMatch: `^${base}components/`,
         },
         { text: c.blocks, link: `${base}blocks` },
@@ -166,7 +173,8 @@ export function localeConfig(
           text: `v${VERSION}`,
           items: [
             { text: GUIDE_TITLE(locale, "changelog"), link: `${base}guide/changelog` },
-            { text: "npm", link: "https://www.npmjs.com/package/@magic-style/vue" },
+            // npm/CDN links join here once the packages are published.
+            { text: c.releases, link: `${REPO_URL}/releases` },
           ],
         },
       ],
@@ -179,7 +187,18 @@ export function localeConfig(
       outline: { level: [2, 3], label: c.outline },
       docFooter: { prev: c.prev, next: c.next },
       lastUpdated: { text: c.updated },
-      editLink: { pattern: `${REPO_URL}/edit/main/apps/docs/src/:path`, text: c.edit },
+      editLink: {
+        // Serialized into the client bundle: no outer references (keep the URL in sync
+        // with REPO_URL). Component pages are generated: their content lives in demos/.
+        pattern: ({ filePath, params }) => {
+          const docs = "https://github.com/magicmidia/magicstyle/edit/main/apps/docs";
+          if (params?.slug && filePath.includes("components/[slug]")) {
+            return `${docs}/demos/${params.slug}/meta.json`;
+          }
+          return `${docs}/src/${filePath}`;
+        },
+        text: c.edit,
+      },
       darkModeSwitchLabel: c.appearance,
       lightModeSwitchTitle: c.lightTitle,
       darkModeSwitchTitle: c.darkTitle,
@@ -187,7 +206,6 @@ export function localeConfig(
       sidebarMenuLabel: c.menu,
       langMenuLabel: c.lang,
       notFound: { title: c.notFound, linkText: c.home, quote: "" },
-      footer: { message: c.footer, copyright: "© Magic Mídia" },
     },
   };
 }

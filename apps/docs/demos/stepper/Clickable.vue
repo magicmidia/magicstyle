@@ -14,7 +14,7 @@ const sections = computed(() => [
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; width: 100%; max-width: 640px">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-w-full ms-u-max-w-2xl">
     <MsStepper v-model="step" clickable>
       <MsStep
         v-for="(section, index) in sections"

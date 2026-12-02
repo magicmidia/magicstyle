@@ -4,10 +4,42 @@
     "en-US": "`MsFooter` is the site or app footer: copyright, company links and, in the column layout, a sitemap.",
     "es-ES": "`MsFooter` es el pie del sitio o de la app: copyright, enlaces institucionales y, en el diseño de columnas, el mapa del sitio."
   },
+  "features": [
+    {
+      "pt-BR": "Quatro layouts: simple, compact, centered e multi-column",
+      "en-US": "Four layouts: simple, compact, centered and multi-column",
+      "es-ES": "Cuatro diseños: simple, compact, centered y multi-column"
+    },
+    {
+      "pt-BR": "Colunas de links a partir da prop columns, com URLs sanitizadas",
+      "en-US": "Link columns from the columns prop, with sanitized URLs",
+      "es-ES": "Columnas de enlaces a partir de la prop columns, con URL saneadas"
+    },
+    {
+      "pt-BR": "Slots para marca, colunas, copyright e redes sociais",
+      "en-US": "Slots for brand, columns, copyright and social links",
+      "es-ES": "Slots para marca, columnas, copyright y redes sociales"
+    },
+    {
+      "pt-BR": "Variantes bordered, sunken e inverse com tons neutral, primary e accent",
+      "en-US": "bordered, sunken and inverse variants with neutral, primary and accent tones",
+      "es-ES": "Variantes bordered, sunken e inverse con tonos neutral, primary y accent"
+    },
+    {
+      "pt-BR": "Posição static, sticky ou fixed e contêiner com largura máxima",
+      "en-US": "Static, sticky or fixed position and a max-width container",
+      "es-ES": "Posición static, sticky o fixed y contenedor con ancho máximo"
+    }
+  ],
+  "anatomy": "<MsFooter :columns=\"columns\">\n  <template #brand />\n  <template #columns />\n  <!-- free content -->\n  <template #copyright />\n  <template #social />\n</MsFooter>",
   "demos": [
     {
       "file": "Simple",
-      "title": { "pt-BR": "Simples", "en-US": "Simple", "es-ES": "Simple" },
+      "title": {
+        "pt-BR": "Simples",
+        "en-US": "Simple",
+        "es-ES": "Simple"
+      },
       "description": {
         "pt-BR": "O layout `simple` (padrão) alinha `copyright` à esquerda e o slot `social` à direita.",
         "en-US": "The `simple` layout (default) aligns `copyright` to the left and the `social` slot to the right.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "MultiColumn",
-      "title": { "pt-BR": "Várias colunas", "en-US": "Multi-column", "es-ES": "Varias columnas" },
+      "title": {
+        "pt-BR": "Várias colunas",
+        "en-US": "Multi-column",
+        "es-ES": "Varias columnas"
+      },
       "description": {
         "pt-BR": "`columns` recebe grupos com `title` e `links`; o slot `brand` fica acima e `container` limita a largura.",
         "en-US": "`columns` takes groups with `title` and `links`; the `brand` slot sits above and `container` caps the width.",
@@ -38,7 +74,11 @@
     },
     {
       "file": "Compact",
-      "title": { "pt-BR": "Compacto", "en-US": "Compact", "es-ES": "Compacto" },
+      "title": {
+        "pt-BR": "Compacto",
+        "en-US": "Compact",
+        "es-ES": "Compacto"
+      },
       "description": {
         "pt-BR": "`layout=\"compact\"` reduz altura e fonte, bom para rodapés de painéis administrativos.",
         "en-US": "`layout=\"compact\"` shrinks height and font size, good for admin dashboard footers.",
@@ -47,7 +87,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "`tone` pinta o rodapé com `primary`, `accent` ou `neutral`.",
         "en-US": "`tone` paints the footer with `primary`, `accent` or `neutral`.",
@@ -59,5 +103,6 @@
     "pt-BR": "- Renderiza `<footer>`; no nível da página ele vira o landmark `contentinfo`.\n- Envolva grupos de links em `<nav>` com `aria-label` próprio.\n- Os links de `columns` são `<a>` nativos; sem `href` eles apontam para `#`.",
     "en-US": "- Renders a `<footer>`; at page level it becomes the `contentinfo` landmark.\n- Wrap groups of links in a `<nav>` with its own `aria-label`.\n- Links from `columns` are native `<a>` elements; without `href` they point to `#`.",
     "es-ES": "- Renderiza un `<footer>`; a nivel de página se convierte en el landmark `contentinfo`.\n- Envuelve los grupos de enlaces en un `<nav>` con su propio `aria-label`.\n- Los enlaces de `columns` son `<a>` nativos; sin `href` apuntan a `#`."
-  }
+  },
+  "related": ["app-shell", "navbar", "container", "link"]
 }

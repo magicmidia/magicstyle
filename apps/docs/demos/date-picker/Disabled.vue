@@ -6,10 +6,10 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 280px">
-    <p style="margin: 0">{{ t.lockedDate }}</p>
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-xs">
+    <p class="ms-u-m-0">{{ t.lockedDate }}</p>
     <MsDatePicker model-value="2026-03-15" disabled />
-    <p style="margin: 0">{{ t.requiredDate }}</p>
+    <p class="ms-u-m-0">{{ t.requiredDate }}</p>
     <MsDatePicker model-value="2026-03-15" :clearable="false" />
   </div>
 </template>

@@ -8,7 +8,7 @@ const tones = ["primary", "accent", "neutral"] as const;
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full">
     <div v-for="tone in tones" :key="tone" class="ms-u-rounded-lg" style="overflow: hidden">
       <MsFooter :tone="tone" :copyright="t.copyright">
         <template #social>

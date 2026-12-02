@@ -4,10 +4,42 @@
     "en-US": "A single panel that expands and collapses its content when the header is clicked. For several coordinated sections, use `MsAccordion`.",
     "es-ES": "Un único panel que expande y pliega su contenido al hacer clic en el encabezado. Para varias secciones coordinadas, usa `MsAccordion`."
   },
+  "features": [
+    {
+      "pt-BR": "Estado aberto com v-model e evento toggle",
+      "en-US": "Open state with v-model and a toggle event",
+      "es-ES": "Estado abierto con v-model y evento toggle"
+    },
+    {
+      "pt-BR": "Variantes bordered, card e ghost",
+      "en-US": "bordered, card and ghost variants",
+      "es-ES": "Variantes bordered, card y ghost"
+    },
+    {
+      "pt-BR": "Slots de título, cabeçalho, conteúdo extra e ícone de seta",
+      "en-US": "Title, header, extra content and chevron slots",
+      "es-ES": "Slots de título, encabezado, contenido extra e icono de flecha"
+    },
+    {
+      "pt-BR": "Conteúdo fechado fica inert: sem foco e fora da leitura",
+      "en-US": "Closed content is inert: not focusable and not read",
+      "es-ES": "El contenido cerrado queda inert: sin foco y fuera de la lectura"
+    },
+    {
+      "pt-BR": "Estado desabilitado com o atributo disabled nativo",
+      "en-US": "Disabled state with the native disabled attribute",
+      "es-ES": "Estado deshabilitado con el atributo disabled nativo"
+    }
+  ],
+  "anatomy": "<MsCollapse v-model=\"open\" title=\"…\">\n  <template #extra />\n  <template #chevron=\"{ open }\" />\n  <!-- panel content -->\n</MsCollapse>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "`v-model` controla se o painel está aberto; `title` define o texto do cabeçalho.",
         "en-US": "`v-model` controls whether the panel is open; `title` sets the header text.",
@@ -41,9 +73,20 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Abre ou fecha o painel quando o cabeçalho está focado",
+        "en-US": "Opens or closes the panel when the header has focus",
+        "es-ES": "Abre o cierra el panel cuando el encabezado tiene el foco"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- O cabeçalho é um `<button>` nativo com `aria-expanded` e `aria-controls` apontando para o conteúdo.\n- `Tab` foca o cabeçalho; `Enter` / `Espaço` abrem ou fecham o painel.\n- Fechado, o conteúdo fica `inert`: não recebe foco nem é lido por leitores de tela.\n- Com `disabled`, o botão recebe o atributo `disabled` e sai da ordem de foco.\n- Todo o cabeçalho é um botão: evite colocar outros elementos interativos nos slots `title` e `extra`.",
-    "en-US": "- The header is a native `<button>` with `aria-expanded` and `aria-controls` pointing to the content.\n- `Tab` focuses the header; `Enter` / `Space` open or close the panel.\n- When closed, the content is `inert`: it can't be focused or read by screen readers.\n- With `disabled`, the button gets the `disabled` attribute and leaves the focus order.\n- The whole header is a button: avoid placing other interactive elements in the `title` and `extra` slots.",
-    "es-ES": "- El encabezado es un `<button>` nativo con `aria-expanded` y `aria-controls` que apunta al contenido.\n- `Tab` enfoca el encabezado; `Enter` / `Espacio` abren o cierran el panel.\n- Cerrado, el contenido queda `inert`: no recibe foco ni lo leen los lectores de pantalla.\n- Con `disabled`, el botón recibe el atributo `disabled` y sale del orden de foco.\n- Todo el encabezado es un botón: evita poner otros elementos interactivos en los slots `title` y `extra`."
-  }
+    "pt-BR": "- O cabeçalho é um `<button>` nativo com `aria-expanded` e `aria-controls` apontando para o conteúdo.\n- Fechado, o conteúdo fica `inert`: não recebe foco nem é lido por leitores de tela.\n- Com `disabled`, o botão recebe o atributo `disabled` e sai da ordem de foco.\n- Todo o cabeçalho é um botão: evite colocar outros elementos interativos nos slots `title` e `extra`.",
+    "en-US": "- The header is a native `<button>` with `aria-expanded` and `aria-controls` pointing to the content.\n- When closed, the content is `inert`: it can't be focused or read by screen readers.\n- With `disabled`, the button gets the `disabled` attribute and leaves the focus order.\n- The whole header is a button: avoid placing other interactive elements in the `title` and `extra` slots.",
+    "es-ES": "- El encabezado es un `<button>` nativo con `aria-expanded` y `aria-controls` que apunta al contenido.\n- Cerrado, el contenido queda `inert`: no recibe foco ni lo leen los lectores de pantalla.\n- Con `disabled`, el botón recibe el atributo `disabled` y sale del orden de foco.\n- Todo el encabezado es un botón: evita poner otros elementos interactivos en los slots `title` y `extra`."
+  },
+  "related": ["accordion", "truncate", "card"]
 }

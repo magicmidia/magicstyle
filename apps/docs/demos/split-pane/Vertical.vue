@@ -7,8 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    class="ms-u-border ms-u-rounded-lg"
-    style="width: 100%; max-width: 720px; height: 320px; overflow: hidden"
+    class="ms-u-border ms-u-rounded-lg ms-u-w-full"
+    style="max-width: 720px; height: 320px; overflow: hidden"
   >
     <MsSplitPane direction="vertical" :split="65">
       <template #first>

@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.lockedLabel" :description="t.lockedHelp">
       <MsColorPicker model-value="#6366f1" disabled />
     </MsField>

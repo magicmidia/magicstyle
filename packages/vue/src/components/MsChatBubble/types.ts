@@ -41,6 +41,7 @@ export interface MsChatBubbleProps {
    * Shows the animated three-dot "is typing" indicator instead of the message content,
    * as a `role="status"` with a localized label (messages `chatBubble.typing`).
    * @default false
+   * @since 0.2.0
    */
   typing?: boolean;
 }

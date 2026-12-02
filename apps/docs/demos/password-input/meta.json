@@ -4,10 +4,41 @@
     "en-US": "Password field with a reveal button and, optionally, a strength meter and a requirements list that updates as people type.",
     "es-ES": "Campo de contraseña con botón para mostrar el texto y, opcionalmente, medidor de seguridad y lista de requisitos que se actualiza mientras se escribe."
   },
+  "features": [
+    {
+      "pt-BR": "Botão para mostrar e ocultar a senha, ativo por padrão",
+      "en-US": "Show and hide password button, on by default",
+      "es-ES": "Botón para mostrar y ocultar la contraseña, activo por defecto"
+    },
+    {
+      "pt-BR": "Medidor de força em quatro níveis",
+      "en-US": "Four-level strength meter",
+      "es-ES": "Medidor de seguridad de cuatro niveles"
+    },
+    {
+      "pt-BR": "Lista de requisitos atualizada enquanto se digita",
+      "en-US": "Requirements list that updates as you type",
+      "es-ES": "Lista de requisitos que se actualiza mientras se escribe"
+    },
+    {
+      "pt-BR": "Regras próprias com id, label e validator",
+      "en-US": "Custom rules with id, label and validator",
+      "es-ES": "Reglas propias con id, label y validator"
+    },
+    {
+      "pt-BR": "Evento strength-change com a pontuação de 0 a 4",
+      "en-US": "strength-change event with a 0 to 4 score",
+      "es-ES": "Evento strength-change con la puntuación de 0 a 4"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "O botão de revelar vem ligado por padrão; use `autocomplete` para ajudar gerenciadores de senha.",
         "en-US": "The reveal button is on by default; use `autocomplete` to help password managers.",
@@ -67,9 +98,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o campo e depois para o botão de revelar",
+        "en-US": "Moves focus to the field and then to the reveal button",
+        "es-ES": "Mueve el foco al campo y luego al botón para mostrar"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "No botão, mostra ou oculta a senha",
+        "en-US": "On the button, shows or hides the password",
+        "es-ES": "En el botón, muestra u oculta la contraseña"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza um `input` nativo que alterna entre `type=\"password\"` e `type=\"text\"`.\n- `Tab`: move o foco para o campo e depois para o botão de revelar, um `button` com `aria-label` localizado que muda entre mostrar e ocultar.\n- `Enter`/`Espaço` no botão: revela ou oculta a senha.\n- Dentro de `MsField`, recebe `aria-describedby` e `aria-invalid` do campo.\n- O medidor de força e a lista de requisitos não são anunciados automaticamente; considere repetir o resultado em uma mensagem de `MsField`.",
-    "en-US": "- Renders a native `input` that toggles between `type=\"password\"` and `type=\"text\"`.\n- `Tab`: moves focus to the field and then to the reveal button, a `button` with a localized `aria-label` that switches between show and hide.\n- `Enter`/`Space` on the button: shows or hides the password.\n- Inside `MsField`, it receives `aria-describedby` and `aria-invalid` from the field.\n- The strength meter and requirements list are not announced automatically; consider repeating the result in an `MsField` message.",
-    "es-ES": "- Renderiza un `input` nativo que alterna entre `type=\"password\"` y `type=\"text\"`.\n- `Tab`: mueve el foco al campo y luego al botón para mostrar, un `button` con `aria-label` localizado que cambia entre mostrar y ocultar.\n- `Enter`/`Espacio` en el botón: muestra u oculta la contraseña.\n- Dentro de `MsField`, recibe `aria-describedby` y `aria-invalid` del campo.\n- El medidor de seguridad y la lista de requisitos no se anuncian automáticamente; considera repetir el resultado en un mensaje de `MsField`."
-  }
+    "pt-BR": "- Renderiza um `input` nativo que alterna entre `type=\"password\"` e `type=\"text\"`; atributos como `autocomplete` são repassados a ele.\n- O botão de revelar é um `button` com `aria-label` localizado que muda entre mostrar e ocultar.\n- Dentro de `MsField`, recebe o id do rótulo, `aria-describedby` e `aria-invalid` do campo.\n- O medidor de força e a lista de requisitos não são anunciados automaticamente, e o estado de cada requisito é só visual; considere repetir o resultado em uma mensagem de `MsField`.",
+    "en-US": "- Renders a native `input` that toggles between `type=\"password\"` and `type=\"text\"`; attributes such as `autocomplete` are forwarded to it.\n- The reveal button is a `button` with a localized `aria-label` that switches between show and hide.\n- Inside `MsField`, it receives the label id, `aria-describedby` and `aria-invalid` from the field.\n- The strength meter and requirements list are not announced automatically, and each requirement's met state is visual only; consider repeating the result in an `MsField` message.",
+    "es-ES": "- Renderiza un `input` nativo que alterna entre `type=\"password\"` y `type=\"text\"`; atributos como `autocomplete` se le reenvían.\n- El botón para mostrar es un `button` con `aria-label` localizado que cambia entre mostrar y ocultar.\n- Dentro de `MsField`, recibe el id de la etiqueta, `aria-describedby` y `aria-invalid` del campo.\n- El medidor de seguridad y la lista de requisitos no se anuncian automáticamente, y el estado de cada requisito es solo visual; considera repetir el resultado en un mensaje de `MsField`."
+  },
+  "related": ["input", "field", "pin-input", "progress"]
 }

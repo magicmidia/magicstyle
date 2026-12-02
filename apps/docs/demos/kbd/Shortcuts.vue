@@ -15,14 +15,14 @@ const shortcuts = computed(() => [
 </script>
 
 <template>
-  <dl style="display: grid; gap: 10px; width: 100%; max-width: 420px; margin: 0">
+  <dl class="ms-u-grid ms-u-w-full ms-u-max-w-md ms-u-m-0" style="gap: 10px">
     <div
       v-for="shortcut in shortcuts"
       :key="shortcut.action"
-      style="display: flex; align-items: center; justify-content: space-between; gap: 16px"
+      class="ms-u-flex ms-u-items-center ms-u-justify-between ms-u-gap-4"
     >
       <dt>{{ shortcut.action }}</dt>
-      <dd style="display: flex; align-items: center; gap: 4px; margin: 0">
+      <dd class="ms-u-flex ms-u-items-center ms-u-gap-1 ms-u-m-0">
         <template v-for="(key, index) in shortcut.keys" :key="key">
           <span v-if="index > 0" style="opacity: 0.6">+</span>
           <MsKbd variant="outline">{{ key }}</MsKbd>

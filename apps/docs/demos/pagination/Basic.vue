@@ -8,7 +8,7 @@ const page = ref(1);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-center">
     <MsPagination v-model:current-page="page" :total="248" />
     <span class="ms-u-text-muted">{{ t.currentPage }} {{ page }}</span>
   </div>

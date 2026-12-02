@@ -8,7 +8,7 @@ const bio = ref("");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 420px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsField :label="t.bio" :description="t.bioHint">
       <MsTextarea v-model="bio" :placeholder="t.bioPlaceholder" />
     </MsField>

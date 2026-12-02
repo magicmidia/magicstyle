@@ -10,7 +10,7 @@ const website = ref("");
 </script>
 
 <template>
-  <form style="width: 100%; max-width: 560px" @submit.prevent>
+  <form class="ms-u-w-full ms-u-max-w-xl" @submit.prevent>
     <MsRow :gutter="[0, 16]" align="middle">
       <MsCol :span="12" :sm="4">
         <MsLabel for="grid-company">{{ t.companyName }}</MsLabel>

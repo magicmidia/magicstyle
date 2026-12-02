@@ -9,7 +9,7 @@ const security = ref(true);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 380px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm">
     <MsCheckbox v-model="security" :label="t.securityLabel" :description="t.securityHint" />
     <MsCheckbox v-model="marketing" :label="t.marketingLabel" :description="t.marketingHint" />
   </div>

@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; gap: 20px">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-5">
     <MsLink href="#" variant="primary">{{ t.viewInvoice }}</MsLink>
     <MsLink href="#" variant="default">{{ t.editProfile }}</MsLink>
     <MsLink href="#" variant="subtle">{{ t.changelog }}</MsLink>

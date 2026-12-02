@@ -8,7 +8,7 @@ const shipping = ref("standard");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 400px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsRadioGroup v-model="shipping" orientation="vertical" :aria-label="t.shipping">
       <MsRadio value="standard" card :label="t.standard" :description="t.standardHint" />
       <MsRadio value="express" card :label="t.express" :description="t.expressHint" />

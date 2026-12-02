@@ -9,20 +9,14 @@ const themes = ["magic", "shadcn", "material", "github"] as const;
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 16px;
-      width: 100%;
-      max-width: 820px;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); max-width: 820px"
   >
     <MsThemeScope
       v-for="theme in themes"
       :key="theme"
       :theme="theme"
-      class="ms-u-p-4 ms-u-rounded-lg ms-u-border"
-      style="display: grid; gap: 12px"
+      class="ms-u-p-4 ms-u-rounded-lg ms-u-border ms-u-grid ms-u-gap-3"
     >
       <div class="ms-u-flex ms-u-items-center ms-u-justify-between">
         <strong class="ms-u-font-mono">{{ theme }}</strong>

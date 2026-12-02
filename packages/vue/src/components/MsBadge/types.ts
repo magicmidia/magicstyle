@@ -35,6 +35,7 @@ export interface MsBadgeProps {
    * Element tag or component for the standalone badge (e.g. `"a"` or `RouterLink`); extra
    * attributes such as `href`/`to` are passed through. The corner wrapper mode (with
    * `placement` and a default slot) always renders spans. @default "span"
+   * @since 0.2.0
    */
   as?: string | Component;
 }

@@ -22,7 +22,7 @@ function onClose() {
 </script>
 
 <template>
-  <div style="max-width: 560px; line-height: 1.7; padding-top: 240px">
+  <div class="ms-u-max-w-xl" style="line-height: 1.7; padding-top: 240px">
     {{ t.loadingBefore }}
     <MsGlimpse
       href="https://developer.mozilla.org/docs/Web/Accessibility/ARIA"
@@ -36,7 +36,8 @@ function onClose() {
     >
       <template #image>
         <div
-          style="width: 100%; height: 100%; background: linear-gradient(135deg, #0f172a, #2563eb)"
+          class="ms-u-w-full"
+          style="height: 100%; background: linear-gradient(135deg, #0f172a, #2563eb)"
         />
       </template>
     </MsGlimpse>

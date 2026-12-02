@@ -23,7 +23,7 @@ const regions = computed<MsChoiceboxItemData[]>(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 520px">
+  <div class="ms-u-w-full ms-u-max-w-lg">
     <MsChoicebox
       v-model="region"
       :items="regions"

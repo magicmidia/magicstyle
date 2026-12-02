@@ -19,14 +19,14 @@ function toggleAll(checked: boolean): void {
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 320px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-xs">
     <MsCheckbox
       :model-value="allChecked"
       :indeterminate="someChecked"
       :label="t.allPermissions"
       @update:model-value="toggleAll"
     />
-    <div style="display: grid; gap: 10px; padding-inline-start: 28px">
+    <div class="ms-u-grid" style="gap: 10px; padding-inline-start: 28px">
       <MsCheckbox v-model="permissions.read" :label="t.read" />
       <MsCheckbox v-model="permissions.write" :label="t.write" />
       <MsCheckbox v-model="permissions.delete" :label="t.delete" tone="danger" />

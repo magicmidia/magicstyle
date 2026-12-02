@@ -27,7 +27,7 @@ onBeforeUnmount(() => clearInterval(timer));
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 420px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-md">
     <MsProgress
       :model-value="progress"
       :tone="done ? 'success' : 'primary'"

@@ -13,23 +13,17 @@ const reviews = computed(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 560px">
+  <div class="ms-u-w-full ms-u-max-w-xl">
     <MsCarousel :total-slides="reviews.length" :show-arrows="false">
       <MsCarouselSlide v-for="review in reviews" :key="review.name">
         <figure
-          style="
-            display: grid;
-            justify-items: center;
-            gap: 16px;
-            margin: 0;
-            padding: 32px 32px 48px;
-            text-align: center;
-          "
+          class="ms-u-grid ms-u-justify-items-center ms-u-gap-4 ms-u-m-0 ms-u-text-center"
+          style="padding: 32px 32px 48px"
         >
-          <blockquote style="margin: 0; font-size: 1.0625rem">{{ review.quote }}</blockquote>
-          <figcaption style="display: flex; align-items: center; gap: 12px; text-align: start">
+          <blockquote class="ms-u-m-0" style="font-size: 1.0625rem">{{ review.quote }}</blockquote>
+          <figcaption class="ms-u-flex ms-u-items-center ms-u-gap-3" style="text-align: start">
             <MsAvatar :name="review.name" tone="primary" size="sm" />
-            <span style="display: grid">
+            <span class="ms-u-grid">
               <strong>{{ review.name }}</strong>
               <small style="opacity: 0.7">{{ review.role }}</small>
             </span>

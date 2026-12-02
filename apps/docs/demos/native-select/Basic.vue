@@ -8,7 +8,7 @@ const country = ref("");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 320px">
+  <div class="ms-u-w-full ms-u-max-w-xs">
     <MsField :label="t.country">
       <MsNativeSelect v-model="country" :placeholder="t.countryPlaceholder" autocomplete="country">
         <option value="BR">{{ t.brazil }}</option>

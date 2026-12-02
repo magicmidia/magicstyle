@@ -28,7 +28,7 @@ const countries = computed<MsSelectOption[]>(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 320px">
+  <div class="ms-u-w-full ms-u-max-w-xs">
     <MsField :label="t.nationality">
       <MsSelect
         v-model="nationality"

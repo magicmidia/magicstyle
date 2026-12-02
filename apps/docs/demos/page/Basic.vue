@@ -21,7 +21,7 @@ const customers = computed(() => [
       </template>
     </MsPageHeader>
     <MsCard variant="outline" padding="none">
-      <ul style="list-style: none; margin: 0; padding: 0">
+      <ul class="ms-u-m-0" style="list-style: none; padding: 0">
         <li
           v-for="c in customers"
           :key="c.email"
@@ -29,7 +29,7 @@ const customers = computed(() => [
           style="border-bottom: 1px solid var(--ms-color-border-subtle)"
         >
           <MsAvatar size="sm" :name="c.name" />
-          <div style="flex: 1; min-width: 0">
+          <div class="ms-u-flex-1" style="min-width: 0">
             <div class="ms-u-font-medium">{{ c.name }}</div>
             <div class="ms-u-text-muted ms-truncate">{{ c.email }}</div>
           </div>

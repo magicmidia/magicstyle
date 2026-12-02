@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; overflow-x: auto">
+  <div class="ms-u-w-full" style="overflow-x: auto">
     <MsTimeline direction="horizontal">
       <MsTimelineItem tone="success" title="v1.0" :timestamp="t.q1" :description="t.v1" />
       <MsTimelineItem tone="success" title="v1.5" :timestamp="t.q2" :description="t.v15" />

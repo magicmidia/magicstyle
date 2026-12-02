@@ -11,9 +11,9 @@ const marketing = ref(true);
 
 <template>
   <!-- target="wrapper" (default) scopes the theme to this subtree; the rest of the page is untouched. -->
-  <MsProvider theme="shadcn" style="width: 100%; max-width: 380px">
+  <MsProvider theme="shadcn" class="ms-u-w-full ms-u-max-w-sm">
     <MsCard :title="t.newsletterTitle" :description="t.newsletterDesc">
-      <div style="display: grid; gap: 16px">
+      <div class="ms-u-grid ms-u-gap-4">
         <MsField :label="t.email">
           <MsInput v-model="email" type="email" :placeholder="t.emailPlaceholder" />
         </MsField>

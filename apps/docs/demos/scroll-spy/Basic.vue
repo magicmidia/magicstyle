@@ -20,13 +20,8 @@ const items = computed<MsScrollSpyItem[]>(() =>
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 32px;
-      width: 100%;
-      max-width: 720px;
-    "
+    class="ms-u-grid ms-u-gap-8 ms-u-w-full"
+    style="grid-template-columns: 180px 1fr; max-width: 720px"
   >
     <aside>
       <p class="ms-u-text-muted ms-u-font-semibold ms-u-mb-2">{{ t.onThisPage }}</p>
@@ -34,12 +29,12 @@ const items = computed<MsScrollSpyItem[]>(() =>
     </aside>
     <article
       ref="scrollBox"
-      class="ms-u-border ms-u-rounded-lg"
-      style="display: grid; gap: 32px; height: 320px; overflow-y: auto; padding: 16px 16px 240px"
+      class="ms-u-border ms-u-rounded-lg ms-u-grid ms-u-gap-8"
+      style="height: 320px; overflow-y: auto; padding: 16px 16px 240px"
     >
       <section v-for="section in sections" :id="section.id" :key="section.id">
-        <h4 style="margin: 0 0 8px">{{ section.label }}</h4>
-        <p style="margin: 0; line-height: 1.7">{{ section.body }}</p>
+        <h4 class="ms-u-m-0 ms-u-mb-2">{{ section.label }}</h4>
+        <p class="ms-u-m-0" style="line-height: 1.7">{{ section.body }}</p>
       </section>
     </article>
   </div>

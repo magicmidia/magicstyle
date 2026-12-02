@@ -3,7 +3,7 @@ import { MsTruncate } from "@magic-style/vue";
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 280px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-xs">
     <MsTruncate
       text="relatorio-financeiro-consolidado-terceiro-trimestre-2026.pdf"
       position="middle"

@@ -8,7 +8,7 @@ const open = ref<MsAccordionValue | MsAccordionValue[]>(["profile", "security"])
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 520px">
+  <div class="ms-u-w-full ms-u-max-w-lg">
     <MsAccordion v-model="open" multiple variant="bordered">
       <MsAccordionItem value="profile" :title="t.profileTitle" :subtitle="t.profileSubtitle">
         <p>{{ t.profileBody }}</p>

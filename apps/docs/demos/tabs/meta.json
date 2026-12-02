@@ -4,6 +4,34 @@
     "en-US": "Use tabs to switch between views of the same context without leaving the page. The default variant is `pill`, in the shadcn/ui segmented style.",
     "es-ES": "Usa pestañas para alternar entre vistas del mismo contexto sin salir de la página. La variante por defecto es `pill`, al estilo segmentado de shadcn/ui."
   },
+  "features": [
+    {
+      "pt-BR": "Padrão de abas da APG com tabindex móvel",
+      "en-US": "APG tabs pattern with a roving tabindex",
+      "es-ES": "Patrón de pestañas de la APG con tabindex móvil"
+    },
+    {
+      "pt-BR": "Ativação automática ou manual pelo teclado",
+      "en-US": "Automatic or manual keyboard activation",
+      "es-ES": "Activación automática o manual con el teclado"
+    },
+    {
+      "pt-BR": "Variantes pill, line, enclosed e solid em três tamanhos",
+      "en-US": "Pill, line, enclosed and solid variants in three sizes",
+      "es-ES": "Variantes pill, line, enclosed y solid en tres tamaños"
+    },
+    {
+      "pt-BR": "Orientação horizontal ou vertical e abas que preenchem a largura",
+      "en-US": "Horizontal or vertical orientation and fitted tabs",
+      "es-ES": "Orientación horizontal o vertical y pestañas que ocupan todo el ancho"
+    },
+    {
+      "pt-BR": "Lista rolável com setas e painéis carregados sob demanda",
+      "en-US": "Scrollable list with arrows and lazy panels",
+      "es-ES": "Lista desplazable con flechas y paneles bajo demanda"
+    }
+  ],
+  "anatomy": "<MsTabs v-model=\"tab\">\n  <MsTabList aria-label=\"Settings\">\n    <MsTab value=\"account\">Account</MsTab>\n    <MsTab value=\"billing\">Billing</MsTab>\n  </MsTabList>\n  <MsTabPanels>\n    <MsTabPanel value=\"account\" />\n    <MsTabPanel value=\"billing\" lazy />\n  </MsTabPanels>\n</MsTabs>",
   "demos": [
     {
       "file": "Basic",
@@ -20,7 +48,11 @@
     },
     {
       "file": "Line",
-      "title": { "pt-BR": "Linha", "en-US": "Line", "es-ES": "Línea" },
+      "title": {
+        "pt-BR": "Linha",
+        "en-US": "Line",
+        "es-ES": "Línea"
+      },
       "description": {
         "pt-BR": "`variant=\"line\"` usa um sublinhado colorido na aba ativa, comum em cabeçalhos de página.",
         "en-US": "`variant=\"line\"` uses a colored underline on the active tab, common in page headers.",
@@ -29,7 +61,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`pill`, `line`, `enclosed` (abas de pasta) e `solid` (contêiner preenchido de alto contraste).",
         "en-US": "`pill`, `line`, `enclosed` (folder tabs) and `solid` (filled, high-contrast container).",
@@ -38,7 +74,11 @@
     },
     {
       "file": "Vertical",
-      "title": { "pt-BR": "Vertical", "en-US": "Vertical", "es-ES": "Vertical" },
+      "title": {
+        "pt-BR": "Vertical",
+        "en-US": "Vertical",
+        "es-ES": "Vertical"
+      },
       "description": {
         "pt-BR": "`orientation=\"vertical\"` coloca a lista ao lado dos painéis e troca as setas de navegação para cima e baixo.",
         "en-US": "`orientation=\"vertical\"` places the list beside the panels and switches arrow navigation to up and down.",
@@ -47,7 +87,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` aceita `sm`, `md` e `lg`.",
         "en-US": "`size` accepts `sm`, `md` and `lg`.",
@@ -68,9 +112,52 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Entra na lista pela aba ativa e depois segue para o painel",
+        "en-US": "Enters the list on the active tab, then moves on to the panel",
+        "es-ES": "Entra en la lista por la pestaña activa y luego pasa al panel"
+      }
+    },
+    {
+      "keys": ["→", "←"],
+      "action": {
+        "pt-BR": "Na orientação horizontal, move para a próxima ou a anterior aba habilitada, voltando ao início",
+        "en-US": "In horizontal orientation, moves to the next or previous enabled tab, wrapping around",
+        "es-ES": "En orientación horizontal, pasa a la siguiente o a la anterior pestaña habilitada, volviendo al inicio"
+      }
+    },
+    {
+      "keys": ["↓", "↑"],
+      "action": {
+        "pt-BR": "Na orientação vertical, move para a próxima ou a anterior aba habilitada, voltando ao início",
+        "en-US": "In vertical orientation, moves to the next or previous enabled tab, wrapping around",
+        "es-ES": "En orientación vertical, pasa a la siguiente o a la anterior pestaña habilitada, volviendo al inicio"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Move para a primeira ou a última aba habilitada",
+        "en-US": "Moves to the first or last enabled tab",
+        "es-ES": "Pasa a la primera o a la última pestaña habilitada"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Ativa a aba focada (necessário no modo manual)",
+        "en-US": "Activates the focused tab (required in manual mode)",
+        "es-ES": "Activa la pestaña enfocada (necesario en modo manual)"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Segue o padrão APG de abas: `role=\"tablist\"` com `aria-orientation`, `role=\"tab\"` com `aria-selected` e `aria-controls`, e `role=\"tabpanel\"` com `aria-labelledby`.\n- Só a aba ativa entra na ordem de tabulação (`tabindex` itinerante).\n- `Seta direita` / `Seta esquerda` (horizontal) ou `Seta para baixo` / `Seta para cima` (vertical): move para a próxima ou anterior aba habilitada, em ciclo.\n- `Home` / `End`: primeira ou última aba habilitada.\n- `Enter` / `Espaço`: ativa a aba focada (necessário no modo `manual`).\n- Dê um `aria-label` ao `MsTabList`.",
-    "en-US": "- Follows the APG tabs pattern: `role=\"tablist\"` with `aria-orientation`, `role=\"tab\"` with `aria-selected` and `aria-controls`, and `role=\"tabpanel\"` with `aria-labelledby`.\n- Only the active tab is in the tab order (roving `tabindex`).\n- `ArrowRight` / `ArrowLeft` (horizontal) or `ArrowDown` / `ArrowUp` (vertical): move to the next or previous enabled tab, wrapping around.\n- `Home` / `End`: first or last enabled tab.\n- `Enter` / `Space`: activate the focused tab (required in `manual` mode).\n- Give `MsTabList` an `aria-label`.",
-    "es-ES": "- Sigue el patrón APG de pestañas: `role=\"tablist\"` con `aria-orientation`, `role=\"tab\"` con `aria-selected` y `aria-controls`, y `role=\"tabpanel\"` con `aria-labelledby`.\n- Solo la pestaña activa está en el orden de tabulación (`tabindex` itinerante).\n- `Flecha derecha` / `Flecha izquierda` (horizontal) o `Flecha abajo` / `Flecha arriba` (vertical): pasa a la pestaña habilitada siguiente o anterior, en ciclo.\n- `Inicio` / `Fin`: primera o última pestaña habilitada.\n- `Enter` / `Espacio`: activa la pestaña enfocada (necesario en modo `manual`).\n- Da un `aria-label` a `MsTabList`."
-  }
+    "pt-BR": "- Segue o padrão de abas da APG: `role=\"tablist\"` com `aria-orientation`, `role=\"tab\"` com `aria-selected` e `aria-controls`, e `role=\"tabpanel\"` com `aria-labelledby` e `tabindex=\"0\"`.\n- Só a aba ativa está na ordem de tabulação (tabindex móvel); abas desabilitadas são `disabled` e puladas pelas setas. No modo automático, mover o foco já ativa a aba.\n- Dê um `aria-label` ao `MsTabList`. Os botões de rolagem têm rótulos traduzidos.\n- Painéis `lazy` só existem no DOM enquanto selecionados; `aria-controls` aponta apenas para painéis presentes.\n- As setas horizontais não invertem em layouts RTL.",
+    "en-US": "- Follows the APG tabs pattern: `role=\"tablist\"` with `aria-orientation`, `role=\"tab\"` with `aria-selected` and `aria-controls`, and `role=\"tabpanel\"` with `aria-labelledby` and `tabindex=\"0\"`.\n- Only the active tab is in the tab order (roving `tabindex`); disabled tabs are `disabled` and skipped by the arrows. In automatic mode, moving focus also activates the tab.\n- Give `MsTabList` an `aria-label`. The scroll buttons have translated labels.\n- `lazy` panels exist in the DOM only while selected; `aria-controls` only points at panels that are present.\n- The horizontal arrows are not mirrored in RTL layouts.",
+    "es-ES": "- Sigue el patrón de pestañas de la APG: `role=\"tablist\"` con `aria-orientation`, `role=\"tab\"` con `aria-selected` y `aria-controls`, y `role=\"tabpanel\"` con `aria-labelledby` y `tabindex=\"0\"`.\n- Solo la pestaña activa está en el orden de tabulación (`tabindex` móvil); las pestañas deshabilitadas son `disabled` y las flechas las omiten. En modo automático, mover el foco también activa la pestaña.\n- Da un `aria-label` a `MsTabList`. Los botones de desplazamiento tienen etiquetas traducidas.\n- Los paneles `lazy` solo existen en el DOM mientras están seleccionados; `aria-controls` solo apunta a paneles presentes.\n- Las flechas horizontales no se invierten en diseños RTL."
+  },
+  "related": ["segmented-control", "accordion", "stepper", "scroll-spy"]
 }

@@ -5,7 +5,7 @@ const variants = ["default", "subtle", "strong", "dashed", "dotted", "gradient"]
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; width: 100%; max-width: 420px">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-w-full ms-u-max-w-md">
     <MsSeparator
       v-for="variant in variants"
       :key="variant"

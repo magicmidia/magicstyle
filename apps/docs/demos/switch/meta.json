@@ -4,10 +4,41 @@
     "en-US": "Use a switch for settings that take effect immediately, such as turning on notifications. For agreements and choices that only apply after submitting a form, prefer a checkbox.",
     "es-ES": "Usa el interruptor para ajustes que se aplican de inmediato, como activar notificaciones. Para aceptaciones y opciones que solo valen tras enviar un formulario, prefiere la casilla."
   },
+  "features": [
+    {
+      "pt-BR": "Checkbox nativo com role=\"switch\"",
+      "en-US": "Native checkbox with role=\"switch\"",
+      "es-ES": "Checkbox nativo con role=\"switch\""
+    },
+    {
+      "pt-BR": "v-model ou v-model:checked",
+      "en-US": "v-model or v-model:checked",
+      "es-ES": "v-model o v-model:checked"
+    },
+    {
+      "pt-BR": "Rótulo e descrição por props ou slots",
+      "en-US": "Label and description through props or slots",
+      "es-ES": "Etiqueta y descripción mediante props o slots"
+    },
+    {
+      "pt-BR": "Rótulo à esquerda ou à direita da trilha",
+      "en-US": "Label to the left or right of the track",
+      "es-ES": "Etiqueta a la izquierda o a la derecha de la pista"
+    },
+    {
+      "pt-BR": "Três tamanhos e cinco tons para o estado ligado",
+      "en-US": "Three sizes and five tones for the on state",
+      "es-ES": "Tres tamaños y cinco tonos para el estado activado"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Ligue o estado a um booleano com `v-model`.",
         "en-US": "Bind the state to a boolean with `v-model`.",
@@ -55,7 +86,11 @@
     },
     {
       "file": "Disabled",
-      "title": { "pt-BR": "Desabilitado", "en-US": "Disabled", "es-ES": "Deshabilitado" },
+      "title": {
+        "pt-BR": "Desabilitado",
+        "en-US": "Disabled",
+        "es-ES": "Deshabilitado"
+      },
       "description": {
         "pt-BR": "`disabled` mantém o valor visível, mas impede a alteração.",
         "en-US": "`disabled` keeps the value visible but prevents changes.",
@@ -63,9 +98,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Move o foco para o switch",
+        "en-US": "Moves focus to the switch",
+        "es-ES": "Mueve el foco al interruptor"
+      }
+    },
+    {
+      "keys": ["Space"],
+      "action": {
+        "pt-BR": "Liga ou desliga o switch",
+        "en-US": "Turns the switch on or off",
+        "es-ES": "Activa o desactiva el interruptor"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Usa um `input type=\"checkbox\"` nativo com `role=\"switch\"`, envolvido por um `label`.\n- `Tab`: move o foco para o switch.\n- `Espaço`: liga ou desliga.\n- Dentro de `MsField`, recebe `aria-describedby` e `aria-invalid` do campo.",
-    "en-US": "- Uses a native `input type=\"checkbox\"` with `role=\"switch\"`, wrapped in a `label`.\n- `Tab`: moves focus to the switch.\n- `Space`: turns it on or off.\n- Inside `MsField`, it receives `aria-describedby` and `aria-invalid` from the field.",
-    "es-ES": "- Usa un `input type=\"checkbox\"` nativo con `role=\"switch\"`, envuelto en un `label`.\n- `Tab`: mueve el foco al interruptor.\n- `Espacio`: lo activa o desactiva.\n- Dentro de `MsField`, recibe `aria-describedby` y `aria-invalid` del campo."
-  }
+    "pt-BR": "- Usa um `input type=\"checkbox\"` nativo com `role=\"switch\"`, envolvido por um `label`; rótulo e descrição fazem parte do nome acessível.\n- A trilha desenhada é decorativa (`aria-hidden`); atributos como `aria-label` vão para o input, e `class`/`style` para o `label`.\n- Dentro de `MsField`, recebe o id do rótulo, `aria-describedby` e `aria-invalid` do campo.",
+    "en-US": "- Uses a native `input type=\"checkbox\"` with `role=\"switch\"`, wrapped in a `label`; the label and description are part of the accessible name.\n- The drawn track is decorative (`aria-hidden`); attributes such as `aria-label` go to the input, and `class`/`style` to the `label`.\n- Inside `MsField`, it receives the label id, `aria-describedby` and `aria-invalid` from the field.",
+    "es-ES": "- Usa un `input type=\"checkbox\"` nativo con `role=\"switch\"`, envuelto en un `label`; la etiqueta y la descripción forman parte del nombre accesible.\n- La pista dibujada es decorativa (`aria-hidden`); atributos como `aria-label` van al input, y `class`/`style` al `label`.\n- Dentro de `MsField`, recibe el id de la etiqueta, `aria-describedby` y `aria-invalid` del campo."
+  },
+  "related": ["checkbox", "toggle-group", "radio", "field"]
 }

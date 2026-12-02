@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-4 ms-u-justify-center">
     <MsCard
       cover-src="/demo/photo-1040-640x360.svg"
       :cover-alt="t.cabinAlt"
@@ -18,7 +18,7 @@ const t = useDemoStrings(strings);
       <template #actions>
         <MsTag tone="success" size="sm">{{ t.superhost }}</MsTag>
       </template>
-      <p style="margin: 0">{{ t.cabinBody }}</p>
+      <p class="ms-u-m-0">{{ t.cabinBody }}</p>
       <template #footer>
         <span class="ms-u-font-semibold" style="margin-inline-end: auto">{{ t.price }}</span>
         <MsButton size="sm">{{ t.book }}</MsButton>
@@ -31,9 +31,9 @@ const t = useDemoStrings(strings);
       :title="t.recipeTitle"
       :description="t.recipeMeta"
       interactive
-      style="width: 100%; max-width: 420px"
+      class="ms-u-w-full ms-u-max-w-md"
     >
-      <p style="margin: 0">{{ t.recipeBody }}</p>
+      <p class="ms-u-m-0">{{ t.recipeBody }}</p>
     </MsCard>
   </div>
 </template>

@@ -11,21 +11,15 @@ const autoRenew = ref(true);
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      width: 100%;
-      max-width: 640px;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-2xl"
+    style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))"
   >
     <MsThemeScope
       v-for="mode in modes"
       :key="mode"
       theme="linear"
       :color-mode="mode"
-      class="ms-u-p-4 ms-u-rounded-lg ms-u-border"
-      style="display: grid; gap: 12px"
+      class="ms-u-p-4 ms-u-rounded-lg ms-u-border ms-u-grid ms-u-gap-3"
     >
       <strong>{{ t.plan }}</strong>
       <span class="ms-u-text-muted">{{ t.planDesc }}</span>

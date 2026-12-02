@@ -16,13 +16,13 @@ const steps = computed<MsWizardStep[]>(() => [
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 560px">
+  <div class="ms-u-w-full ms-u-max-w-xl">
     <MsFormWizard v-model="step" :steps="steps">
       <template #welcome>
         <p>{{ t.welcomeText }}</p>
       </template>
       <template #preferences>
-        <div style="display: grid; gap: 12px">
+        <div class="ms-u-grid ms-u-gap-3">
           <MsSwitch v-model="newsletter" :label="t.newsletter" />
           <MsSwitch v-model="productUpdates" :label="t.productUpdates" />
         </div>

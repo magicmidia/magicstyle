@@ -18,15 +18,10 @@ const currentLabel = computed(() => items.value.find((i) => i.id === current.val
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 32px;
-      width: 100%;
-      max-width: 720px;
-    "
+    class="ms-u-grid ms-u-gap-8 ms-u-w-full"
+    style="grid-template-columns: 180px 1fr; max-width: 720px"
   >
-    <aside style="display: grid; gap: 12px; align-content: start">
+    <aside class="ms-u-grid ms-u-gap-3" style="align-content: start">
       <MsScrollSpy
         :items="items"
         :container="scrollBox"
@@ -37,20 +32,20 @@ const currentLabel = computed(() => items.value.find((i) => i.id === current.val
     </aside>
     <div
       ref="scrollBox"
-      class="ms-u-border ms-u-rounded-lg"
-      style="display: grid; gap: 24px; height: 280px; overflow-y: auto; padding: 16px 16px 200px"
+      class="ms-u-border ms-u-rounded-lg ms-u-grid ms-u-gap-6"
+      style="height: 280px; overflow-y: auto; padding: 16px 16px 200px"
     >
       <section id="spy-profile">
-        <h4 style="margin: 0 0 8px">{{ t.profile }}</h4>
-        <p style="margin: 0; line-height: 1.7">{{ t.profileBody }}</p>
+        <h4 class="ms-u-m-0 ms-u-mb-2">{{ t.profile }}</h4>
+        <p class="ms-u-m-0" style="line-height: 1.7">{{ t.profileBody }}</p>
       </section>
       <section id="spy-security">
-        <h4 style="margin: 0 0 8px">{{ t.security }}</h4>
-        <p style="margin: 0; line-height: 1.7">{{ t.securityBody }}</p>
+        <h4 class="ms-u-m-0 ms-u-mb-2">{{ t.security }}</h4>
+        <p class="ms-u-m-0" style="line-height: 1.7">{{ t.securityBody }}</p>
       </section>
       <section id="spy-notifications">
-        <h4 style="margin: 0 0 8px">{{ t.notifications }}</h4>
-        <p style="margin: 0; line-height: 1.7">{{ t.notificationsBody }}</p>
+        <h4 class="ms-u-m-0 ms-u-mb-2">{{ t.notifications }}</h4>
+        <p class="ms-u-m-0" style="line-height: 1.7">{{ t.notificationsBody }}</p>
       </section>
     </div>
   </div>

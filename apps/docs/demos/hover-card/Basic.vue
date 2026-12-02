@@ -9,9 +9,9 @@ const t = useDemoStrings(strings);
   <MsHoverCard :width="300">
     <MsLink href="#">@helena.dev</MsLink>
     <template #content>
-      <div style="display: flex; gap: 12px">
+      <div class="ms-u-flex ms-u-gap-3">
         <MsAvatar name="Helena Duarte" />
-        <div style="display: grid; gap: 4px; font-size: 14px">
+        <div class="ms-u-grid ms-u-gap-1" style="font-size: 14px">
           <strong>Helena Duarte</strong>
           <span>{{ t.bio }}</span>
           <span style="color: var(--ms-color-text-muted); font-size: 12px">{{ t.joined }}</span>

@@ -15,7 +15,7 @@ function onSubmit(): void {
 </script>
 
 <template>
-  <form style="display: grid; gap: 16px; justify-items: start" @submit.prevent="onSubmit">
+  <form class="ms-u-grid ms-u-gap-4 ms-u-justify-items-start" @submit.prevent="onSubmit">
     <MsField :label="t.reason" :error="error" required>
       <MsRadioGroup v-model="reason" orientation="vertical">
         <MsRadio value="price" :label="t.price" />

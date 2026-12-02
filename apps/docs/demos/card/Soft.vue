@@ -7,13 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 16px;
-      width: 100%;
-      max-width: 820px;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); max-width: 820px"
   >
     <MsCard variant="soft" tone="primary" :title="t.softTipTitle" :description="t.softTipDesc" />
     <MsCard

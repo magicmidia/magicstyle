@@ -6,18 +6,18 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-4">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
       <MsTag variant="soft" tone="primary">{{ t.soft }}</MsTag>
       <MsTag variant="solid" tone="primary">{{ t.solid }}</MsTag>
       <MsTag variant="outline" tone="primary">{{ t.outline }}</MsTag>
     </div>
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
       <MsTag shape="square" tone="accent">{{ t.square }}</MsTag>
       <MsTag shape="rounded" tone="accent">{{ t.rounded }}</MsTag>
       <MsTag shape="pill" tone="accent">{{ t.pill }}</MsTag>
     </div>
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
       <MsTag size="sm" tone="success" dot>{{ t.online }}</MsTag>
       <MsTag size="md" tone="success" dot>{{ t.online }}</MsTag>
       <MsTag size="lg" tone="success" dot>{{ t.online }}</MsTag>

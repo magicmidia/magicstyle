@@ -10,7 +10,7 @@ const complete = ref(false);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.phone">
       <MsMaskedInput
         v-model="phone"
@@ -21,17 +21,17 @@ const complete = ref(false);
         @complete="complete = true"
       />
     </MsField>
-    <dl style="display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0">
+    <dl class="ms-u-grid ms-u-m-0" style="grid-template-columns: auto 1fr; gap: 4px 12px">
       <dt>{{ t.masked }}</dt>
-      <dd style="margin: 0">
+      <dd class="ms-u-m-0">
         <code>{{ phone || "—" }}</code>
       </dd>
       <dt>{{ t.unmasked }}</dt>
-      <dd style="margin: 0">
+      <dd class="ms-u-m-0">
         <code>{{ digits || "—" }}</code>
       </dd>
       <dt>{{ t.completeLabel }}</dt>
-      <dd style="margin: 0">{{ complete ? t.yes : t.no }}</dd>
+      <dd class="ms-u-m-0">{{ complete ? t.yes : t.no }}</dd>
     </dl>
   </div>
 </template>

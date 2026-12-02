@@ -8,7 +8,7 @@ const open = ref<MsAccordionValue | MsAccordionValue[]>("notifications");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 520px">
+  <div class="ms-u-w-full ms-u-max-w-lg">
     <MsAccordion v-model="open" variant="bordered">
       <MsAccordionItem value="notifications" :title="t.notificationsTitle">
         <template #trailing>

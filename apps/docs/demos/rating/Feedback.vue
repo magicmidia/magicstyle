@@ -16,7 +16,7 @@ function onSubmit(): void {
 </script>
 
 <template>
-  <form style="display: grid; gap: 16px; width: 100%; max-width: 400px" @submit.prevent="onSubmit">
+  <form class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm" @submit.prevent="onSubmit">
     <MsField :label="t.howWasIt" :error="error">
       <MsRating v-model="stars" size="lg" :aria-label="t.howWasIt" />
     </MsField>

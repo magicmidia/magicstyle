@@ -4,10 +4,41 @@
     "en-US": "Use a button to trigger an action: submit a form, open a dialog or confirm an operation. For navigation between pages, prefer a link.",
     "es-ES": "Usa el botón para ejecutar una acción: enviar un formulario, abrir un diálogo o confirmar una operación. Para navegar entre páginas, prefiere un enlace."
   },
+  "features": [
+    {
+      "pt-BR": "Dez variantes visuais e oito tons semânticos",
+      "en-US": "Ten visual variants and eight semantic tones",
+      "es-ES": "Diez variantes visuales y ocho tonos semánticos"
+    },
+    {
+      "pt-BR": "Seis tamanhos, de xs a xxl",
+      "en-US": "Six sizes, from xs to xxl",
+      "es-ES": "Seis tamaños, de xs a xxl"
+    },
+    {
+      "pt-BR": "Estado de carregamento com spinner e aria-busy",
+      "en-US": "Loading state with a spinner and aria-busy",
+      "es-ES": "Estado de carga con spinner y aria-busy"
+    },
+    {
+      "pt-BR": "Renderiza como link ou componente de rota com href ou as",
+      "en-US": "Renders as a link or router component with href or as",
+      "es-ES": "Se renderiza como enlace o componente de ruta con href o as"
+    },
+    {
+      "pt-BR": "Slots de ícone, seta de menu e efeito de onda opcional ao clicar",
+      "en-US": "Icon slots, a menu caret and an optional wave effect on click",
+      "es-ES": "Slots de icono, flecha de menú y efecto de onda opcional al hacer clic"
+    }
+  ],
   "demos": [
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "Use `solid` para a ação principal, `outline` e `ghost` para ações secundárias e `link` para navegação em linha.",
         "en-US": "Use `solid` for the main action, `outline` and `ghost` for secondary actions and `link` for inline navigation.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Tones",
-      "title": { "pt-BR": "Tons", "en-US": "Tones", "es-ES": "Tonos" },
+      "title": {
+        "pt-BR": "Tons",
+        "en-US": "Tones",
+        "es-ES": "Tonos"
+      },
       "description": {
         "pt-BR": "O `tone` define o papel semântico da cor e combina com qualquer variante, como `solid` e `soft`.",
         "en-US": "`tone` sets the semantic color role and combines with any variant, such as `solid` and `soft`.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "A prop `size` vai de `xs` a `xxl`; o padrão é `md`.",
         "en-US": "The `size` prop goes from `xs` to `xxl`; the default is `md`.",
@@ -34,16 +73,24 @@
     },
     {
       "file": "WithIcon",
-      "title": { "pt-BR": "Com ícone", "en-US": "With icon", "es-ES": "Con icono" },
+      "title": {
+        "pt-BR": "Com ícone",
+        "en-US": "With icon",
+        "es-ES": "Con icono"
+      },
       "description": {
-        "pt-BR": "Os slots `icon-start` e `icon-end` posicionam ícones ao redor do rótulo, e `caret` adiciona a seta de menu.",
-        "en-US": "The `icon-start` and `icon-end` slots place icons around the label, and `caret` adds a menu arrow.",
-        "es-ES": "Los slots `icon-start` e `icon-end` colocan iconos alrededor de la etiqueta, y `caret` añade la flecha de menú."
+        "pt-BR": "Os slots `icon-start` e `icon-end` posicionam ícones ao redor do rótulo, e a prop `caret` adiciona a seta de menu.",
+        "en-US": "The `icon-start` and `icon-end` slots place icons around the label, and the `caret` prop adds a menu arrow.",
+        "es-ES": "Los slots `icon-start` e `icon-end` colocan iconos alrededor de la etiqueta, y la prop `caret` añade la flecha de menú."
       }
     },
     {
       "file": "Loading",
-      "title": { "pt-BR": "Carregando", "en-US": "Loading", "es-ES": "Cargando" },
+      "title": {
+        "pt-BR": "Carregando",
+        "en-US": "Loading",
+        "es-ES": "Cargando"
+      },
       "description": {
         "pt-BR": "Com `loading`, o botão mostra um spinner, recebe `aria-busy` e bloqueia novos cliques até a operação terminar.",
         "en-US": "With `loading`, the button shows a spinner, gets `aria-busy` and blocks further clicks until the operation ends.",
@@ -52,7 +99,11 @@
     },
     {
       "file": "Disabled",
-      "title": { "pt-BR": "Desabilitado", "en-US": "Disabled", "es-ES": "Deshabilitado" },
+      "title": {
+        "pt-BR": "Desabilitado",
+        "en-US": "Disabled",
+        "es-ES": "Deshabilitado"
+      },
       "description": {
         "pt-BR": "`disabled` aplica o atributo nativo, que remove o botão da ordem de tabulação.",
         "en-US": "`disabled` sets the native attribute, which removes the button from the tab order.",
@@ -61,7 +112,11 @@
     },
     {
       "file": "AsLink",
-      "title": { "pt-BR": "Como link", "en-US": "As a link", "es-ES": "Como enlace" },
+      "title": {
+        "pt-BR": "Como link",
+        "en-US": "As a link",
+        "es-ES": "Como enlace"
+      },
       "description": {
         "pt-BR": "Com `href`, o botão vira um `<a>` com visual de botão; `disabled` remove o `href` e aplica `aria-disabled`. Use `as` para trocar o elemento: `as=\"a\"` ou `:as=\"Link\"` com o `Link` do Inertia ou o `RouterLink` do Vue Router (passe `href` ou `to`).",
         "en-US": "With `href`, the button renders an `<a>` styled as a button; `disabled` drops the `href` and sets `aria-disabled`. Use `as` to swap the element: `as=\"a\"` or `:as=\"Link\"` with Inertia's `Link` or Vue Router's `RouterLink` (pass `href` or `to`).",
@@ -82,9 +137,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Dispara a ação do botão",
+        "en-US": "Triggers the button action",
+        "es-ES": "Ejecuta la acción del botón"
+      }
+    },
+    {
+      "keys": ["Enter"],
+      "action": {
+        "pt-BR": "Segue o link quando o botão é renderizado como link",
+        "en-US": "Follows the link when the button renders as a link",
+        "es-ES": "Sigue el enlace cuando el botón se renderiza como enlace"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza um `<button>` nativo com `type=\"button\"` por padrão: `Enter` e `Espaço` ativam a ação.\n- Com `href` (ou `as`), renderiza um link ou o componente indicado: `Enter` segue o link. Desabilitado, perde o `href`, recebe `aria-disabled=\"true\"` e `tabindex=\"-1\"` e ignora cliques.\n- `loading` define `aria-busy=\"true\"` e desabilita o botão; `disabled` usa o atributo nativo.\n- `aria-expanded` só aparece quando `open` é passado, para menus e popovers.\n- Botões só com ícone precisam de nome acessível: prefira o `MsIconButton`, que recebe o nome em `label`.",
-    "en-US": "- Renders a native `<button>` with `type=\"button\"` by default: `Enter` and `Space` trigger the action.\n- With `href` (or `as`), it renders a link or the given component: `Enter` follows the link. When disabled it loses the `href`, gets `aria-disabled=\"true\"` and `tabindex=\"-1\"`, and ignores clicks.\n- `loading` sets `aria-busy=\"true\"` and disables the button; `disabled` uses the native attribute.\n- `aria-expanded` is only rendered when `open` is passed, for menus and popovers.\n- Icon-only buttons need an accessible name: prefer `MsIconButton`, which takes the name in `label`.",
-    "es-ES": "- Renderiza un `<button>` nativo con `type=\"button\"` por defecto: `Enter` y `Espacio` ejecutan la acción.\n- Con `href` (o `as`), renderiza un enlace o el componente indicado: `Enter` sigue el enlace. Deshabilitado, pierde el `href`, recibe `aria-disabled=\"true\"` y `tabindex=\"-1\"` e ignora los clics.\n- `loading` define `aria-busy=\"true\"` y deshabilita el botón; `disabled` usa el atributo nativo.\n- `aria-expanded` solo aparece cuando se pasa `open`, para menús y popovers.\n- Los botones solo con icono necesitan un nombre accesible: prefiere `MsIconButton`, que recibe el nombre en `label`."
-  }
+    "pt-BR": "- Renderiza um `<button>` nativo com `type=\"button\"` por padrão.\n- Com `href` (ou `as`), renderiza um link ou o componente indicado. Desabilitado, perde o `href`, recebe `aria-disabled=\"true\"` e `tabindex=\"-1\"` e ignora cliques.\n- `loading` define `aria-busy=\"true\"` e desabilita o botão; `disabled` usa o atributo nativo, que tira o botão da ordem de tabulação.\n- `aria-expanded` só aparece quando `open` é passado, para menus e popovers; o spinner e a seta de `caret` são decorativos (`aria-hidden`).\n- Botões só com ícone precisam de nome acessível: prefira o `MsIconButton`, que recebe o nome em `label`.",
+    "en-US": "- Renders a native `<button>` with `type=\"button\"` by default.\n- With `href` (or `as`), it renders a link or the given component. When disabled it loses the `href`, gets `aria-disabled=\"true\"` and `tabindex=\"-1\"`, and ignores clicks.\n- `loading` sets `aria-busy=\"true\"` and disables the button; `disabled` uses the native attribute, which removes the button from the tab order.\n- `aria-expanded` is only rendered when `open` is passed, for menus and popovers; the spinner and the `caret` arrow are decorative (`aria-hidden`).\n- Icon-only buttons need an accessible name: prefer `MsIconButton`, which takes the name in `label`.",
+    "es-ES": "- Renderiza un `<button>` nativo con `type=\"button\"` por defecto.\n- Con `href` (o `as`), renderiza un enlace o el componente indicado. Deshabilitado, pierde el `href`, recibe `aria-disabled=\"true\"` y `tabindex=\"-1\"` e ignora los clics.\n- `loading` define `aria-busy=\"true\"` y deshabilita el botón; `disabled` usa el atributo nativo, que quita el botón del orden de tabulación.\n- `aria-expanded` solo aparece cuando se pasa `open`, para menús y popovers; el spinner y la flecha de `caret` son decorativos (`aria-hidden`).\n- Los botones solo con icono necesitan un nombre accesible: prefiere `MsIconButton`, que recibe el nombre en `label`."
+  },
+  "related": ["icon-button", "button-group", "dropdown-button", "link"]
 }

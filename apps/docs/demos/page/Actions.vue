@@ -20,7 +20,7 @@ const summary = ref("");
 <template>
   <MsPage compact>
     <MsPageHeader :title="t.newRelease" :description="t.newReleaseDesc" />
-    <form style="display: grid; gap: 16px" @submit.prevent>
+    <form class="ms-u-grid ms-u-gap-4" @submit.prevent>
       <MsField :label="t.releaseTitle">
         <MsInput v-model="title" :placeholder="t.releaseTitlePlaceholder" />
       </MsField>

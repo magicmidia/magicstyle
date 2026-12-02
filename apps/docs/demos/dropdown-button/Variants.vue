@@ -13,7 +13,7 @@ const items = computed<MsMenuItem[]>(() => [
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-gap-2">
     <MsDropdownButton :label="t.period" :items="items" size="sm" />
     <MsDropdownButton :label="t.period" :items="items" variant="soft" />
     <MsDropdownButton :label="t.period" :items="items" variant="outline" tone="neutral" pill />

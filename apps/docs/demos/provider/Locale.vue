@@ -7,7 +7,7 @@ const page = ref(4);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; justify-items: center">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-justify-items-center">
     <MsProvider v-for="locale in locales" :key="locale" :locale="locale" color-mode="inherit">
       <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center ms-u-justify-center ms-u-gap-3">
         <code>{{ locale }}</code>

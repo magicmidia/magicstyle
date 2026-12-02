@@ -16,7 +16,7 @@ const spacious = ref("orders");
 </script>
 
 <template>
-  <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center">
+  <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-4 ms-u-justify-center">
     <div class="ms-u-p-3 ms-u-rounded-lg ms-u-border ms-u-bg-raised" style="width: 200px">
       <MsSidebarMenu v-model="pill" :items="items" shape="pill" tone="accent" density="compact" />
     </div>

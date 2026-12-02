@@ -15,13 +15,13 @@ function react(item: MsEmojiItem) {
 </script>
 
 <template>
-  <MsCard variant="outline" padding="md" style="width: 100%; max-width: 420px">
-    <p style="margin: 0 0 12px">
+  <MsCard variant="outline" padding="md" class="ms-u-w-full ms-u-max-w-md">
+    <p class="ms-u-m-0 ms-u-mb-3">
       <strong>{{ t.author }}</strong
       ><br />
       {{ t.post }}
     </p>
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-items-center" style="gap: 6px">
       <MsButton
         v-for="(count, emoji) in reactions"
         :key="emoji"

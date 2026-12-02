@@ -21,9 +21,9 @@ function run(command: MsCommandItem) {
 </script>
 
 <template>
-  <div style="display: grid; justify-items: center; gap: 12px">
+  <div class="ms-u-grid ms-u-justify-items-center ms-u-gap-3">
     <MsButton @click="open = true">{{ t.pageActions }}</MsButton>
-    <p style="margin: 0">{{ t.lastCommand }} {{ last || "—" }}</p>
+    <p class="ms-u-m-0">{{ t.lastCommand }} {{ last || "—" }}</p>
   </div>
   <MsCommandPalette v-model="open" :items="items" :hotkey="false" @select="run" />
 </template>

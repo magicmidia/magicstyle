@@ -8,7 +8,7 @@ const perPage = ref("25");
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 240px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full" style="max-width: 240px">
     <MsNativeSelect v-model="perPage" size="sm" :aria-label="t.perPage">
       <option value="10">{{ t.per10 }}</option>
       <option value="25">{{ t.per25 }}</option>

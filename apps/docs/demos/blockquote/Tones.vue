@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; max-width: 560px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-max-w-xl">
     <MsBlockquote tone="primary" size="sm">
       <p>{{ t.notePrimary }}</p>
     </MsBlockquote>

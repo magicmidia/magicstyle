@@ -9,9 +9,9 @@ const icon = ref("");
 </script>
 
 <template>
-  <div style="display: grid; gap: 8px; justify-items: start">
+  <div class="ms-u-grid ms-u-gap-2 ms-u-justify-items-start">
     <MsIconPicker v-model="icon" :placeholder="t.choose" />
-    <p style="margin: 0">
+    <p class="ms-u-m-0">
       {{ t.value }} <code>{{ icon || "—" }}</code>
     </p>
   </div>

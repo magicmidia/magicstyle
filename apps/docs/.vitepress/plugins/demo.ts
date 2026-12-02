@@ -1,9 +1,11 @@
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { MarkdownRenderer } from "vitepress";
 import { demoSource } from "./demo-source.ts";
 
 const DEMOS = join(import.meta.dirname, "../../demos");
+/** JavaScript versions written by scripts/gen-demo-js.ts (absent: no TS/JS switch). */
+const DEMOS_JS = join(import.meta.dirname, "../generated/demo-js");
 const TAG = /^<Demo\s+src="([\w/-]+)"(\s+wide)?\s*\/>\s*$/;
 
 /** English lives at the site root; Portuguese under pt/, Spanish under es/. */
@@ -35,9 +37,18 @@ export function demoPlugin(md: MarkdownRenderer): void {
         const code = demoSource(file, locale);
         const highlighted = md.options.highlight?.(code, "vue", "") ?? md.utils.escapeHtml(code);
         const b64 = Buffer.from(code, "utf8").toString("base64");
+        const jsFile = join(DEMOS_JS, `${src}.${locale}.vue`);
+        const js = existsSync(jsFile) ? readFileSync(jsFile, "utf8") : undefined;
+        const jsAttr = js ? ` code-js="${Buffer.from(js, "utf8").toString("base64")}"` : "";
+        const jsSlot = js
+          ? `<template #code-js><div class="language-vue vp-adaptive-theme" v-pre>${
+              md.options.highlight?.(js, "vue", "") ?? md.utils.escapeHtml(js)
+            }</div></template>`
+          : "";
         token.content =
-          `<Demo src="${src}" code="${b64}"${wide}>` +
+          `<Demo src="${src}" code="${b64}"${jsAttr}${wide}>` +
           `<template #code><div class="language-vue vp-adaptive-theme" v-pre>${highlighted}</div></template>` +
+          jsSlot +
           `</Demo>\n`;
       }
     };

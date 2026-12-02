@@ -18,7 +18,7 @@ function onSubmit(): void {
 <template>
   <form
     novalidate
-    style="display: grid; gap: 16px; width: 100%; max-width: 440px"
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-md"
     @submit.prevent="onSubmit"
   >
     <MsField :label="t.subject" :error="errors.subject" required>

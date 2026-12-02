@@ -25,7 +25,7 @@ function show(i: number) {
 </script>
 
 <template>
-  <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; max-width: 420px">
+  <div class="ms-u-grid ms-u-gap-2 ms-u-max-w-md" style="grid-template-columns: repeat(2, 1fr)">
     <button
       v-for="(item, i) in photos"
       :key="item.id"
@@ -38,7 +38,8 @@ function show(i: number) {
         :alt="item.title"
         width="200"
         height="133"
-        style="display: block; width: 100%; height: auto"
+        class="ms-u-block ms-u-w-full"
+        style="height: auto"
       />
     </button>
   </div>

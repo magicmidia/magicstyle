@@ -11,7 +11,7 @@ const accent = ref(50);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-4 ms-u-w-full ms-u-max-w-sm">
     <MsRange v-model="cpu" tone="success" show-value :aria-label="t.cpu" />
     <MsRange v-model="memory" tone="warning" show-value :aria-label="t.memory" />
     <MsRange v-model="disk" tone="danger" show-value :aria-label="t.disk" />

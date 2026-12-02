@@ -9,7 +9,7 @@ const split = ref(30);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 720px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full" style="max-width: 720px">
     <div class="ms-u-flex ms-u-items-center ms-u-gap-2">
       <MsButton size="sm" variant="outline" tone="neutral" @click="split = 20">{{
         t.narrow
@@ -24,7 +24,7 @@ const split = ref(30);
     <div class="ms-u-border ms-u-rounded-lg" style="height: 240px; overflow: hidden">
       <MsSplitPane v-model:split="split" :min="20" :max="60">
         <template #first>
-          <ul class="ms-u-p-3 ms-u-m-0" style="list-style: none; display: grid; gap: 6px">
+          <ul class="ms-u-p-3 ms-u-m-0 ms-u-grid" style="list-style: none; gap: 6px">
             <li class="ms-u-font-semibold">{{ t.inbox }}</li>
             <li>{{ t.mail1 }}</li>
             <li>{{ t.mail2 }}</li>
@@ -33,8 +33,8 @@ const split = ref(30);
         </template>
         <template #second>
           <div class="ms-u-p-4">
-            <h4 style="margin: 0 0 8px">{{ t.mail1 }}</h4>
-            <p class="ms-u-text-muted" style="margin: 0">{{ t.mailBody }}</p>
+            <h4 class="ms-u-m-0 ms-u-mb-2">{{ t.mail1 }}</h4>
+            <p class="ms-u-text-muted ms-u-m-0">{{ t.mailBody }}</p>
           </div>
         </template>
       </MsSplitPane>

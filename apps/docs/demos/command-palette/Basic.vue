@@ -16,7 +16,7 @@ const items = computed<MsCommandItem[]>(() => [
 </script>
 
 <template>
-  <div style="display: flex; align-items: center; gap: 12px">
+  <div class="ms-u-flex ms-u-items-center ms-u-gap-3">
     <MsButton variant="outline" tone="neutral" @click="open = true">{{ t.openPalette }}</MsButton>
     <span><MsKbd>Ctrl</MsKbd> + <MsKbd>K</MsKbd></span>
   </div>

@@ -13,13 +13,13 @@ const danger = ref(true);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px">
-    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center">
+  <div class="ms-u-grid ms-u-gap-3">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-5 ms-u-items-center">
       <MsSwitch v-model="small" size="sm" :label="t.small" />
       <MsSwitch v-model="medium" :label="t.medium" />
       <MsSwitch v-model="large" size="lg" :label="t.large" />
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center">
+    <div class="ms-u-flex ms-u-flex-wrap ms-u-gap-5 ms-u-items-center">
       <MsSwitch v-model="success" tone="success" :label="t.success" />
       <MsSwitch v-model="warning" tone="warning" :label="t.warning" />
       <MsSwitch v-model="danger" tone="danger" :label="t.danger" />

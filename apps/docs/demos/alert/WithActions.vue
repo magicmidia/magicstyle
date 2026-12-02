@@ -9,7 +9,7 @@ const visible = ref(true);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; justify-items: center; width: 100%; max-width: 560px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-justify-items-center ms-u-w-full ms-u-max-w-xl">
     <MsAlert
       v-if="visible"
       tone="warning"

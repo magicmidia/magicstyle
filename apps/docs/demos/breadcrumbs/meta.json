@@ -4,10 +4,42 @@
     "en-US": "Use breadcrumbs to show where the current page sits in the site hierarchy and let people jump back to a parent level in one click.",
     "es-ES": "Usa breadcrumbs para mostrar dónde está la página actual en la jerarquía del sitio y volver a un nivel superior con un clic."
   },
+  "features": [
+    {
+      "pt-BR": "Itens por array ou compostos com MsBreadcrumbItem",
+      "en-US": "Items from an array or composed with MsBreadcrumbItem",
+      "es-ES": "Elementos desde un array o compuestos con MsBreadcrumbItem"
+    },
+    {
+      "pt-BR": "Separadores prontos (chevron, barra, seta, ponto) ou personalizados",
+      "en-US": "Preset separators (chevron, slash, arrow, dot) or custom ones",
+      "es-ES": "Separadores predefinidos (chevron, barra, flecha, punto) o personalizados"
+    },
+    {
+      "pt-BR": "Variantes plain, pills e solid em três tamanhos",
+      "en-US": "Plain, pills and solid variants in three sizes",
+      "es-ES": "Variantes plain, pills y solid en tres tamaños"
+    },
+    {
+      "pt-BR": "Recolhe caminhos longos atrás de reticências expansíveis",
+      "en-US": "Collapses long paths behind an expandable ellipsis",
+      "es-ES": "Contrae rutas largas tras unos puntos suspensivos expandibles"
+    },
+    {
+      "pt-BR": "Itens com ícone, estado desabilitado e página atual",
+      "en-US": "Items with icon, disabled state and current page",
+      "es-ES": "Elementos con icono, estado deshabilitado y página actual"
+    }
+  ],
+  "anatomy": "<MsBreadcrumbs>\n  <MsBreadcrumbItem href=\"/\">\n    Home\n    <template #separator>\n      <MsBreadcrumbSeparator />\n    </template>\n  </MsBreadcrumbItem>\n  <MsBreadcrumbItem current>Docs</MsBreadcrumbItem>\n</MsBreadcrumbs>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Componha `MsBreadcrumbItem` e `MsBreadcrumbSeparator` no slot; o item com `current` recebe `aria-current=\"page\"`.",
         "en-US": "Compose `MsBreadcrumbItem` and `MsBreadcrumbSeparator` in the slot; the `current` item gets `aria-current=\"page\"`.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "Separators",
-      "title": { "pt-BR": "Separadores", "en-US": "Separators", "es-ES": "Separadores" },
+      "title": {
+        "pt-BR": "Separadores",
+        "en-US": "Separators",
+        "es-ES": "Separadores"
+      },
       "description": {
         "pt-BR": "Passe os níveis em `items` e escolha o separador com `separator-type`; o último item vira a página atual.",
         "en-US": "Pass the levels in `items` and pick the separator with `separator-type`; the last item becomes the current page.",
@@ -25,7 +61,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`plain` para links em linha, `pills` para cápsulas e `solid` para um contêiner fechado.",
         "en-US": "`plain` for inline links, `pills` for capsules and `solid` for an enclosed container.",
@@ -34,7 +74,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "Ajuste a escala com `size`: `sm`, `md` ou `lg`.",
         "en-US": "Adjust the scale with `size`: `sm`, `md` or `lg`.",
@@ -68,9 +112,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Passa pelos links e pelo botão de reticências",
+        "en-US": "Moves through the links and the ellipsis button",
+        "es-ES": "Recorre los enlaces y el botón de puntos suspensivos"
+      }
+    },
+    {
+      "keys": ["Enter"],
+      "action": {
+        "pt-BR": "Segue o link focado ou expande o caminho recolhido",
+        "en-US": "Follows the focused link or expands the collapsed path",
+        "es-ES": "Sigue el enlace enfocado o expande la ruta contraída"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza `<nav>` com `aria-label` (padrão vindo das mensagens da biblioteca, ajustável por `aria-label`) e uma lista ordenada `<ol>`.\n- O item atual recebe `aria-current=\"page\"` e não é link.\n- Os separadores têm `aria-hidden=\"true\"`.\n- `Tab`: percorre os links e o botão de reticências; `Enter` segue o link ou expande o caminho recolhido.",
-    "en-US": "- Renders a `<nav>` with `aria-label` (defaults to the library messages, configurable via `aria-label`) and an ordered `<ol>` list.\n- The current item gets `aria-current=\"page\"` and is not a link.\n- Separators are `aria-hidden=\"true\"`.\n- `Tab`: moves through the links and the ellipsis button; `Enter` follows a link or expands the collapsed path.",
-    "es-ES": "- Renderiza un `<nav>` con `aria-label` (por defecto de los mensajes de la biblioteca, configurable con `aria-label`) y una lista ordenada `<ol>`.\n- El ítem actual recibe `aria-current=\"page\"` y no es enlace.\n- Los separadores tienen `aria-hidden=\"true\"`.\n- `Tab`: recorre los enlaces y el botón de puntos suspensivos; `Enter` sigue el enlace o expande la ruta contraída."
-  }
+    "pt-BR": "- Renderiza um `<nav>` com `aria-label` (padrão das mensagens da biblioteca, configurável por `aria-label`) e uma lista ordenada `<ol>`.\n- O item atual recebe `aria-current=\"page\"` e não é link; com `items`, o último item é sempre o atual.\n- Separadores e ícones têm `aria-hidden=\"true\"`; o botão de reticências tem rótulo traduzido.\n- Ao expandir o caminho, o botão de reticências some e o foco não é movido para os itens revelados.",
+    "en-US": "- Renders a `<nav>` with `aria-label` (defaults to the library messages, configurable via `aria-label`) and an ordered `<ol>` list.\n- The current item gets `aria-current=\"page\"` and is not a link; with `items`, the last item is always the current one.\n- Separators and icons are `aria-hidden=\"true\"`; the ellipsis button has a translated label.\n- When the path expands, the ellipsis button disappears and focus is not moved to the revealed items.",
+    "es-ES": "- Renderiza un `<nav>` con `aria-label` (por defecto de los mensajes de la biblioteca, configurable con `aria-label`) y una lista ordenada `<ol>`.\n- El elemento actual recibe `aria-current=\"page\"` y no es un enlace; con `items`, el último elemento siempre es el actual.\n- Los separadores y los iconos tienen `aria-hidden=\"true\"`; el botón de puntos suspensivos tiene una etiqueta traducida.\n- Al expandir la ruta, el botón de puntos suspensivos desaparece y el foco no se mueve a los elementos revelados."
+  },
+  "related": ["link", "navbar", "pagination", "sidebar-menu"]
 }

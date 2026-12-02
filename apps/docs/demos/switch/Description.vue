@@ -8,7 +8,7 @@ const twoFactor = ref(true);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 380px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsSwitch v-model="twoFactor" :label="t.twoFactor" :description="t.twoFactorHint" />
   </div>
 </template>

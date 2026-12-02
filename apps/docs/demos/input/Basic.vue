@@ -8,7 +8,7 @@ const email = ref("");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 360px">
+  <div class="ms-u-w-full ms-u-max-w-sm">
     <MsInput
       v-model="email"
       type="email"

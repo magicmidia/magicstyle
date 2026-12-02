@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 16px">
+  <div class="ms-u-grid ms-u-gap-4">
     <MsField size="sm" :label="t.small">
       <MsPinInput size="sm" />
     </MsField>

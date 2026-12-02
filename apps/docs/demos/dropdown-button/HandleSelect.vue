@@ -20,7 +20,7 @@ function onSelect(item: MsMenuItem) {
 </script>
 
 <template>
-  <div style="display: grid; justify-items: end; gap: 12px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-justify-items-end ms-u-gap-3 ms-u-w-full ms-u-max-w-sm">
     <MsDropdownButton
       :label="t.changeStatus"
       :items="items"
@@ -29,6 +29,6 @@ function onSelect(item: MsMenuItem) {
       align="right"
       @select="onSelect"
     />
-    <p v-if="status" style="margin: 0">{{ t.statusChanged }} {{ status }}</p>
+    <p v-if="status" class="ms-u-m-0">{{ t.statusChanged }} {{ status }}</p>
   </div>
 </template>

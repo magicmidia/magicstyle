@@ -3,7 +3,7 @@ import { MsSnippet } from "@magic-style/vue";
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 520px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-lg">
     <MsSnippet code="git checkout -b feat/invoices" variant="default" />
     <MsSnippet code="git checkout -b feat/invoices" variant="bordered" />
     <MsSnippet code="git checkout -b feat/invoices" variant="flat" />

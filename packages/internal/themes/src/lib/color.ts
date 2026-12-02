@@ -69,7 +69,7 @@ export function mixOklab(a: Rgb, pct: number, b: Rgb): Rgb {
 }
 
 /**
- * Same as CSS `oklch(from <color> l calc(c * k) h)`: scales chroma, keeps lightness
+ * Same as CSS `oklab(from <color> l calc(a * k) calc(b * k))`: scales chroma, keeps lightness
  * and hue. Out-of-gamut results are clipped per channel.
  */
 export function scaleChroma(color: Rgb, k: number): Rgb {
@@ -77,7 +77,7 @@ export function scaleChroma(color: Rgb, k: number): Rgb {
   return oklabToLinear([L, a * k, b * k]).map(fromLinear) as unknown as Rgb;
 }
 
-/** Same as CSS `oklch(from <color> l 0 h)`: same lightness, no chroma. */
+/** Same as CSS `oklab(from <color> l 0 0)`: same lightness, no chroma. */
 export function neutralize(color: Rgb): Rgb {
   const [L] = linearToOklab(color.map(toLinear) as unknown as Rgb);
   return oklabToLinear([L, 0, 0]).map(fromLinear) as unknown as Rgb;

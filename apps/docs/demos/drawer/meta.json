@@ -4,10 +4,42 @@
     "en-US": "Modal panel that slides in from an edge of the screen. Use it for secondary content that should not take users out of context, such as filters, details and notifications.",
     "es-ES": "Panel modal que se desliza desde un borde de la pantalla. Úsalo para contenido secundario que no debe sacar al usuario de contexto, como filtros, detalles y notificaciones."
   },
+  "features": [
+    {
+      "pt-BR": "Desliza de qualquer borda: esquerda, direita, topo ou base",
+      "en-US": "Slides in from any edge: left, right, top or bottom",
+      "es-ES": "Se desliza desde cualquier borde: izquierda, derecha, arriba o abajo"
+    },
+    {
+      "pt-BR": "Tamanhos sm a xl e tela cheia",
+      "en-US": "Sizes from sm to xl and full screen",
+      "es-ES": "Tamaños de sm a xl y pantalla completa"
+    },
+    {
+      "pt-BR": "Cabeçalho com título, descrição e botão de fechar, e rodapé opcional",
+      "en-US": "Header with title, description and close button, plus an optional footer",
+      "es-ES": "Cabecera con título, descripción y botón de cerrar, y pie opcional"
+    },
+    {
+      "pt-BR": "Foco preso, rolagem bloqueada e retorno do foco ao fechar",
+      "en-US": "Focus trap, scroll lock and focus return on close",
+      "es-ES": "Foco atrapado, desplazamiento bloqueado y retorno del foco al cerrar"
+    },
+    {
+      "pt-BR": "Fechamento por Esc e pelo fundo configurável",
+      "en-US": "Configurable Esc and backdrop closing",
+      "es-ES": "Cierre con Esc y con el fondo configurable"
+    }
+  ],
+  "anatomy": "<MsDrawer v-model:open=\"open\">\n  <template #header>\n    <template #title />\n    <template #description />\n    <template #close />\n  </template>\n  <!-- default slot: body -->\n  <template #footer />\n</MsDrawer>",
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Por padrão o painel abre pela direita, com título, descrição e botão de fechar.",
         "en-US": "By default the panel opens from the right, with a title, description and close button.",
@@ -16,7 +48,11 @@
     },
     {
       "file": "Placements",
-      "title": { "pt-BR": "Lados", "en-US": "Sides", "es-ES": "Lados" },
+      "title": {
+        "pt-BR": "Lados",
+        "en-US": "Sides",
+        "es-ES": "Lados"
+      },
       "description": {
         "pt-BR": "`placement` aceita `left`, `right`, `top` e `bottom`.",
         "en-US": "`placement` accepts `left`, `right`, `top` and `bottom`.",
@@ -38,7 +74,11 @@
     },
     {
       "file": "Sizes",
-      "title": { "pt-BR": "Tamanhos", "en-US": "Sizes", "es-ES": "Tamaños" },
+      "title": {
+        "pt-BR": "Tamanhos",
+        "en-US": "Sizes",
+        "es-ES": "Tamaños"
+      },
       "description": {
         "pt-BR": "`size` vai de `sm` a `xl`, além de `full` para ocupar a tela inteira.",
         "en-US": "`size` goes from `sm` to `xl`, plus `full` to cover the whole screen.",
@@ -46,9 +86,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Tab", "Shift+Tab"],
+      "action": {
+        "pt-BR": "Percorre os elementos focáveis do painel sem sair dele",
+        "en-US": "Cycles through the panel's focusable elements without leaving it",
+        "es-ES": "Recorre los elementos enfocables del panel sin salir de él"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o painel, exceto com close-on-escape desligado",
+        "en-US": "Closes the panel, unless close-on-escape is off",
+        "es-ES": "Cierra el panel, salvo con close-on-escape desactivado"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Renderiza `role=\"dialog\"` com `aria-modal=\"true\"`; `aria-labelledby` e `aria-describedby` apontam para o título e a descrição.\n- Ao abrir, o foco fica preso no painel e a rolagem da página é bloqueada.\n- `Tab` / `Shift+Tab`: circulam entre os elementos focáveis do painel.\n- `Esc`: fecha (desative com `close-on-escape=\"false\"`).\n- O botão de fechar tem rótulo acessível traduzido; ao fechar, o foco volta ao elemento que abriu o painel.",
-    "en-US": "- Renders `role=\"dialog\"` with `aria-modal=\"true\"`; `aria-labelledby` and `aria-describedby` point at the title and description.\n- On open, focus is trapped inside the panel and page scrolling is locked.\n- `Tab` / `Shift+Tab`: cycle through the focusable elements of the panel.\n- `Esc`: closes (disable with `close-on-escape=\"false\"`).\n- The close button has a translated accessible label; on close, focus returns to the element that opened the panel.",
-    "es-ES": "- Renderiza `role=\"dialog\"` con `aria-modal=\"true\"`; `aria-labelledby` y `aria-describedby` apuntan al título y a la descripción.\n- Al abrirse, el foco queda atrapado en el panel y el desplazamiento de la página se bloquea.\n- `Tab` / `Shift+Tab`: recorren los elementos enfocables del panel.\n- `Esc`: cierra (desactívalo con `close-on-escape=\"false\"`).\n- El botón de cerrar tiene una etiqueta accesible traducida; al cerrarse, el foco vuelve al elemento que abrió el panel."
-  }
+    "pt-BR": "- Renderiza `role=\"dialog\"` com `aria-modal=\"true\"`; `aria-labelledby` e `aria-describedby` apontam para o título e a descrição. Ao substituir o slot `header`, dê um nome ao painel de outra forma.\n- Ao abrir, o foco vai para o primeiro elemento focável e fica preso dentro do painel; a rolagem da página é bloqueada.\n- O botão de fechar tem rótulo acessível traduzido e ícone com `aria-hidden`.\n- Ao fechar, o foco volta para o elemento que abriu o painel.",
+    "en-US": "- Renders `role=\"dialog\"` with `aria-modal=\"true\"`; `aria-labelledby` and `aria-describedby` point at the title and description. When replacing the `header` slot, name the panel some other way.\n- On open, focus moves to the first focusable element and is trapped inside the panel; page scrolling is locked.\n- The close button has a translated accessible label and an `aria-hidden` icon.\n- On close, focus returns to the element that opened the panel.",
+    "es-ES": "- Renderiza `role=\"dialog\"` con `aria-modal=\"true\"`; `aria-labelledby` y `aria-describedby` apuntan al título y a la descripción. Al reemplazar el slot `header`, nombra el panel de otra forma.\n- Al abrir, el foco pasa al primer elemento enfocable y queda atrapado dentro del panel; el desplazamiento de la página se bloquea.\n- El botón de cerrar tiene una etiqueta accesible traducida y un icono con `aria-hidden`.\n- Al cerrar, el foco vuelve al elemento que abrió el panel."
+  },
+  "related": ["dialog", "sidebar", "popover"]
 }

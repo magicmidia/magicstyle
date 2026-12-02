@@ -5,7 +5,7 @@ const justifies = ["start", "center", "end", "space-between"] as const;
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 640px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-2xl">
     <MsRow
       v-for="justify in justifies"
       :key="justify"

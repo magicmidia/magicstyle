@@ -52,11 +52,13 @@ export interface MsButtonProps {
   /**
    * Link target. Without `as`, the button renders as an `<a href>` styled like a button.
    * Removed while `disabled` or `loading`.
+   * @since 0.2.0
    */
   href?: string;
   /**
    * Element tag or component to render instead of `<button>` (e.g. `"a"`, `RouterLink`,
    * Inertia `Link`). Extra attributes such as `to` are passed through.
+   * @since 0.2.0
    */
   as?: string | Component;
   /** Native button type; only applied when rendering a native `<button>`. @default "button" */

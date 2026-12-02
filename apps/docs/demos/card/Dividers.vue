@@ -7,13 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      width: 100%;
-      max-width: 720px;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); max-width: 720px"
   >
     <MsCard variant="outline" :title="t.infoTitle" :description="t.infoDesc" footer-divider>
       <template #footer>
@@ -21,7 +16,7 @@ const t = useDemoStrings(strings);
       </template>
     </MsCard>
     <MsCard variant="outline" :title="t.dangerTitle" header-divider footer-divider>
-      <p style="margin: 0">{{ t.dangerDesc }}</p>
+      <p class="ms-u-m-0">{{ t.dangerDesc }}</p>
       <template #footer>
         <MsButton size="sm" tone="danger">{{ t.deleteProject }}</MsButton>
       </template>

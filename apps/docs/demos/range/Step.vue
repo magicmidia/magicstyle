@@ -9,7 +9,7 @@ const seats = ref(10);
 </script>
 
 <template>
-  <div style="display: grid; gap: 20px; width: 100%; max-width: 360px">
+  <div class="ms-u-grid ms-u-gap-5 ms-u-w-full ms-u-max-w-sm">
     <MsField :label="t.budget" :description="t.budgetHint">
       <MsRange v-model="budget" :min="500" :max="10000" :step="250">
         <template #value="{ value }">{{ t.currency }} {{ value }}</template>

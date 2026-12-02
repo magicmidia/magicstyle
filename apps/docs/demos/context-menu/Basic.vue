@@ -19,8 +19,8 @@ const items = computed<MsContextMenuItem[]>(() => [
   <MsContextMenu :items="items">
     <div
       tabindex="0"
+      class="ms-u-grid"
       style="
-        display: grid;
         place-items: center;
         width: 320px;
         max-width: 100%;

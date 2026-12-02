@@ -7,12 +7,8 @@ const t = useDemoStrings(strings);
 
 <template>
   <div
-    style="
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      width: 100%;
-    "
+    class="ms-u-grid ms-u-gap-4 ms-u-w-full"
+    style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))"
   >
     <div style="border-radius: 12px; overflow: hidden">
       <MsParallax :speed="0.15" height="220px">
@@ -26,7 +22,8 @@ const t = useDemoStrings(strings);
           />
         </template>
         <div
-          style="display: grid; place-content: center; height: 220px; color: #fff; font-weight: 600"
+          class="ms-u-grid"
+          style="place-content: center; height: 220px; color: #fff; font-weight: 600"
         >
           {{ t.slow }}
         </div>
@@ -44,7 +41,8 @@ const t = useDemoStrings(strings);
           />
         </template>
         <div
-          style="display: grid; place-content: center; height: 220px; color: #fff; font-weight: 600"
+          class="ms-u-grid"
+          style="place-content: center; height: 220px; color: #fff; font-weight: 600"
         >
           {{ t.fast }}
         </div>

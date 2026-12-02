@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="max-width: 560px; line-height: 1.7; padding-top: 240px">
+  <div class="ms-u-max-w-xl" style="line-height: 1.7; padding-top: 240px">
     {{ t.basicBefore }}
     <MsGlimpse
       href="https://vuejs.org/guide/introduction.html"
@@ -17,7 +17,8 @@ const t = useDemoStrings(strings);
     >
       <template #image>
         <div
-          style="width: 100%; height: 100%; background: linear-gradient(135deg, #42b883, #35495e)"
+          class="ms-u-w-full"
+          style="height: 100%; background: linear-gradient(135deg, #42b883, #35495e)"
         />
       </template>
     </MsGlimpse>

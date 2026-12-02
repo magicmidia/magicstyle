@@ -6,13 +6,13 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 8px; width: 100%; max-width: 360px">
-    <div style="display: flex; align-items: center; gap: 8px">
+  <div class="ms-u-grid ms-u-gap-2 ms-u-w-full ms-u-max-w-sm">
+    <div class="ms-u-flex ms-u-items-center ms-u-gap-2">
       <MsRating :model-value="4" readonly size="sm" :aria-label="t.averageRating" />
       <strong>{{ t.average }}</strong>
       <span>{{ t.reviewCount }}</span>
     </div>
-    <p style="margin: 0">{{ t.review }}</p>
+    <p class="ms-u-m-0">{{ t.review }}</p>
     <small>{{ t.reviewAuthor }}</small>
   </div>
 </template>

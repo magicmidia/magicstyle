@@ -12,8 +12,7 @@ const t = useDemoStrings(strings);
       'color-primary-content': '#ffffff',
       'radius-field': '999px',
     }"
-    class="ms-u-p-4 ms-u-rounded-lg ms-u-border"
-    style="display: grid; gap: 12px; width: 100%; max-width: 360px"
+    class="ms-u-p-4 ms-u-rounded-lg ms-u-border ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-sm"
   >
     <div class="ms-u-flex ms-u-items-center ms-u-justify-between">
       <strong>{{ t.campaign }}</strong>

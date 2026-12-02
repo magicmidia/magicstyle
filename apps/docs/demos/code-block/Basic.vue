@@ -14,7 +14,7 @@ app.mount("#app");
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 640px">
+  <div class="ms-u-w-full ms-u-max-w-2xl">
     <MsCodeBlock :code="code" language="ts" filename="src/main.ts" />
   </div>
 </template>

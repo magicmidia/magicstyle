@@ -20,7 +20,7 @@ async function save() {
 <template>
   <MsButton variant="outline" tone="neutral" @click="open = true">{{ t.editProfile }}</MsButton>
   <MsDialog v-model:open="open" :title="t.editTitle" :description="t.editDescription">
-    <form id="profile-form" style="display: grid; gap: 16px" @submit.prevent="save">
+    <form id="profile-form" class="ms-u-grid ms-u-gap-4" @submit.prevent="save">
       <MsField :label="t.nameLabel" required>
         <MsInput v-model="profile.name" name="name" autocomplete="name" />
       </MsField>

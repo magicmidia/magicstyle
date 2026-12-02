@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full">
     <MsBanner tone="neutral">{{ t.neutralBody }}</MsBanner>
     <MsBanner tone="success">{{ t.successBody }}</MsBanner>
     <MsBanner tone="warning">{{ t.warningBody }}</MsBanner>

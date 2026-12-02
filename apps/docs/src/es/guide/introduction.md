@@ -43,4 +43,4 @@ Los componentes Vue no traen estilos propios. Todo el aspecto visual viene de `@
 - [Instalación](/es/guide/installation): agrega los paquetes y el CSS.
 - [Laravel + Inertia](/es/guide/laravel-inertia): configuración completa con SSR, formularios e idioma desde el backend.
 - [Temas](/es/guide/theming) y [Modo oscuro](/es/guide/dark-mode): adapta el aspecto a tu marca.
-- [Componentes](/es/components/button): ejemplos y API de cada componente.
+- [Componentes](/es/components/): ejemplos y API de cada componente.

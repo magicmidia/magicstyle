@@ -70,8 +70,8 @@
   --ms-tone: var(--ms-color-text-primary);
 }
 
-.ms-rating__item:focus-visible {
-  outline: 2px solid var(--ms-color-primary);
+.ms-rating:focus-visible {
+  outline: var(--ms-focus-ring-width, 2px) solid var(--ms-focus-ring-color, var(--ms-color-primary));
   outline-offset: 2px;
   border-radius: var(--ms-radius-sm);
 }

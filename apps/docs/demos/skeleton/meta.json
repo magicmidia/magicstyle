@@ -4,10 +4,41 @@
     "en-US": "Neutral shapes that hold the place of content while it loads, reducing layout shifts. Build the skeleton with the same shape as the final content.",
     "es-ES": "Formas neutras que ocupan el lugar del contenido mientras carga, reduciendo los saltos de diseño. Construye el esqueleto con la misma forma que el contenido final."
   },
+  "features": [
+    {
+      "pt-BR": "Seis formas: texto, círculo, avatar, botão, cartão e retângulo",
+      "en-US": "Six shapes: text, circle, avatar, button, card and rect",
+      "es-ES": "Seis formas: texto, círculo, avatar, botón, tarjeta y rectángulo"
+    },
+    {
+      "pt-BR": "Animações shimmer, pulse ou nenhuma, em três velocidades",
+      "en-US": "Shimmer, pulse or no animation, at three speeds",
+      "es-ES": "Animaciones shimmer, pulse o ninguna, en tres velocidades"
+    },
+    {
+      "pt-BR": "Quatro tons, de sutil a contraste",
+      "en-US": "Four tones, from subtle to contrast",
+      "es-ES": "Cuatro tonos, de sutil a contraste"
+    },
+    {
+      "pt-BR": "Várias linhas de texto com count",
+      "en-US": "Multiple text lines with count",
+      "es-ES": "Varias líneas de texto con count"
+    },
+    {
+      "pt-BR": "Largura, altura e raio personalizáveis",
+      "en-US": "Custom width, height and radius",
+      "es-ES": "Ancho, alto y radio personalizables"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Linhas de texto", "en-US": "Text lines", "es-ES": "Líneas de texto" },
+      "title": {
+        "pt-BR": "Linhas de texto",
+        "en-US": "Text lines",
+        "es-ES": "Líneas de texto"
+      },
       "description": {
         "pt-BR": "A variante padrão é `text`; `count` repete linhas e `width` / `height` ajustam as dimensões.",
         "en-US": "The default variant is `text`; `count` repeats lines and `width` / `height` set the dimensions.",
@@ -16,7 +47,11 @@
     },
     {
       "file": "Shapes",
-      "title": { "pt-BR": "Formatos", "en-US": "Shapes", "es-ES": "Formas" },
+      "title": {
+        "pt-BR": "Formatos",
+        "en-US": "Shapes",
+        "es-ES": "Formas"
+      },
       "description": {
         "pt-BR": "`variant` oferece `circle`, `avatar`, `button`, `rect` e `card`; `radius` substitui o arredondamento.",
         "en-US": "`variant` offers `circle`, `avatar`, `button`, `rect` and `card`; `radius` overrides the corner rounding.",
@@ -25,7 +60,11 @@
     },
     {
       "file": "CardPlaceholder",
-      "title": { "pt-BR": "Cartão", "en-US": "Card", "es-ES": "Tarjeta" },
+      "title": {
+        "pt-BR": "Cartão",
+        "en-US": "Card",
+        "es-ES": "Tarjeta"
+      },
       "description": {
         "pt-BR": "Placeholder de um cartão de artigo com capa, título, resumo e autor.",
         "en-US": "Placeholder for an article card with cover, title, summary and author.",
@@ -34,7 +73,11 @@
     },
     {
       "file": "ListPlaceholder",
-      "title": { "pt-BR": "Lista", "en-US": "List", "es-ES": "Lista" },
+      "title": {
+        "pt-BR": "Lista",
+        "en-US": "List",
+        "es-ES": "Lista"
+      },
       "description": {
         "pt-BR": "Placeholder de uma lista de contatos; `tone=\"subtle\"` suaviza as linhas secundárias.",
         "en-US": "Placeholder for a contact list; `tone=\"subtle\"` softens the secondary lines.",
@@ -69,8 +112,9 @@
     }
   ],
   "a11y": {
-    "pt-BR": "- Cada esqueleto tem `aria-hidden=\"true\"` e não é anunciado.\n- Marque o contêiner com `aria-busy=\"true\"` e um rótulo (por exemplo, `aria-label=\"Carregando contatos\"`) enquanto o conteúdo carrega, e remova ao terminar.",
-    "en-US": "- Each skeleton has `aria-hidden=\"true\"` and is not announced.\n- Mark the container with `aria-busy=\"true\"` and a label (for example, `aria-label=\"Loading contacts\"`) while content loads, and remove it when done.",
-    "es-ES": "- Cada esqueleto tiene `aria-hidden=\"true\"` y no se anuncia.\n- Marca el contenedor con `aria-busy=\"true\"` y una etiqueta (por ejemplo, `aria-label=\"Cargando contactos\"`) mientras carga el contenido, y quítalo al terminar."
-  }
+    "pt-BR": "- Cada skeleton (e o grupo de linhas de `count`) tem `aria-hidden=\"true\"` e não é anunciado.\n- Marque o contêiner com `aria-busy=\"true\"` e um rótulo (por exemplo, `aria-label=\"Carregando contatos\"`) enquanto o conteúdo carrega, e remova-os ao terminar.\n- Com movimento reduzido, as animações shimmer e pulse param e fica só o fundo estático.",
+    "en-US": "- Each skeleton (and the group of lines from `count`) has `aria-hidden=\"true\"` and is not announced.\n- Mark the container with `aria-busy=\"true\"` and a label (for example, `aria-label=\"Loading contacts\"`) while content loads, and remove them when done.\n- With reduced motion, the shimmer and pulse animations stop and only the static background remains.",
+    "es-ES": "- Cada skeleton (y el grupo de líneas de `count`) tiene `aria-hidden=\"true\"` y no se anuncia.\n- Marca el contenedor con `aria-busy=\"true\"` y una etiqueta (por ejemplo, `aria-label=\"Cargando contactos\"`) mientras carga el contenido, y quítalos al terminar.\n- Con movimiento reducido, las animaciones shimmer y pulse se detienen y solo queda el fondo estático."
+  },
+  "related": ["spinner", "progress", "empty-state", "card"]
 }

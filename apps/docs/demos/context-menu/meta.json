@@ -4,10 +4,41 @@
     "en-US": "Action menu opened by right-clicking the wrapped area. Use it as a shortcut for actions that are also available elsewhere in the interface.",
     "es-ES": "Menú de acciones que se abre con clic derecho sobre el área envuelta. Úsalo como atajo para acciones que también existen en otro lugar de la interfaz."
   },
+  "features": [
+    {
+      "pt-BR": "Abre no ponto do clique direito, ajustado para caber na tela",
+      "en-US": "Opens at the right-click point, clamped to stay on screen",
+      "es-ES": "Se abre en el punto del clic derecho, ajustado para caber en la pantalla"
+    },
+    {
+      "pt-BR": "Também abre pelo teclado com Shift+F10 ou a tecla Menu",
+      "en-US": "Also opens from the keyboard with Shift+F10 or the Menu key",
+      "es-ES": "También se abre con el teclado con Shift+F10 o la tecla Menú"
+    },
+    {
+      "pt-BR": "Itens com ícone, atalho, estado perigoso, desabilitado e divisores",
+      "en-US": "Items with icon, shortcut, danger and disabled states, plus dividers",
+      "es-ES": "Elementos con icono, atajo, estados peligroso y deshabilitado, y divisores"
+    },
+    {
+      "pt-BR": "Callback action por item e evento select",
+      "en-US": "Per-item action callback and a select event",
+      "es-ES": "Callback action por elemento y evento select"
+    },
+    {
+      "pt-BR": "Slot item para personalizar o conteúdo de cada item",
+      "en-US": "Item slot to customize each item's content",
+      "es-ES": "Slot item para personalizar el contenido de cada elemento"
+    }
+  ],
   "demos": [
     {
       "file": "Basic",
-      "title": { "pt-BR": "Básico", "en-US": "Basic", "es-ES": "Básico" },
+      "title": {
+        "pt-BR": "Básico",
+        "en-US": "Basic",
+        "es-ES": "Básico"
+      },
       "description": {
         "pt-BR": "Envolva a área no slot padrão e passe as ações em `items`; `divider: true` cria um separador.",
         "en-US": "Wrap the area in the default slot and pass the actions in `items`; `divider: true` adds a separator.",
@@ -29,7 +60,11 @@
     },
     {
       "file": "Disabled",
-      "title": { "pt-BR": "Desabilitado", "en-US": "Disabled", "es-ES": "Deshabilitado" },
+      "title": {
+        "pt-BR": "Desabilitado",
+        "en-US": "Disabled",
+        "es-ES": "Deshabilitado"
+      },
       "description": {
         "pt-BR": "Com `disabled`, o clique direito volta a abrir o menu nativo do navegador.",
         "en-US": "With `disabled`, right-clicking opens the browser's native menu again.",
@@ -37,9 +72,68 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Shift+F10", "Menu"],
+      "action": {
+        "pt-BR": "Abre o menu a partir do elemento focado na área",
+        "en-US": "Opens the menu from the focused element in the area",
+        "es-ES": "Abre el menú desde el elemento enfocado en el área"
+      }
+    },
+    {
+      "keys": ["↓", "↑"],
+      "action": {
+        "pt-BR": "Move o foco para o próximo ou o anterior item habilitado, voltando ao início",
+        "en-US": "Moves focus to the next or previous enabled item, wrapping around",
+        "es-ES": "Mueve el foco al siguiente o al anterior elemento habilitado, volviendo al inicio"
+      }
+    },
+    {
+      "keys": ["Home", "End"],
+      "action": {
+        "pt-BR": "Move o foco para o primeiro ou o último item",
+        "en-US": "Moves focus to the first or last item",
+        "es-ES": "Mueve el foco al primer o al último elemento"
+      }
+    },
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Aciona o item focado e fecha o menu",
+        "en-US": "Activates the focused item and closes the menu",
+        "es-ES": "Activa el elemento enfocado y cierra el menú"
+      }
+    },
+    {
+      "keys": ["A–Z"],
+      "action": {
+        "pt-BR": "Pula para o próximo item que começa com a letra digitada",
+        "en-US": "Jumps to the next item starting with the typed character",
+        "es-ES": "Salta al siguiente elemento que empieza por el carácter escrito"
+      }
+    },
+    {
+      "keys": ["Esc"],
+      "action": {
+        "pt-BR": "Fecha o menu e devolve o foco",
+        "en-US": "Closes the menu and restores focus",
+        "es-ES": "Cierra el menú y devuelve el foco"
+      }
+    },
+    {
+      "keys": ["Tab"],
+      "action": {
+        "pt-BR": "Fecha o menu",
+        "en-US": "Closes the menu",
+        "es-ES": "Cierra el menú"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- `Shift+F10` ou a tecla `Menu` do teclado abrem o menu a partir do elemento em foco; torne a área focável (por exemplo, `tabindex=\"0\"`).\n- O painel usa `role=\"menu\"`, itens `role=\"menuitem\"` (com `aria-disabled` nos desabilitados) e `role=\"separator\"`.\n- Ao abrir, o foco vai para o primeiro item habilitado.\n- `↓` / `↑`: próximo / anterior item, com retorno ao início; `Home` / `End`: primeiro / último.\n- `Enter` / `Espaço`: ativa o item; letras pulam para o item com a inicial digitada.\n- `Esc`: fecha e devolve o foco; `Tab` fecha o menu.",
-    "en-US": "- `Shift+F10` or the keyboard `Menu` key open the menu from the focused element; make the area focusable (for example, `tabindex=\"0\"`).\n- The panel uses `role=\"menu\"`, items use `role=\"menuitem\"` (with `aria-disabled` when disabled) and dividers `role=\"separator\"`.\n- On open, focus moves to the first enabled item.\n- `↓` / `↑`: next / previous item, wrapping around; `Home` / `End`: first / last.\n- `Enter` / `Space`: activates the item; letters jump to the item starting with the typed character.\n- `Esc`: closes and restores focus; `Tab` closes the menu.",
-    "es-ES": "- `Shift+F10` o la tecla `Menú` del teclado abren el menú desde el elemento enfocado; haz que el área sea enfocable (por ejemplo, `tabindex=\"0\"`).\n- El panel usa `role=\"menu\"`, los elementos `role=\"menuitem\"` (con `aria-disabled` cuando están deshabilitados) y los divisores `role=\"separator\"`.\n- Al abrirse, el foco va al primer elemento habilitado.\n- `↓` / `↑`: elemento siguiente / anterior, volviendo al inicio; `Home` / `End`: primero / último.\n- `Enter` / `Espacio`: activa el elemento; las letras saltan al elemento que empieza por la letra escrita.\n- `Esc`: cierra y devuelve el foco; `Tab` cierra el menú."
-  }
+    "pt-BR": "- A área envolvida não recebe foco sozinha: para abrir pelo teclado, torne-a focável (por exemplo, `tabindex=\"0\"`) ou coloque elementos focáveis dentro dela.\n- O painel usa `role=\"menu\"`, os itens `role=\"menuitem\"` (com `aria-disabled` quando desabilitados) e os divisores `role=\"separator\"`; ícones ficam com `aria-hidden`.\n- Ao abrir, o foco vai para o primeiro item habilitado; itens desabilitados são pulados pela navegação.\n- `Esc` devolve o foco ao elemento que estava focado antes; clicar fora fecha sem mover o foco.\n- Como o menu de contexto é difícil de descobrir, ofereça as mesmas ações em outro lugar da interface.",
+    "en-US": "- The wrapped area does not take focus by itself: to open from the keyboard, make it focusable (for example, `tabindex=\"0\"`) or put focusable elements inside it.\n- The panel uses `role=\"menu\"`, items use `role=\"menuitem\"` (with `aria-disabled` when disabled) and dividers `role=\"separator\"`; icons are `aria-hidden`.\n- On open, focus moves to the first enabled item; disabled items are skipped by navigation.\n- `Esc` returns focus to the previously focused element; an outside click closes without moving focus.\n- Context menus are hard to discover, so offer the same actions elsewhere in the interface.",
+    "es-ES": "- El área envuelta no recibe el foco por sí sola: para abrir con el teclado, hazla enfocable (por ejemplo, `tabindex=\"0\"`) o pon elementos enfocables dentro.\n- El panel usa `role=\"menu\"`, los elementos `role=\"menuitem\"` (con `aria-disabled` cuando están deshabilitados) y los divisores `role=\"separator\"`; los iconos tienen `aria-hidden`.\n- Al abrir, el foco pasa al primer elemento habilitado; la navegación omite los deshabilitados.\n- `Esc` devuelve el foco al elemento enfocado antes; un clic fuera cierra sin mover el foco.\n- Los menús contextuales son difíciles de descubrir, así que ofrece las mismas acciones en otro lugar de la interfaz."
+  },
+  "related": ["menu", "dropdown-button", "command-palette", "kbd"]
 }

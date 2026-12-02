@@ -61,7 +61,7 @@ const apps = computed(() => [
 
 <template>
   <!-- The dock is position: fixed; the transform turns the canvas into its containing block. -->
-  <MsCanvas pattern="dots" style="max-width: 640px; transform: translateZ(0)">
+  <MsCanvas pattern="dots" class="ms-u-max-w-2xl" style="transform: translateZ(0)">
     <MsDock>
       <MsDockItem
         v-for="app in apps"

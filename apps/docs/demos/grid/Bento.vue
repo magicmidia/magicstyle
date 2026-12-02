@@ -6,23 +6,23 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 760px">
+  <div class="ms-u-w-full" style="max-width: 760px">
     <MsBentoGrid :cols="3" gap="md">
       <MsBentoItem :col-span="2" variant="accent">
         <strong>{{ t.bentoMainTitle }}</strong>
-        <p style="margin: 8px 0 0">{{ t.bentoMainBody }}</p>
+        <p class="ms-u-m-0 ms-u-mt-2">{{ t.bentoMainBody }}</p>
       </MsBentoItem>
       <MsBentoItem :row-span="2" variant="elevated">
         <strong>{{ t.bentoSideTitle }}</strong>
-        <p class="ms-u-text-muted" style="margin: 8px 0 0">{{ t.bentoSideBody }}</p>
+        <p class="ms-u-text-muted ms-u-m-0 ms-u-mt-2">{{ t.bentoSideBody }}</p>
       </MsBentoItem>
       <MsBentoItem>
         <strong>{{ t.bentoA }}</strong>
-        <p class="ms-u-text-muted" style="margin: 8px 0 0">{{ t.bentoABody }}</p>
+        <p class="ms-u-text-muted ms-u-m-0 ms-u-mt-2">{{ t.bentoABody }}</p>
       </MsBentoItem>
       <MsBentoItem variant="ghost">
         <strong>{{ t.bentoB }}</strong>
-        <p class="ms-u-text-muted" style="margin: 8px 0 0">{{ t.bentoBBody }}</p>
+        <p class="ms-u-text-muted ms-u-m-0 ms-u-mt-2">{{ t.bentoBBody }}</p>
       </MsBentoItem>
     </MsBentoGrid>
   </div>

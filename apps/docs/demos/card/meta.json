@@ -4,6 +4,34 @@
     "en-US": "Cards group content and actions about a single subject. Use the `title` and `description` props for the header and the default, `actions` and `footer` slots for the rest.",
     "es-ES": "Las tarjetas agrupan contenido y acciones sobre un mismo tema. Usa las props `title` y `description` para la cabecera y los slots por defecto, `actions` y `footer` para el resto."
   },
+  "features": [
+    {
+      "pt-BR": "Seis variantes de superfície e oito tons semânticos de destaque",
+      "en-US": "Six surface variants and eight semantic accent tones",
+      "es-ES": "Seis variantes de superficie y ocho tonos semánticos de acento"
+    },
+    {
+      "pt-BR": "Cabeçalho com título, descrição e ações, com divisórias opcionais",
+      "en-US": "Header with title, description and actions, with optional dividers",
+      "es-ES": "Encabezado con título, descripción y acciones, con divisores opcionales"
+    },
+    {
+      "pt-BR": "Imagem ou slot de capa e orientação horizontal",
+      "en-US": "Cover image or cover slot and a horizontal orientation",
+      "es-ES": "Imagen o slot de portada y orientación horizontal"
+    },
+    {
+      "pt-BR": "Card de link com href ou card interativo focável que emite click",
+      "en-US": "Link card with href or a focusable interactive card that emits click",
+      "es-ES": "Tarjeta de enlace con href o tarjeta interactiva enfocable que emite click"
+    },
+    {
+      "pt-BR": "Seis escalas de padding e elevação opcional ao passar o mouse",
+      "en-US": "Six padding scales and an optional hover lift",
+      "es-ES": "Seis escalas de padding y elevación opcional al pasar el ratón"
+    }
+  ],
+  "anatomy": "<MsCard>\n  <template #cover />\n  <template #title />\n  <template #description />\n  <template #actions />\n  <!-- body -->\n  <template #footer />\n</MsCard>",
   "demos": [
     {
       "file": "CreateProject",
@@ -46,7 +74,11 @@
     },
     {
       "file": "Variants",
-      "title": { "pt-BR": "Variantes", "en-US": "Variants", "es-ES": "Variantes" },
+      "title": {
+        "pt-BR": "Variantes",
+        "en-US": "Variants",
+        "es-ES": "Variantes"
+      },
       "description": {
         "pt-BR": "`raised` (padrão), `outline`, `flat`, `sunken` e `glass`.",
         "en-US": "`raised` (default), `outline`, `flat`, `sunken` and `glass`.",
@@ -68,7 +100,11 @@
     },
     {
       "file": "WithCover",
-      "title": { "pt-BR": "Com capa", "en-US": "With cover", "es-ES": "Con portada" },
+      "title": {
+        "pt-BR": "Com capa",
+        "en-US": "With cover",
+        "es-ES": "Con portada"
+      },
       "description": {
         "pt-BR": "`cover-src` adiciona uma imagem; `orientation=\"horizontal\"` a coloca ao lado, `hoverable` reforça a sombra no hover e `interactive` torna o card focável e clicável.",
         "en-US": "`cover-src` adds an image; `orientation=\"horizontal\"` places it on the side, `hoverable` deepens the shadow on hover and `interactive` makes the card focusable and clickable.",
@@ -77,7 +113,11 @@
     },
     {
       "file": "LinkCards",
-      "title": { "pt-BR": "Cards de link", "en-US": "Link cards", "es-ES": "Tarjetas de enlace" },
+      "title": {
+        "pt-BR": "Cards de link",
+        "en-US": "Link cards",
+        "es-ES": "Tarjetas de enlace"
+      },
       "description": {
         "pt-BR": "Com `href`, o card inteiro vira um `<a>` com foco e hover; atributos como `target` e `rel` passam direto. Para rotas do app, use `as` com `RouterLink` e `to`.",
         "en-US": "With `href`, the whole card renders an `<a>` with focus and hover styles; attributes such as `target` and `rel` pass through. For app routes, use `as` with `RouterLink` and `to`.",
@@ -86,7 +126,11 @@
     },
     {
       "file": "Dividers",
-      "title": { "pt-BR": "Divisores", "en-US": "Dividers", "es-ES": "Divisores" },
+      "title": {
+        "pt-BR": "Divisores",
+        "en-US": "Dividers",
+        "es-ES": "Divisores"
+      },
       "description": {
         "pt-BR": "`header-divider` e `footer-divider` traçam linhas entre cabeçalho, conteúdo e rodapé, úteis em zonas de perigo e cards de plano.",
         "en-US": "`header-divider` and `footer-divider` draw lines between header, content and footer, handy for danger zones and plan cards.",
@@ -94,9 +138,28 @@
       }
     }
   ],
+  "keyboard": [
+    {
+      "keys": ["Enter", "Space"],
+      "action": {
+        "pt-BR": "Ativa um card interativo, emitindo click",
+        "en-US": "Activates an interactive card, emitting click",
+        "es-ES": "Activa una tarjeta interactiva y emite click"
+      }
+    },
+    {
+      "keys": ["Enter"],
+      "action": {
+        "pt-BR": "Segue o link de um card com href",
+        "en-US": "Follows the link of a card with href",
+        "es-ES": "Sigue el enlace de una tarjeta con href"
+      }
+    }
+  ],
   "a11y": {
-    "pt-BR": "- Por padrão o card é um `<div>` sem papel próprio; o título não é um heading, então use o slot `title` com `<h2>`–`<h4>` quando o card abrir uma seção.\n- Com `href`, o card é um `<a>` nativo: `Enter` segue o link e o conteúdo inteiro vira o nome acessível, então mantenha o texto curto e não coloque botões ou links dentro dele.\n- Com `interactive`, o card recebe `tabindex=\"0\"` e emite `click` no clique, em `Enter` e em `Espaço`, mas não tem `role=\"button\"`; para ações de verdade, prefira um botão dentro do card.\n- A imagem de capa usa `cover-alt` como texto alternativo (vazio por padrão, tratada como decorativa).",
-    "en-US": "- By default the card is a `<div>` with no role; the title is not a heading, so use the `title` slot with `<h2>`–`<h4>` when the card opens a section.\n- With `href`, the card is a native `<a>`: `Enter` follows the link and the whole content becomes its accessible name, so keep the text short and don't nest buttons or links inside it.\n- With `interactive`, the card gets `tabindex=\"0\"` and emits `click` on click, `Enter` and `Space`, but has no `role=\"button\"`; for real actions, prefer a button inside the card.\n- The cover image uses `cover-alt` as alt text (empty by default, treated as decorative).",
-    "es-ES": "- Por defecto la tarjeta es un `<div>` sin rol; el título no es un encabezado, así que usa el slot `title` con `<h2>`–`<h4>` cuando la tarjeta abra una sección.\n- Con `href`, la tarjeta es un `<a>` nativo: `Enter` sigue el enlace y todo el contenido se convierte en su nombre accesible, así que mantén el texto corto y no anides botones ni enlaces.\n- Con `interactive`, la tarjeta recibe `tabindex=\"0\"` y emite `click` al hacer clic, con `Enter` y con `Espacio`, pero no tiene `role=\"button\"`; para acciones reales, prefiere un botón dentro de la tarjeta.\n- La imagen de portada usa `cover-alt` como texto alternativo (vacío por defecto, tratada como decorativa)."
-  }
+    "pt-BR": "- Por padrão o card é um `<div>` sem papel próprio; o título não é um heading, então use o slot `title` com `<h2>`–`<h4>` quando o card abrir uma seção.\n- Com `href`, o card é um `<a>` nativo e o conteúdo inteiro vira o nome acessível, então mantenha o texto curto e não coloque botões ou links dentro dele.\n- Com `interactive`, o card recebe `tabindex=\"0\"` e emite `click` também pelo teclado, mas não tem `role=\"button\"`; para ações de verdade, prefira um botão dentro do card.\n- A imagem de capa usa `cover-alt` como texto alternativo (vazio por padrão, tratada como decorativa).",
+    "en-US": "- By default the card is a `<div>` with no role; the title is not a heading, so use the `title` slot with `<h2>`–`<h4>` when the card opens a section.\n- With `href`, the card is a native `<a>` and the whole content becomes its accessible name, so keep the text short and don't nest buttons or links inside it.\n- With `interactive`, the card gets `tabindex=\"0\"` and also emits `click` from the keyboard, but has no `role=\"button\"`; for real actions, prefer a button inside the card.\n- The cover image uses `cover-alt` as alt text (empty by default, treated as decorative).",
+    "es-ES": "- Por defecto la tarjeta es un `<div>` sin rol; el título no es un encabezado, así que usa el slot `title` con `<h2>`–`<h4>` cuando la tarjeta abra una sección.\n- Con `href`, la tarjeta es un `<a>` nativo y todo el contenido se convierte en su nombre accesible, así que mantén el texto corto y no anides botones ni enlaces.\n- Con `interactive`, la tarjeta recibe `tabindex=\"0\"` y también emite `click` desde el teclado, pero no tiene `role=\"button\"`; para acciones reales, prefiere un botón dentro de la tarjeta.\n- La imagen de portada usa `cover-alt` como texto alternativo (vacío por defecto, tratada como decorativa)."
+  },
+  "related": ["container", "aspect-ratio", "grid", "empty-state"]
 }

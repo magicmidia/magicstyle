@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="width: 100%; max-width: 480px">
+  <div class="ms-u-w-full ms-u-max-w-md">
     <MsAspectRatio ratio="16/9" class="ms-u-rounded-lg">
       <img src="/demo/photo-1036-960x540.svg" :alt="t.mountainsAlt" loading="lazy" />
     </MsAspectRatio>

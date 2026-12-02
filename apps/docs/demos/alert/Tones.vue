@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div style="display: grid; gap: 12px; width: 100%; max-width: 520px">
+  <div class="ms-u-grid ms-u-gap-3 ms-u-w-full ms-u-max-w-lg">
     <MsAlert tone="info" :title="t.infoTitle" :description="t.infoDescription" />
     <MsAlert tone="success" :title="t.successTitle" :description="t.successDescription" />
     <MsAlert tone="warning" :title="t.warningTitle" :description="t.warningDescription" />

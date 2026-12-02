@@ -6,7 +6,7 @@ const t = useDemoStrings(strings);
 </script>
 
 <template>
-  <div role="group" :aria-label="t.messageActions" style="display: flex; gap: 4px">
+  <div role="group" :aria-label="t.messageActions" class="ms-u-flex ms-u-gap-1">
     <MsTooltip :content="t.reply">
       <MsIconButton variant="ghost" tone="neutral" size="sm" :label="t.reply">
         <svg
