@@ -38,8 +38,13 @@ const switches = ref<Record<string, boolean>>({});
 <template>
   <div class="docs-gallery">
     <div class="docs-gallery__toolbar">
-      <span>{{ s.gallery.mode }}</span>
-      <MsSegmentedControl v-model="mode" :options="modeOptions" size="sm" />
+      <span aria-hidden="true">{{ s.gallery.mode }}</span>
+      <MsSegmentedControl
+        v-model="mode"
+        :options="modeOptions"
+        :aria-label="s.gallery.mode"
+        size="sm"
+      />
     </div>
 
     <div class="docs-gallery__grid">
@@ -54,7 +59,7 @@ const switches = ref<Record<string, boolean>>({});
           <div class="docs-gallery__sample">
             <div class="docs-gallery__sample-head">
               <strong>{{ s.gallery.sample.title }}</strong>
-              <MsBadge>Pro</MsBadge>
+              <MsBadge>{{ s.gallery.badge }}</MsBadge>
             </div>
             <p>{{ s.gallery.sample.text }}</p>
             <MsInput
@@ -76,13 +81,18 @@ const switches = ref<Record<string, boolean>>({});
               </MsButton>
               <MsButton size="sm">{{ s.gallery.sample.primary }}</MsButton>
             </div>
-            <ul class="docs-gallery__palette" :aria-label="theme.label">
+            <ul
+              class="docs-gallery__palette"
+              :aria-label="s.gallery.palette.replace('{theme}', theme.label)"
+            >
               <li
                 v-for="role in ROLES"
                 :key="role"
                 :style="{ background: `var(--ms-color-${role})` }"
                 :title="s.roles[role]"
-              />
+              >
+                <span class="ms-visually-hidden">{{ s.roles[role] }}</span>
+              </li>
             </ul>
           </div>
         </MsProvider>

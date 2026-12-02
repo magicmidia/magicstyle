@@ -150,14 +150,13 @@ const time = computed(
 const day = computed(
   () => new Intl.DateTimeFormat(t.locale, { day: "numeric", month: "short", timeZone: "UTC" }),
 );
-const full = computed(
-  () =>
-    new Intl.DateTimeFormat(t.locale, {
-      dateStyle: "long",
-      timeStyle: "short",
-      timeZone: "UTC",
-    }),
+// Date and time formatted apart: combined date-time patterns differ between ICU versions
+// (server vs browser), which would break hydration.
+const longDate = computed(
+  () => new Intl.DateTimeFormat(t.locale, { dateStyle: "long", timeZone: "UTC" }),
 );
+const full = (iso: string) =>
+  `${longDate.value.format(new Date(iso))} · ${time.value.format(new Date(iso))}`;
 // Messages from "today" (the demo's fixed date) show the time, older ones the date.
 const when = (iso: string) =>
   iso.startsWith("2026-09-25") ? time.value.format(new Date(iso)) : day.value.format(new Date(iso));
@@ -344,7 +343,7 @@ function openMessage(message: Message) {
             <span class="inbox__muted">{{ selected.email }}</span>
           </div>
           <time class="inbox__muted inbox__sent" :datetime="selected.sentAt">
-            {{ full.format(new Date(selected.sentAt)) }}
+            {{ full(selected.sentAt) }}
           </time>
         </div>
         <div class="inbox__message">

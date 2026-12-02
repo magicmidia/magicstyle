@@ -23,7 +23,9 @@ const importLine = computed(
   <div v-if="entry" class="docs-component-header">
     <div class="docs-component-header__meta">
       <MsBadge v-if="category" variant="outline">{{ category.title[siteLang(lang)] }}</MsBadge>
-      <MsBadge v-if="entry.apg" variant="soft" tone="success">WAI-ARIA</MsBadge>
+      <MsBadge v-if="entry.apg" variant="soft" tone="success" :title="ui.apgTitle">
+        WAI-ARIA APG
+      </MsBadge>
       <a
         :href="`${REPO_URL}/tree/main/packages/vue/src/components/${entry.dir}`"
         target="_blank"

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 import { useData } from "vitepress";
 import {
   MS_THEME_CONTRACT,
@@ -24,6 +24,48 @@ const s = computed(() => PAGES[siteLang(lang.value)]);
 const { copied, copy } = useCopy();
 const query = ref("");
 const tab = ref("contract");
+
+// Values as the browser computes them for the site's current theme, mode and dials.
+const root = ref<HTMLElement>();
+const probe = ref<HTMLElement>();
+const resolved = ref<Record<string, string>>({});
+let observer: MutationObserver | undefined;
+
+function resolve() {
+  if (!root.value || !probe.value) return;
+  const style = getComputedStyle(root.value);
+  const out: Record<string, string> = {};
+  for (const name of [
+    ...MS_THEME_CONTRACT.map((entry) => entry.key),
+    ...tokens.derived.map((row) => row.name),
+  ]) {
+    let value = style.getPropertyValue(`--ms-${name}`).trim();
+    if (kindOf(name) === "color" && value) {
+      // Resolve color-mix()/var() chains to a concrete color.
+      probe.value.style.color = `var(--ms-${name})`;
+      value = getComputedStyle(probe.value).color;
+    }
+    out[name] = value;
+  }
+  resolved.value = out;
+}
+
+onMounted(() => {
+  resolve();
+  observer = new MutationObserver(resolve);
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: [
+      "class",
+      "data-ms-theme",
+      "data-ms-color-mode",
+      "data-ms-density",
+      "data-ms-radius",
+      "data-ms-contrast",
+    ],
+  });
+});
+onBeforeUnmount(() => observer?.disconnect());
 
 function kindOf(name: string): Kind {
   if (name.startsWith("color-") || name === "tone" || name.startsWith("tone-")) return "color";
@@ -94,7 +136,8 @@ const tabs = computed(() => [
 </script>
 
 <template>
-  <div class="docs-tokens">
+  <div ref="root" class="docs-tokens">
+    <span ref="probe" class="docs-tokens__probe" aria-hidden="true" />
     <div class="docs-tokens__toolbar">
       <MsInput
         v-model="query"
@@ -117,6 +160,9 @@ const tabs = computed(() => [
       <MsTabPanels>
         <MsTabPanel v-for="item in tabs" :key="item.value" :value="item.value">
           <p class="docs-tokens__hint">{{ item.hint }}</p>
+          <p v-if="item.value !== 'primitives'" class="docs-tokens__hint">
+            {{ s.tokens.resolvedHint }}
+          </p>
 
           <div v-if="item.value === 'primitives' && query === ''" class="docs-tokens__palettes">
             <div v-for="palette in palettes" :key="palette.family" class="docs-tokens__palette">
@@ -144,6 +190,7 @@ const tabs = computed(() => [
                   <th scope="col">
                     {{ item.value === "contract" ? s.tokens.description : s.tokens.value }}
                   </th>
+                  <th v-if="item.value !== 'primitives'" scope="col">{{ s.tokens.resolved }}</th>
                   <th scope="col" class="docs-tokens__preview-col">{{ s.tokens.preview }}</th>
                 </tr>
               </thead>
@@ -184,6 +231,12 @@ const tabs = computed(() => [
                   <td class="docs-tokens__value">
                     <template v-if="'description' in row">{{ row.description }}</template>
                     <code v-else :title="row.value">{{ row.value }}</code>
+                  </td>
+                  <td v-if="item.value !== 'primitives'" class="docs-tokens__value">
+                    <code v-if="resolved[row.name]" :title="resolved[row.name]">{{
+                      resolved[row.name]
+                    }}</code>
+                    <span v-else aria-hidden="true">—</span>
                   </td>
                   <td class="docs-tokens__preview-col">
                     <span

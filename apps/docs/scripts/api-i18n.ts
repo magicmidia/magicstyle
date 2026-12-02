@@ -1,5 +1,5 @@
 /**
- * Translations of the generated API descriptions (props, events, slots).
+ * Translations of the generated API descriptions (props, events, slots, exposed).
  *
  * English is the source (JSDoc in packages/vue). Each locale file maps
  * `Component.kind.name` to `{ text, source }`, where `source` is the English text the
@@ -17,7 +17,8 @@ import { join } from "node:path";
 
 export const API_LOCALES = ["pt-BR", "es-ES"] as const;
 export type ApiLocale = (typeof API_LOCALES)[number];
-type Kind = "props" | "events" | "slots";
+type Kind = "props" | "events" | "slots" | "exposed";
+const KINDS = ["props", "events", "slots", "exposed"] as const;
 type Entry = { text: string; source: string };
 export type ApiOverrides = Record<string, Partial<Record<Kind, Record<string, Entry>>>>;
 
@@ -42,7 +43,7 @@ export function englishDescriptions(): Described[] {
       Kind,
       { name: string; description: string }[]
     > & { name: string };
-    for (const kind of ["props", "events", "slots"] as const) {
+    for (const kind of KINDS) {
       for (const item of doc[kind] ?? []) {
         if (item.description.trim()) {
           out.push({ component: doc.name, kind, name: item.name, english: item.description });
@@ -85,16 +86,14 @@ export function applyTranslations(
         return [
           name,
           Object.fromEntries(
-            (["props", "events", "slots"] as const)
-              .filter((k) => kinds[k])
-              .map((k) => [
-                k,
-                Object.fromEntries(
-                  Object.keys(kinds[k]!)
-                    .sort()
-                    .map((n) => [n, kinds[k]![n]]),
-                ),
-              ]),
+            KINDS.filter((k) => kinds[k]).map((k) => [
+              k,
+              Object.fromEntries(
+                Object.keys(kinds[k]!)
+                  .sort()
+                  .map((n) => [n, kinds[k]![n]]),
+              ),
+            ]),
           ),
         ];
       }),

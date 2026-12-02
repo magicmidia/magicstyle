@@ -43,4 +43,4 @@ The Vue components ship no styles of their own. All visuals come from `@magic-st
 - [Installation](/guide/installation): add the packages and the CSS.
 - [Laravel + Inertia](/guide/laravel-inertia): full setup with SSR, forms and the locale coming from the backend.
 - [Theming](/guide/theming) and [Dark mode](/guide/dark-mode): match your brand.
-- [Components](/components/button): examples and API for every component.
+- [Components](/components/): examples and API for every component.

@@ -2,6 +2,25 @@
 export type SiteLang = "pt-BR" | "en-US" | "es-ES";
 
 export interface UiStrings {
+  notFound: { title: string; text: string; home: string; popular: string };
+  footer: {
+    themes: string;
+    docs: string;
+    components: string;
+    community: string;
+    language: string;
+    issues: string;
+    releases: string;
+    changelog: string;
+    contributing: string;
+    license: string;
+  };
+  exposed: string;
+  slotProps: string;
+  payload: string;
+  deprecated: string;
+  soon: string;
+  apgTitle: string;
   customize: string;
   theme: string;
   density: string;
@@ -35,6 +54,30 @@ export interface UiStrings {
 
 export const UI: Record<SiteLang, UiStrings> = {
   "pt-BR": {
+    notFound: {
+      title: "Página não encontrada",
+      text: "O endereço pode ter mudado. Tente a busca ou um destes atalhos:",
+      home: "Voltar ao início",
+      popular: "Mais visitados",
+    },
+    footer: {
+      themes: "Temas",
+      docs: "Documentação",
+      components: "Componentes",
+      community: "Comunidade",
+      language: "Idioma",
+      issues: "Reportar problema",
+      releases: "Versões",
+      changelog: "Changelog",
+      contributing: "Contribuir",
+      license: "Distribuído sob a licença MIT.",
+    },
+    exposed: "Expostos (ref)",
+    slotProps: "Props do slot",
+    payload: "Argumentos",
+    deprecated: "obsoleto",
+    soon: "em breve",
+    apgTitle: "Implementa um padrão do WAI-ARIA Authoring Practices Guide",
     customize: "Personalizar",
     theme: "Tema",
     density: "Densidade",
@@ -66,6 +109,30 @@ export const UI: Record<SiteLang, UiStrings> = {
     viewports: { desktop: "Desktop", tablet: "Tablet", mobile: "Celular" },
   },
   "en-US": {
+    notFound: {
+      title: "Page not found",
+      text: "The address may have changed. Try the search or one of these shortcuts:",
+      home: "Take me home",
+      popular: "Popular pages",
+    },
+    footer: {
+      themes: "Themes",
+      docs: "Docs",
+      components: "Components",
+      community: "Community",
+      language: "Language",
+      issues: "Report an issue",
+      releases: "Releases",
+      changelog: "Changelog",
+      contributing: "Contributing",
+      license: "Released under the MIT License.",
+    },
+    exposed: "Exposed (ref)",
+    slotProps: "Slot props",
+    payload: "Payload",
+    deprecated: "deprecated",
+    soon: "coming soon",
+    apgTitle: "Implements a WAI-ARIA Authoring Practices Guide pattern",
     customize: "Customize",
     theme: "Theme",
     density: "Density",
@@ -97,6 +164,30 @@ export const UI: Record<SiteLang, UiStrings> = {
     viewports: { desktop: "Desktop", tablet: "Tablet", mobile: "Mobile" },
   },
   "es-ES": {
+    notFound: {
+      title: "Página no encontrada",
+      text: "La dirección puede haber cambiado. Prueba la búsqueda o uno de estos atajos:",
+      home: "Volver al inicio",
+      popular: "Más visitadas",
+    },
+    footer: {
+      themes: "Temas",
+      docs: "Documentación",
+      components: "Componentes",
+      community: "Comunidad",
+      language: "Idioma",
+      issues: "Reportar un problema",
+      releases: "Versiones",
+      changelog: "Changelog",
+      contributing: "Contribuir",
+      license: "Publicado bajo la licencia MIT.",
+    },
+    exposed: "Expuestos (ref)",
+    slotProps: "Props del slot",
+    payload: "Argumentos",
+    deprecated: "obsoleto",
+    soon: "próximamente",
+    apgTitle: "Implementa un patrón de WAI-ARIA Authoring Practices Guide",
     customize: "Personalizar",
     theme: "Tema",
     density: "Densidad",

@@ -7,6 +7,8 @@ export type CategoryId =
 export interface Category {
   id: CategoryId;
   title: Localized;
+  /** One sentence for the components index and the category page. */
+  description: Localized;
 }
 
 export interface CatalogEntry {

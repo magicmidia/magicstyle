@@ -1,7 +1,18 @@
 import type { SiteLang } from "../i18n/ui.ts";
 
 export interface PageStrings {
+  index: {
+    search: string;
+    all: string;
+    results: string;
+    empty: string;
+    back: string;
+    status: { new: string; beta: string };
+    parts: string;
+  };
   gallery: {
+    palette: string;
+    badge: string;
     mode: string;
     light: string;
     dark: string;
@@ -13,6 +24,8 @@ export interface PageStrings {
     descriptions: Record<string, string>;
   };
   builder: {
+    mode: string;
+    contrastError: string;
     base: string;
     primary: string;
     primaryDark: string;
@@ -35,6 +48,8 @@ export interface PageStrings {
     name: string;
   };
   tokens: {
+    resolvedHint: string;
+    resolved: string;
     search: string;
     contract: string;
     contractHint: string;
@@ -75,7 +90,18 @@ function roleEntries(
 
 export const PAGES: Record<SiteLang, PageStrings> = {
   "pt-BR": {
+    index: {
+      search: "Filtrar por nome ou palavra-chave (ex.: modal)",
+      all: "Todos",
+      results: "{n} componentes",
+      empty: "Nenhum componente encontrado.",
+      back: "Todos os componentes",
+      status: { new: "Novo", beta: "Beta" },
+      parts: "{n} partes",
+    },
     gallery: {
+      palette: "Cores do tema {theme}",
+      badge: "Pro",
       mode: "Modo",
       light: "Claro",
       dark: "Escuro",
@@ -104,6 +130,8 @@ export const PAGES: Record<SiteLang, PageStrings> = {
       },
     },
     builder: {
+      mode: "Modo da prévia",
+      contrastError: "Não foi possível verificar o contraste deste tema.",
       base: "Tema base",
       primary: "Primária (claro)",
       primaryDark: "Primária (escuro)",
@@ -128,6 +156,9 @@ export const PAGES: Record<SiteLang, PageStrings> = {
       name: "Nome do tema",
     },
     tokens: {
+      resolvedHint:
+        "Valores calculados pelo navegador para o tema, o modo e os ajustes escolhidos em Personalizar.",
+      resolved: "Valor no tema atual",
       search: "Buscar token…",
       contract: "Contrato do tema",
       contractHint: "As únicas variáveis que um tema define. Todo o resto é derivado delas.",
@@ -189,7 +220,18 @@ export const PAGES: Record<SiteLang, PageStrings> = {
     },
   },
   "en-US": {
+    index: {
+      search: "Filter by name or keyword (e.g. modal)",
+      all: "All",
+      results: "{n} components",
+      empty: "No components found.",
+      back: "All components",
+      status: { new: "New", beta: "Beta" },
+      parts: "{n} parts",
+    },
     gallery: {
+      palette: "{theme} theme colors",
+      badge: "Pro",
       mode: "Mode",
       light: "Light",
       dark: "Dark",
@@ -218,6 +260,8 @@ export const PAGES: Record<SiteLang, PageStrings> = {
       },
     },
     builder: {
+      mode: "Preview mode",
+      contrastError: "The contrast of this theme could not be checked.",
       base: "Base theme",
       primary: "Primary (light)",
       primaryDark: "Primary (dark)",
@@ -242,6 +286,9 @@ export const PAGES: Record<SiteLang, PageStrings> = {
       name: "Theme name",
     },
     tokens: {
+      resolvedHint:
+        "Values computed by the browser for the theme, mode and dials chosen in Customize.",
+      resolved: "Value in the current theme",
       search: "Search tokens…",
       contract: "Theme contract",
       contractHint: "The only variables a theme defines. Everything else derives from them.",
@@ -302,7 +349,18 @@ export const PAGES: Record<SiteLang, PageStrings> = {
     },
   },
   "es-ES": {
+    index: {
+      search: "Filtrar por nombre o palabra clave (p. ej., modal)",
+      all: "Todos",
+      results: "{n} componentes",
+      empty: "No se encontraron componentes.",
+      back: "Todos los componentes",
+      status: { new: "Nuevo", beta: "Beta" },
+      parts: "{n} partes",
+    },
     gallery: {
+      palette: "Colores del tema {theme}",
+      badge: "Pro",
       mode: "Modo",
       light: "Claro",
       dark: "Oscuro",
@@ -331,6 +389,8 @@ export const PAGES: Record<SiteLang, PageStrings> = {
       },
     },
     builder: {
+      mode: "Modo de la vista previa",
+      contrastError: "No se pudo verificar el contraste de este tema.",
       base: "Tema base",
       primary: "Primario (claro)",
       primaryDark: "Primario (oscuro)",
@@ -355,6 +415,9 @@ export const PAGES: Record<SiteLang, PageStrings> = {
       name: "Nombre del tema",
     },
     tokens: {
+      resolvedHint:
+        "Valores calculados por el navegador para el tema, el modo y los ajustes elegidos en Personalizar.",
+      resolved: "Valor en el tema actual",
       search: "Buscar token…",
       contract: "Contrato del tema",
       contractHint: "Las únicas variables que define un tema. Todo lo demás se deriva de ellas.",

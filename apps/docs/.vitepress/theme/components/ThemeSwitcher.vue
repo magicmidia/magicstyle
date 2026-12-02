@@ -35,7 +35,13 @@ function set<K extends keyof SitePrefs>(key: K, value: unknown) {
 <template>
   <MsPopover placement="bottom-end" width="lg" class="docs-theme-switcher">
     <template #trigger>
-      <MsButton variant="ghost" size="sm" class="docs-theme-switcher__trigger">
+      <!-- The visible label hides on narrow screens: aria-label keeps the name. -->
+      <MsButton
+        variant="ghost"
+        size="sm"
+        class="docs-theme-switcher__trigger"
+        :aria-label="ui.customize"
+      >
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"

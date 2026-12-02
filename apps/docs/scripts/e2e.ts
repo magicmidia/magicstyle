@@ -29,6 +29,8 @@ const A11Y_PAGES = [
   "/pt/",
   "/es/",
   "/guide/introduction",
+  "/components/",
+  "/es/components/category/forms",
   "/components/button",
   "/components/dialog",
   "/components/select",

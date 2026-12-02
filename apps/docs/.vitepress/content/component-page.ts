@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { COMPONENTS } from "../../catalog/components.ts";
 import type { DemoMeta } from "../../catalog/demo-meta.ts";
 import type { CatalogEntry, Locale } from "../../catalog/types.ts";
+import { apiSection } from "./api-section.ts";
 
 const DEMOS = join(import.meta.dirname, "../../demos");
 
@@ -65,7 +66,7 @@ export function componentPage(entry: CatalogEntry, locale: Locale): string {
     }
   }
   lines.push(`## ${h.api}`, "");
-  for (const name of entry.components) lines.push(`<ApiTable component="${name}" />`, "");
+  for (const name of entry.components) lines.push(apiSection(name, locale), "");
   if (entry.apg || meta?.a11y) {
     lines.push(`## ${h.a11y}`, "");
     if (entry.apg) {
